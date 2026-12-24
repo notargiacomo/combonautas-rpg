@@ -9,7 +9,7 @@ import { MatMenuModule } from '@angular/material/menu';
 import { Router, RouterOutlet } from '@angular/router';
 import { FooterComponent } from './components/footer/footer.component';
 import { LoadingIndicatorComponent } from './conf/loading-indicator/loading-indicator.component';
-import { Acesso } from './dao/acessos.dao';
+// import { Acesso } from './dao/acessos.dao';
 
 @Component({
   selector: 'app-root',
@@ -40,7 +40,7 @@ export class AppComponent implements OnInit {
   constructor(
     private readonly router: Router,
     private fb: FormBuilder,
-    private acessoDao: Acesso,
+    // private acessoDao: Acesso,
     @Inject(PLATFORM_ID) private platformId: Object
   ) {
     this.form = this.fb.group({
@@ -72,21 +72,21 @@ export class AppComponent implements OnInit {
     }
   }
 
-  private async controlarContador() {
-    try {
-      const jaContou = sessionStorage.getItem('contador_incrementado');
+  // private async controlarContador() {
+  //   try {
+  //     const jaContou = sessionStorage.getItem('contador_incrementado');
 
-      if (!jaContou) {
-        this.totalAcessos = await this.acessoDao.atualizar();
+  //     if (!jaContou) {
+  //       this.totalAcessos = await this.acessoDao.atualizar();
 
-        sessionStorage.setItem('contador_incrementado', 'true');
-      } else {
-        this.totalAcessos = await this.acessoDao.buscar();
-      }
-    } catch (erro) {
-      console.error('Erro ao controlar contador:', erro);
-    }
-  }
+  //       sessionStorage.setItem('contador_incrementado', 'true');
+  //     } else {
+  //       this.totalAcessos = await this.acessoDao.buscar();
+  //     }
+  //   } catch (erro) {
+  //     console.error('Erro ao controlar contador:', erro);
+  //   }
+  // }
 
   logar() {
     const login = this.form.value.login;
