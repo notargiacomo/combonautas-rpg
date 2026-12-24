@@ -52,9 +52,9 @@ export class AppComponent implements OnInit {
   }
 
   async ngOnInit() {
-    if (isPlatformBrowser(this.platformId)) {
-      await this.controlarContador();
-    }
+    // if (isPlatformBrowser(this.platformId)) {
+    //   await this.controlarContador();
+    // }
   }
 
   ngAfterViewInit() {
