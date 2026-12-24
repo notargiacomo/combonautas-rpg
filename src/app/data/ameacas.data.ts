@@ -24,7 +24,7 @@ export class AmeacaData {
         papel: 'Lacaio',
         tipo: 'Humanóides',
         tamanho: Tamanho.MEDIO,
-        tesouros: 'Padrão',
+        tesouros: 'Metade',
         equipamentos: 'Clava',
         referencia: Referencia.BASICO,
       },
