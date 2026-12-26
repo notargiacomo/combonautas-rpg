@@ -179,6 +179,18 @@ export class PersonagemAleatorioComponent implements OnInit {
     this.cdr.detectChanges();
   }
 
+  gereRaca() {
+    this.racaIndex = this.sortearDaBag(this.racasBag, this.racas.length);
+  }
+
+  gereOrigem() {
+    this.origemIndex = this.sortearDaBag(this.origensBag, this.origens.length);
+  }
+
+  gereClasse() {
+    this.classeIndex = this.sortearDaBag(this.classesBag, this.classes.length);
+  }
+
   // =========================
   // LOADERS
   // =========================

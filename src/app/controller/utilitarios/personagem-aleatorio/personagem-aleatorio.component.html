@@ -13,6 +13,11 @@
       <div class="row">
         @if (isMobile) {
           @if (gerou) {
+            <section>
+              <div class="button-row d-flex justify-content-end">
+                <button class="me-2" (click)="gereRaca()" mat-flat-button>Gere Raça</button>
+              </div>
+            </section>
             <div class="col-sm-12 mb-4">
               <mat-card class="card-game" (click)="carregarAbasRacas(this.racas[racaIndex])">
                 <mat-card-title class="mat-card-title">
@@ -87,6 +92,11 @@
                 </mat-card-content>
               </mat-card>
             </div>
+            <section>
+              <div class="button-row d-flex justify-content-end">
+                <button class="me-2" (click)="gereOrigem()" mat-flat-button>Gere Origem</button>
+              </div>
+            </section>
             <div class="col-sm-12 mb-4">
               <mat-card class="card-game">
                 <mat-card-title class="mat-card-title">
@@ -115,6 +125,11 @@
                 </mat-card-content>
               </mat-card>
             </div>
+            <section>
+              <div class="button-row d-flex justify-content-end">
+                <button class="me-2" (click)="gereClasse()" mat-flat-button>Gere Classe</button>
+              </div>
+            </section>
             <div class="col-sm-12 mb-4">
               <mat-card class="card-game" (click)="carregarAbasClasse(this.classes[classeIndex])">
                 <mat-card-title class="mat-card-title">
@@ -236,6 +251,11 @@
         } @else {
           @if (gerou) {
             <div class="col-sm-4">
+              <section>
+                <div class="button-row d-flex justify-content-end">
+                  <button class="me-2" (click)="gereRaca()" mat-flat-button>Gere Raça</button>
+                </div>
+              </section>
               <mat-card
                 class="card-game"
                 (click)="carregarAbasRacas(this.racas[racaIndex])"
@@ -313,6 +333,11 @@
               </mat-card>
             </div>
             <div class="col-sm-4">
+              <section>
+                <div class="button-row d-flex justify-content-end">
+                  <button class="me-2" (click)="gereOrigem()" mat-flat-button>Gere Origem</button>
+                </div>
+              </section>
               <mat-card class="card-game" style="max-height: 900px !important">
                 <mat-card-title class="mat-card-title">
                   {{ this.origens[origemIndex].nome }}
@@ -341,6 +366,11 @@
               </mat-card>
             </div>
             <div class="col-sm-4">
+              <section>
+                <div class="button-row d-flex justify-content-end">
+                  <button class="me-2" (click)="gereClasse()" mat-flat-button>Gere Classe</button>
+                </div>
+              </section>
               <mat-card
                 class="card-game"
                 (click)="carregarAbasClasse(this.classes[classeIndex])"
