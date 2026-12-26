@@ -20591,7 +20591,7 @@ Você possui as fraquezas vampíricas descritas a seguir, que se tornam mais sev
         nome: `Herança Gélida`,
         descricao: `Você recebe redução de frio 10 e, quando causa dano, causa +1d4 pontos de dano de frio.`,
         tipo: TipoPoder.HABILIDADE_RACA,
-        id_raca: [62],
+        id_raca: [73],
         referencias: Referencia.BESTIARIO,
         paginas: '',
       },
