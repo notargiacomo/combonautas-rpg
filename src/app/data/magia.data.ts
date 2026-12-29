@@ -54,14 +54,14 @@ export class MagiaData {
             id: 2,
             e_aumenta: true,
             aumenta: 0,
-            descricao: `<br/><b>+1 PM:</b> aumenta o número de alvos em +1.`,
+            descricao: `<br/><b>+1 PM: </b> aumenta o número de alvos em +1.`,
             custo: 1,
             tracos: [],
           },
           {
             id: 3,
             e_aumenta: false,
-            descricao: `<br/><b>+1 PM:</b> muda a duração para permanente, o alvo para 1 frasco com água e adiciona componente material (pó de prata no valor de T$ 5). Em vez do normal, cria um frasco de água benta.`,
+            descricao: `<br/><b>+1 PM: </b> muda a duração para permanente, o alvo para 1 frasco com água e adiciona componente material (pó de prata no valor de T$ 5). Em vez do normal, cria um frasco de água benta.`,
             custo: 1,
             custo_material: 5,
             descricao_material: 'componente material (pó de prata no valor de T$ 5).',
@@ -95,7 +95,7 @@ export class MagiaData {
           {
             id: 1,
             e_aumenta: false,
-            descricao: `<br/><b>+1 PM:</b> muda o alcance para médio.`,
+            descricao: `<br/><b>+1 PM: </b> muda o alcance para médio.`,
             custo: 1,
             alcance: AlcanceMagia.MEDIO,
             tracos: [Chave.ALCANCE_MEDIO],
@@ -103,7 +103,7 @@ export class MagiaData {
           {
             id: 2,
             e_aumenta: false,
-            descricao: `<br/><b>+1 PM:</b> muda o alvo para 1 monstro ou espírito com Inteligência 1 ou 2.`,
+            descricao: `<br/><b>+1 PM: </b> muda o alvo para 1 monstro ou espírito com Inteligência 1 ou 2.`,
             custo: 1,
             custo_material: 0,
             alvo: '1 monstro ou espírito com Inteligência 1 ou 2.',
@@ -114,14 +114,14 @@ export class MagiaData {
             id: 3,
             e_aumenta: true,
             aumenta: 0,
-            descricao: `<br/><b>+2 PM:</b> aumenta o número de alvos em +1.`,
+            descricao: `<br/><b>+2 PM: </b> aumenta o número de alvos em +1.`,
             custo: 2,
             tracos: [],
           },
           {
             id: 4,
             e_aumenta: false,
-            descricao: `<br/><b>+5 PM:</b> muda o alvo para 1 monstro ou espírito. Requer 3º círculo.`,
+            descricao: `<br/><b>+5 PM: </b> muda o alvo para 1 monstro ou espírito. Requer 3º círculo.`,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
             custo: 5,
             alcance: AlcanceMagia.CURTO,
@@ -152,8 +152,8 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            e_aumenta: true,
-            descricao: `<br/><b>+1 PM:</b> você lança a magia sem gesticular ou pronunciar palavras (o que permite lançar esta magia de armadura) e a adaga se torna invisível. Se o alvo falhar no teste de resistência, não percebe que você lançou uma magia contra ele.`,
+            e_aumenta: false,
+            descricao: `<br/><b>+1 PM: </b> você lança a magia sem gesticular ou pronunciar palavras (o que permite lançar esta magia de armadura) e a adaga se torna invisível. Se o alvo falhar no teste de resistência, não percebe que você lançou uma magia contra ele.`,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
             custo: 1,
@@ -169,8 +169,8 @@ export class MagiaData {
           },
           {
             id: 2,
-            e_aumenta: true,
-            descricao: `<br/><b>+1 PM:</b> muda a duração para um dia. Além do normal, você “finca” a adaga na mente do alvo. Enquanto a magia durar, você sabe a direção e localização do alvo, desde que ele esteja no mesmo mundo.`,
+            e_aumenta: false,
+            descricao: `<br/><b>+1 PM: </b> muda a duração para um dia. Além do normal, você “finca” a adaga na mente do alvo. Enquanto a magia durar, você sabe a direção e localização do alvo, desde que ele esteja no mesmo mundo.`,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
             custo: 2,
@@ -188,7 +188,7 @@ export class MagiaData {
             id: 3,
             e_aumenta: true,
             aumenta: 0,
-            descricao: `<br/><b>+2 PM:</b> aumenta o dano em +1d6.`,
+            descricao: `<br/><b>+2 PM: </b> aumenta o dano em +1d6.`,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
             custo: 2,
@@ -226,7 +226,7 @@ export class MagiaData {
           {
             id: 1,
             e_aumenta: false,
-            descricao: `<br/><b>+2 PM:</b> muda o alcance para pessoal. A área é emanada a partir de você.`,
+            descricao: `<br/><b>+2 PM: </b> muda o alcance para pessoal. A área é emanada a partir de você.`,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
             custo: 2,
@@ -243,7 +243,7 @@ export class MagiaData {
           {
             id: 2,
             e_aumenta: false,
-            descricao: `<br/><b>+5 PM:</b> além do normal, você também percebe qualquer efeito de adivinhação que seja usado dentro da área ou atravesse a área. Você pode fazer um teste oposto de Misticismo contra quem usou o efeito; se passar, tem um vislumbre de seu rosto e uma ideia aproximada de sua localização (“três dias de viagem ao norte”, por exemplo).`,
+            descricao: `<br/><b>+5 PM: </b> além do normal, você também percebe qualquer efeito de adivinhação que seja usado dentro da área ou atravesse a área. Você pode fazer um teste oposto de Misticismo contra quem usou o efeito; se passar, tem um vislumbre de seu rosto e uma ideia aproximada de sua localização (“três dias de viagem ao norte”, por exemplo).`,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
             custo: 5,
@@ -260,7 +260,7 @@ export class MagiaData {
           {
             id: 3,
             e_aumenta: false,
-            descricao: `<br/><b>+9 PM:</b> muda a duração para um dia ou até ser descarregada e a resistência para Vontade anula. Quando um intruso entra na área, você pode descarregar a magia. Se o intruso falhar na resistência, ficará paralisado por 1d4 rodadas. Além disso, pelas próximas 24 horas você e as criaturas escolhidas ganham +10 em testes de Sobrevivência para rastrear o intruso.`,
+            descricao: `<br/><b>+9 PM: </b> muda a duração para um dia ou até ser descarregada e a resistência para Vontade anula. Quando um intruso entra na área, você pode descarregar a magia. Se o intruso falhar na resistência, ficará paralisado por 1d4 rodadas. Além disso, pelas próximas 24 horas você e as criaturas escolhidas ganham +10 em testes de Sobrevivência para rastrear o intruso.`,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
             custo: 9,
@@ -297,8 +297,8 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            e_aumenta: true,
-            descricao: `<br/><b>+1 PM:</b> muda o alvo para 1 animal Minúsculo e a duração para 1 semana. Em vez do normal, o animal se desloca no melhor de suas capacidades até um local designado por você — em geral, para levar um item, carta ou similar. Quando o animal chega ao destino, fica esperando até o fim da magia, permitindo apenas que uma ou mais criaturas escolhidas por você se aproximem e peguem o que ele estiver carregando.`,
+            e_aumenta: false,
+            descricao: `<br/><b>+1 PM: </b> muda o alvo para 1 animal Minúsculo e a duração para 1 semana. Em vez do normal, o animal se desloca no melhor de suas capacidades até um local designado por você — em geral, para levar um item, carta ou similar. Quando o animal chega ao destino, fica esperando até o fim da magia, permitindo apenas que uma ou mais criaturas escolhidas por você se aproximem e peguem o que ele estiver carregando.`,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
             custo: 1,
@@ -314,8 +314,8 @@ export class MagiaData {
           },
           {
             id: 2,
-            e_aumenta: true,
-            descricao: `<br/><b>+7 PM:</b> muda o parceiro para mestre. Requer 3º círculo.`,
+            e_aumenta: false,
+            descricao: `<br/><b>+7 PM: </b> muda o parceiro para mestre. Requer 3º círculo.`,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
             custo: 7,
@@ -331,8 +331,8 @@ export class MagiaData {
           },
           {
             id: 3,
-            e_aumenta: true,
-            descricao: `<br/><b>+12 PM:</b> muda o alvo para 2 animais prestativos. Cada animal funciona como um parceiro de um tipo diferente, e você pode receber a ajuda de ambos (mas ainda precisa seguir o limite de parceiros de acordo com o seu nível de personagem). Requer 4º círculo.`,
+            e_aumenta: false,
+            descricao: `<br/><b>+12 PM: </b> muda o alvo para 2 animais prestativos. Cada animal funciona como um parceiro de um tipo diferente, e você pode receber a ajuda de ambos (mas ainda precisa seguir o limite de parceiros de acordo com o seu nível de personagem). Requer 4º círculo.`,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
             custo: 12,
@@ -394,7 +394,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<br/><b>+2 PM:</b> muda o alcance para pessoal e o alvo para área cone de 4,5m.`,
+            descricao: `<br/><b>+2 PM: </b> muda o alcance para pessoal e o alvo para área cone de 4,5m.`,
             e_aumenta: false,
             custo: 2,
             custo_material: 0,
@@ -416,7 +416,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<br/><b>+5 PM:</b> você pode alterar ou apagar as memórias das últimas 24 horas.`,
+            descricao: `<br/><b>+5 PM: </b> você pode alterar ou apagar as memórias das últimas 24 horas.`,
             e_aumenta: false,
             custo: 5,
             custo_material: 0,
@@ -465,7 +465,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<br/><b>+1 PM:</b> aumenta o número de alvos em +1.`,
+            descricao: `<br/><b>+1 PM: </b> aumenta o número de alvos em +1.`,
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -488,7 +488,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<br/><b>+2 PM:</b> muda o alcance para toque e o alvo para 1 criatura. Em vez do normal, o alvo aumenta uma categoria de tamanho (seu equipamento se ajusta ao novo tamanho). O alvo também recebe Força +2. Um alvo involuntário pode fazer um teste de Fortitude para negar o efeito.`,
+            descricao: `<br/><b>+2 PM: </b> muda o alcance para toque e o alvo para 1 criatura. Em vez do normal, o alvo aumenta uma categoria de tamanho (seu equipamento se ajusta ao novo tamanho). O alvo também recebe Força +2. Um alvo involuntário pode fazer um teste de Fortitude para negar o efeito.`,
             e_aumenta: false,
             custo: 2,
             custo_material: 0,
@@ -510,7 +510,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<br/><b>+3 PM:</b> muda o alcance para toque e o alvo para 1 criatura. Em vez do normal, o alvo diminui uma categoria de tamanho (seu equipamento se ajusta ao novo tamanho). O alvo também recebe Destreza +2. Um alvo involuntário pode fazer um teste de Fortitude para negar o efeito. Requer 3º círculo.`,
+            descricao: `<br/><b>+3 PM: </b> muda o alcance para toque e o alvo para 1 criatura. Em vez do normal, o alvo diminui uma categoria de tamanho (seu equipamento se ajusta ao novo tamanho). O alvo também recebe Destreza +2. Um alvo involuntário pode fazer um teste de Fortitude para negar o efeito. Requer 3º círculo.`,
             e_aumenta: false,
             custo: 3,
             custo_material: 0,
@@ -532,7 +532,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<br/><b>+7 PM:</b> muda o alcance para toque, o alvo para 1 criatura, a duração para permanente e a resistência para Fortitude anula. Em vez do normal, se falhar na resistência o alvo e seu equipamento têm seu tamanho mudado para Minúsculo. O alvo tem seu valor de Força reduzido a –5 e seus deslocamentos reduzidos a 3m. Requer 4º círculo.`,
+            descricao: `<br/><b>+7 PM: </b> muda o alcance para toque, o alvo para 1 criatura, a duração para permanente e a resistência para Fortitude anula. Em vez do normal, se falhar na resistência o alvo e seu equipamento têm seu tamanho mudado para Minúsculo. O alvo tem seu valor de Força reduzido a –5 e seus deslocamentos reduzidos a 3m. Requer 4º círculo.`,
             e_aumenta: false,
             custo: 7,
             custo_material: 0,
@@ -581,7 +581,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<br/><b>+2 PM:</b> aumenta o número de alvos em +1.`,
+            descricao: `<br/><b>+2 PM: </b> aumenta o número de alvos em +1.`,
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -604,7 +604,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<br/><b>+2 PM:</b> aumenta o número de laços em um alvo a sua escolha em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).`,
+            descricao: `<br/><b>+2 PM: </b> aumenta o número de laços em um alvo a sua escolha em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).`,
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -627,7 +627,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<br/><b>+3 PM:</b> em vez do normal, cada laço é destruído automaticamente com um único ataque bem-sucedido; porém, cada laço destruído libera um choque de energia que causa 1d8+1 pontos de dano de essência na criatura amarrada. Requer 3º círculo.`,
+            descricao: `<br/><b>+3 PM: </b> em vez do normal, cada laço é destruído automaticamente com um único ataque bem-sucedido; porém, cada laço destruído libera um choque de energia que causa 1d8+1 pontos de dano de essência na criatura amarrada. Requer 3º círculo.`,
             e_aumenta: false,
             custo: 3,
             custo_material: 0,
@@ -676,7 +676,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<br/><b>+2 PM:</b> alvos que falhem na resistência ficam apavorados por 1d4+1 rodadas, em vez de apenas 1.`,
+            descricao: `<br/><b>+2 PM: </b> alvos que falhem na resistência ficam apavorados por 1d4+1 rodadas, em vez de apenas 1.`,
             e_aumenta: false,
             custo: 2,
             custo_material: 0,
@@ -699,7 +699,7 @@ export class MagiaData {
 
           {
             id: 2,
-            descricao: `<br/><b>+2 PM:</b> muda o alvo para 1 criatura.`,
+            descricao: `<br/><b>+2 PM: </b> muda o alvo para 1 criatura.`,
             e_aumenta: false,
             custo: 2,
             custo_material: 0,
@@ -721,7 +721,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<br/><b>+5 PM:</b> afeta todos os alvos válidos a sua escolha dentro do alcance.`,
+            descricao: `<br/><b>+5 PM: </b> afeta todos os alvos válidos a sua escolha dentro do alcance.`,
             e_aumenta: false,
             custo: 5,
             custo_material: 0,
@@ -770,7 +770,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<br/><b>+2 PM:</b> muda o alcance para médio, a área para esfera com 3m de raio e o alvo para criaturas escolhidas.`,
+            descricao: `<br/><b>+2 PM: </b> muda o alcance para médio, a área para esfera com 3m de raio e o alvo para criaturas escolhidas.`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -792,7 +792,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<br/><b>+2 PM:</b> muda o efeito para criar um fio de energia cor de esmeralda que prende o alvo a um ponto no espaço dentro do alcance. O ponto precisa ser fixo, mas não precisa de nenhum apoio ou superfície (pode simplesmente flutuar no ar). O alvo não pode se afastar mais de 3m do ponto, nem fisicamente, nem com movimento planar. O fio possui 20 PV e redução de dano 20 (mas pode ser dissipado por efeitos que libertam criaturas, como o Julgamento Divino: Libertação do paladino).`,
+            descricao: `<br/><b>+2 PM: </b> muda o efeito para criar um fio de energia cor de esmeralda que prende o alvo a um ponto no espaço dentro do alcance. O ponto precisa ser fixo, mas não precisa de nenhum apoio ou superfície (pode simplesmente flutuar no ar). O alvo não pode se afastar mais de 3m do ponto, nem fisicamente, nem com movimento planar. O fio possui 20 PV e redução de dano 20 (mas pode ser dissipado por efeitos que libertam criaturas, como o Julgamento Divino: Libertação do paladino).`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -814,7 +814,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<br/><b>+4 PM:</b> como acima, mas em vez de um fio, cria uma corrente de energia, com 20 PV e redução de dano 40.`,
+            descricao: `<br/><b>+4 PM: </b> como acima, mas em vez de um fio, cria uma corrente de energia, com 20 PV e redução de dano 40.`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -836,7 +836,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<br/><b>+4 PM:</b> muda o alvo para área de cubo de 9m, a duração para permanente e adiciona componente material (chave de esmeralda no valor de T$ 2.000). Em vez do normal, nenhum tipo de movimento planar pode ser feito para entrar ou sair da área.`,
+            descricao: `<br/><b>+4 PM: </b> muda o alvo para área de cubo de 9m, a duração para permanente e adiciona componente material (chave de esmeralda no valor de T$ 2.000). Em vez do normal, nenhum tipo de movimento planar pode ser feito para entrar ou sair da área.`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -858,7 +858,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<br/><b>+9 PM:</b> muda o alcance para médio, a área para esfera com 3m de raio e o alvo para criaturas escolhidas. Cria um fio de energia (veja acima) que prende todos os alvos ao centro da área.`,
+            descricao: `<br/><b>+9 PM: </b> muda o alcance para médio, a área para esfera com 3m de raio e o alvo para criaturas escolhidas. Cria um fio de energia (veja acima) que prende todos os alvos ao centro da área.`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -907,7 +907,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+5 PM:</b> muda a duração para permanente e adiciona componente material (prataria no valor de T$ 1.000). Você pode ter um máximo de objetos animados igual à metade do seu nível.</p> <p>Estatísticas de objetos animados</p> <p><i>Minúsculo:</i> For –3, Des 4, 5 PV; Assassino ou Combatente Iniciante.</p> <p><i>Pequeno:</i> For –2, Des 2, 10 PV; Combatente ou Guardião Iniciante.</p> <p><i>Médio:</i> For 0, Des 1, 20 PV; Combatente ou Guardião Veterano.</p> <p><i>Grande</i>: For 2, Des 0, 40 PV; Fortão, Guardião ou Montaria (cavalo) Veterano.</p> <p><i>Enorme:</i> For 4, Des –2, 60 PV; Fortão, Guardião ou Montaria (cavalo) Mestre.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda a duração para permanente e adiciona componente material (prataria no valor de T$ 1.000). Você pode ter um máximo de objetos animados igual à metade do seu nível.</p> <p>Estatísticas de objetos animados</p> <p><i>Minúsculo:</i> For –3, Des 4, 5 PV; Assassino ou Combatente Iniciante.</p> <p><i>Pequeno:</i> For –2, Des 2, 10 PV; Combatente ou Guardião Iniciante.</p> <p><i>Médio:</i> For 0, Des 1, 20 PV; Combatente ou Guardião Veterano.</p> <p><i>Grande</i>: For 2, Des 0, 40 PV; Fortão, Guardião ou Montaria (cavalo) Veterano.</p> <p><i>Enorme:</i> For 4, Des –2, 60 PV; Fortão, Guardião ou Montaria (cavalo) Mestre.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -957,7 +957,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus na Defesa em +1.`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus na Defesa em +1.`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -980,7 +980,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+4 PM:</b>  muda as magias dissipadas para até 4º círculo. Requer 4º círculo.`,
+            descricao: `<p><br/><b>+4 PM: </b>  muda as magias dissipadas para até 4º círculo. Requer 4º círculo.`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -1002,7 +1002,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+9 PM:</b> muda as magias dissipadas para até 5º círculo. Requer 5º círculo.`,
+            descricao: `<p><br/><b>+9 PM: </b> muda as magias dissipadas para até 5º círculo. Requer 5º círculo.`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -1051,7 +1051,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b>  muda o alcance para toque e o alvo para 1 humanoide.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b>  muda o alcance para toque e o alvo para 1 humanoide.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -1133,7 +1133,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta a área em +1 quadrado de 1,5m.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta a área em +1 quadrado de 1,5m.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -1156,7 +1156,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda a CD dos testes de Acrobacia para 15.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a CD dos testes de Acrobacia para 15.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1178,7 +1178,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> muda a CD dos testes de Acrobacia para 20.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda a CD dos testes de Acrobacia para 20.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1227,7 +1227,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, a arma o protege. Você recebe +1 na Defesa.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, a arma o protege. Você recebe +1 na Defesa.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1249,7 +1249,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus na Defesa em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus na Defesa em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -1272,7 +1272,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda a duração para sustentada. Além do normal, uma vez por rodada, você pode gastar uma ação livre para fazer a arma acertar automaticamente um alvo adjacente. Se a arma atacar, não poderá contra-atacar até seu próximo turno. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a duração para sustentada. Além do normal, uma vez por rodada, você pode gastar uma ação livre para fazer a arma acertar automaticamente um alvo adjacente. Se a arma atacar, não poderá contra-atacar até seu próximo turno. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -1294,7 +1294,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> muda o tipo do dano para essência. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o tipo do dano para essência. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -1316,7 +1316,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano causado pela arma em +1d6 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano causado pela arma em +1d6 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -1339,7 +1339,7 @@ export class MagiaData {
           },
           {
             id: 6,
-            descricao: `<p><br/><b>+5 PM:</b> invoca duas armas, permitindo que você contra-ataque (ou ataque, se usar o aprimoramento acima) duas vezes por rodada. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> invoca duas armas, permitindo que você contra-ataque (ou ataque, se usar o aprimoramento acima) duas vezes por rodada. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -1388,7 +1388,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -1411,7 +1411,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> a arma causa +1d6 de dano de ácido, eletricidade, fogo ou frio, escolhido quando a magia é lançada. Este aprimoramento só pode ser usado uma vez.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> a arma causa +1d6 de dano de ácido, eletricidade, fogo ou frio, escolhido quando a magia é lançada. Este aprimoramento só pode ser usado uma vez.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1433,7 +1433,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o bônus de dano do aprimoramento acima para +2d6.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o bônus de dano do aprimoramento acima para +2d6.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1482,7 +1482,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda a execução para reação. Em vez do normal, você cria um escudo mágico que fornece +5 na Defesa contra o próximo ataque que sofrer (cumulativo com o bônus fornecido pelo efeito básico desta magia e armaduras).</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a execução para reação. Em vez do normal, você cria um escudo mágico que fornece +5 na Defesa contra o próximo ataque que sofrer (cumulativo com o bônus fornecido pelo efeito básico desta magia e armaduras).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1504,7 +1504,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus na Defesa em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus na Defesa em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -1527,7 +1527,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda a duração para um dia.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a duração para um dia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1576,7 +1576,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> fornece +1 nos testes de ataque com a arma.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> fornece +1 nos testes de ataque com a arma.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1598,7 +1598,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda a execução para ação de movimento.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a execução para ação de movimento.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1620,7 +1620,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+3 PM:</b> aumenta o bônus nos testes de ataque em +1.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> aumenta o bônus nos testes de ataque em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -1643,7 +1643,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+5 PM:</b> aumenta o bônus nos testes de ataque em +1.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> aumenta o bônus nos testes de ataque em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -1724,7 +1724,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> muda a execução para 1 minuto. Em vez do normal, você pode consultar uma divindade, fazendo uma pergunta sobre um evento que acontecerá até um dia no futuro. O mestre rola a chance de falha; com um resultado de 2 a 6, você recebe uma resposta, desde uma simples frase até uma profecia ou enigma. Em geral, este uso sempre oferece pistas, indicando um caminho a tomar para descobrir a resposta que se procura. Numa falha você não recebe resposta alguma. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a execução para 1 minuto. Em vez do normal, você pode consultar uma divindade, fazendo uma pergunta sobre um evento que acontecerá até um dia no futuro. O mestre rola a chance de falha; com um resultado de 2 a 6, você recebe uma resposta, desde uma simples frase até uma profecia ou enigma. Em geral, este uso sempre oferece pistas, indicando um caminho a tomar para descobrir a resposta que se procura. Numa falha você não recebe resposta alguma. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -1746,7 +1746,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+7 PM:</b> muda a execução para 10 minutos e a duração para 1 minuto. Em vez do normal, você consulta uma divindade, podendo fazer uma pergunta por rodada, desde que ela possa ser respondida com “sim”, “não” ou “não sei” (embora poderosos, os deuses não são oniscientes). O mestre rola a chance de falha para cada pergunta. Em caso de falha, a resposta também é “não sei”. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+7 PM: </b> muda a execução para 10 minutos e a duração para 1 minuto. Em vez do normal, você consulta uma divindade, podendo fazer uma pergunta por rodada, desde que ela possa ser respondida com “sim”, “não” ou “não sei” (embora poderosos, os deuses não são oniscientes). O mestre rola a chance de falha para cada pergunta. Em caso de falha, a resposta também é “não sei”. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -1768,7 +1768,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+7 PM:</b> o mestre rola 1d12; a magia só falha em um resultado 1.</p>`,
+            descricao: `<p><br/><b>+7 PM: </b> o mestre rola 1d12; a magia só falha em um resultado 1.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -1790,7 +1790,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+12 PM:</b> o mestre rola 1d20; a magia só falha em um resultado 1.</p>`,
+            descricao: `<p><br/><b>+12 PM: </b> o mestre rola 1d20; a magia só falha em um resultado 1.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -1839,7 +1839,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta os bônus na Defesa e em testes de resistência em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta os bônus na Defesa e em testes de resistência em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -1893,7 +1893,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o alcance em um fator de 10 (90m para 900m, 900m para 9km e assim por diante).</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o alcance em um fator de 10 (90m para 900m, 900m para 9km e assim por diante).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -1916,7 +1916,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> se escolher mensagem, o alvo pode enviar uma resposta de até 25 palavras para você até o fim de seu próximo turno.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> se escolher mensagem, o alvo pode enviar uma resposta de até 25 palavras para você até o fim de seu próximo turno.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1938,7 +1938,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> se escolher localização, muda a duração para cena. O alvo sabe onde você está mesmo que você mude de posição.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> se escolher localização, muda a duração para cena. O alvo sabe onde você está mesmo que você mude de posição.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -1960,7 +1960,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+3 PM:</b> aumenta o número de alvos em +1.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> aumenta o número de alvos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -2011,7 +2011,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alcance para curto.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alcance para curto.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -2033,7 +2033,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas. Você pode entender todas as criaturas afetadas, mas só pode ouvir os pensamentos de uma por vez.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas. Você pode entender todas as criaturas afetadas, mas só pode ouvir os pensamentos de uma por vez.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -2055,7 +2055,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alvo para 1 criatura. Em vez do normal, pode vasculhar os pensamentos do alvo para extrair informações. O alvo tem direito a um teste de Vontade para anular este efeito. O mestre decide se a criatura sabe ou não a informação que você procura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alvo para 1 criatura. Em vez do normal, pode vasculhar os pensamentos do alvo para extrair informações. O alvo tem direito a um teste de Vontade para anular este efeito. O mestre decide se a criatura sabe ou não a informação que você procura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2077,7 +2077,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alcance para pessoal e o alvo para você. Em vez do normal, você pode falar, entender e escrever qualquer idioma. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alcance para pessoal e o alvo para você. Em vez do normal, você pode falar, entender e escrever qualquer idioma. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -2126,7 +2126,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda a execução para 1 minuto e a duração para instantânea. Em vez do normal, você descobre 1d4+1 informações sobre os seguintes temas: terreno, animais, vegetais, minerais, cursos d’água e presença de criaturas antinaturais numa região natural em que você esteja. Você pode, por exemplo, descobrir a quantidade de cavernas (terreno), se uma planta rara existe (vegetais) e se há mortos-vivos (criaturas antinaturais) na região.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a execução para 1 minuto e a duração para instantânea. Em vez do normal, você descobre 1d4+1 informações sobre os seguintes temas: terreno, animais, vegetais, minerais, cursos d’água e presença de criaturas antinaturais numa região natural em que você esteja. Você pode, por exemplo, descobrir a quantidade de cavernas (terreno), se uma planta rara existe (vegetais) e se há mortos-vivos (criaturas antinaturais) na região.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -2148,7 +2148,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> aumenta o número de dados de auxílio em +2.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> aumenta o número de dados de auxílio em +2.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -2171,7 +2171,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+4 PM:</b> muda o tipo dos dados de auxílio para d6.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda o tipo dos dados de auxílio para d6.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -2193,7 +2193,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+8 PM:</b> muda o tipo dos dados de auxílio para d8.</p>`,
+            descricao: `<p><br/><b>+8 PM: </b> muda o tipo dos dados de auxílio para d8.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -2242,7 +2242,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda a execução para padrão e a duração para cena. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a execução para padrão e a duração para cena. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2264,7 +2264,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> além do normal, ao atacar você, um inimigo deve rolar dois dados e usar o pior resultado. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> além do normal, ao atacar você, um inimigo deve rolar dois dados e usar o pior resultado. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -2286,7 +2286,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+9 PM:</b> muda a execução para padrão, o alcance para curto, o alvo para criaturas escolhidas e a duração para cena. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> muda a execução para padrão, o alcance para curto, o alvo para criaturas escolhidas e a duração para cena. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -2314,7 +2314,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+9 PM:</b> muda a execução para padrão e a duração para um dia. Além do normal, você recebe um sexto sentido que o avisa de qualquer perigo ou ameaça. Você fica imune às condições surpreendido e desprevenido e recebe +10 na Defesa e Reflexos. Requer 5º círculo.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> muda a execução para padrão e a duração para um dia. Além do normal, você recebe um sexto sentido que o avisa de qualquer perigo ou ameaça. Você fica imune às condições surpreendido e desprevenido e recebe +10 na Defesa e Reflexos. Requer 5º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -2363,7 +2363,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o número de alvos em +1.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o número de alvos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -2386,7 +2386,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> muda a duração para um dia.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a duração para um dia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2435,7 +2435,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de dados de auxílio em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de dados de auxílio em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -2458,7 +2458,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+8 PM:</b> Muda os dados de auxílio para d12. Sempre que rolar um resultado 12 num desses dados, a entidade “suga” 2 PM de você. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+8 PM: </b> Muda os dados de auxílio para d12. Sempre que rolar um resultado 12 num desses dados, a entidade “suga” 2 PM de você. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -2507,7 +2507,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> você descobre também a raça ou espécie e o poder da criatura detectada (determinado pela aura dela). Criaturas de 1º a 6º nível ou ND geram aura tênue, criaturas de 7º a 12º nível ou ND geram aura moderada e criaturas de 13º ao 20º nível ou ND geram aura poderosa. Criaturas acima do 20º nível ou ND geram aura avassaladora.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> você descobre também a raça ou espécie e o poder da criatura detectada (determinado pela aura dela). Criaturas de 1º a 6º nível ou ND geram aura tênue, criaturas de 7º a 12º nível ou ND geram aura moderada e criaturas de 13º ao 20º nível ou ND geram aura poderosa. Criaturas acima do 20º nível ou ND geram aura avassaladora.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -2529,7 +2529,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, você não fica surpreso desprevenido contra perigos detectados com sucesso e recebe +5 em testes de resistência contra armadilhas. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, você não fica surpreso desprevenido contra perigos detectados com sucesso e recebe +5 em testes de resistência contra armadilhas. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2579,7 +2579,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> o globo mostra uma cena vista até um mês atrás.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> o globo mostra uma cena vista até um mês atrás.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2602,7 +2602,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> como acima, até um ano atrás.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> como acima, até um ano atrás.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2625,7 +2625,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> ao lançar a magia, você pode tocar um cadáver. O globo mostra a última cena vista por essa criatura.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> ao lançar a magia, você pode tocar um cadáver. O globo mostra a última cena vista por essa criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2648,7 +2648,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+4 PM:</b> muda o alcance para longo e o efeito para 10 globos. Todos mostram a mesma cena.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda o alcance para longo e o efeito para 10 globos. Todos mostram a mesma cena.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2703,7 +2703,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+4 PM:</b> muda a execução para um dia, o alcance para ilimitado e adiciona componente material (cuba de ouro cheia d’água e ingredientes mágicos, no valor de T$ 1.000). Você ainda precisa ter alguma informação sobre o alvo, como um nome, descrição ou localização.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda a execução para um dia, o alcance para ilimitado e adiciona componente material (cuba de ouro cheia d’água e ingredientes mágicos, no valor de T$ 1.000). Você ainda precisa ter alguma informação sobre o alvo, como um nome, descrição ou localização.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -2752,7 +2752,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de alvos em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de alvos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -2775,7 +2775,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> muda o alvo para 1 criatura. Em vez do normal, você cria um elo mental que permite que você veja e ouça pelos sentidos da criatura, se gastar uma ação de movimento. Uma criatura involuntária pode fazer um teste de Vontade para suprimir a magia por uma hora. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o alvo para 1 criatura. Em vez do normal, você cria um elo mental que permite que você veja e ouça pelos sentidos da criatura, se gastar uma ação de movimento. Uma criatura involuntária pode fazer um teste de Vontade para suprimir a magia por uma hora. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -2846,7 +2846,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> aumenta a área em um fator de 10 (90m para 900m, 900m para 9km e assim por diante).</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> aumenta a área em um fator de 10 (90m para 900m, 900m para 9km e assim por diante).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -2896,7 +2896,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> muda o alvo para 1 criatura e a duração para 1 hora. Em vez do normal, a criatura tocada descobre o caminho mais direto para entrar ou sair de um lugar. Assim, a magia pode ser usada para descobrir a rota até o relicário de uma catedral ou a saída mais próxima de uma masmorra (mas não para encontrar a localização de uma criatura ou objeto; a magia funciona apenas em relação a lugares). Caso a criatura demore mais de uma hora para percorrer o caminho, o conhecimento se perde.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o alvo para 1 criatura e a duração para 1 hora. Em vez do normal, a criatura tocada descobre o caminho mais direto para entrar ou sair de um lugar. Assim, a magia pode ser usada para descobrir a rota até o relicário de uma catedral ou a saída mais próxima de uma masmorra (mas não para encontrar a localização de uma criatura ou objeto; a magia funciona apenas em relação a lugares). Caso a criatura demore mais de uma hora para percorrer o caminho, o conhecimento se perde.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2945,7 +2945,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -2967,7 +2967,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> em vez do normal, o alvo recebe +2 nos três atributos mentais. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> em vez do normal, o alvo recebe +2 nos três atributos mentais. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -2989,7 +2989,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+7 PM:</b> em vez do normal, o alvo recebe +4 no atributo escolhido. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+7 PM: </b> em vez do normal, o alvo recebe +4 no atributo escolhido. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -3011,7 +3011,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+12 PM:</b> em vez do normal, o alvo recebe +4 nos três atributos mentais. Requer 5º círculo.</p>`,
+            descricao: `<p><br/><b>+12 PM: </b> em vez do normal, o alvo recebe +4 nos três atributos mentais. Requer 5º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -3060,7 +3060,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda a duração para cena. Em vez do normal, escolha um atributo. Sempre que o alvo fizer um teste de perícia baseado no atributo escolhido, pode rolar dois dados e ficar com o melhor resultado. Não se aplica a testes de ataque ou resistência. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a duração para cena. Em vez do normal, escolha um atributo. Sempre que o alvo fizer um teste de perícia baseado no atributo escolhido, pode rolar dois dados e ficar com o melhor resultado. Não se aplica a testes de ataque ou resistência. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -3082,7 +3082,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> como acima, mas, em vez de um atributo, escolha entre atributos físicos (Força, Destreza e Constituição) ou mentais (Inteligência, Sabedoria e Carisma). Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> como acima, mas, em vez de um atributo, escolha entre atributos físicos (Força, Destreza e Constituição) ou mentais (Inteligência, Sabedoria e Carisma). Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -3104,7 +3104,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alvo para criaturas escolhidas. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alvo para criaturas escolhidas. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -3153,7 +3153,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> muda a execução para reação, o alcance para curto, o alvo para 1 criatura e a duração para instantânea. Esta magia só pode ser usada em uma criatura que tenha acabado de fazer um teste. Obriga a criatura a fazer uma nova rolagem de dados e aceitar o novo resultado, seja ele um sucesso ou falha. Criaturas involuntárias têm direito a um teste de Vontade para negar o efeito.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a execução para reação, o alcance para curto, o alvo para 1 criatura e a duração para instantânea. Esta magia só pode ser usada em uma criatura que tenha acabado de fazer um teste. Obriga a criatura a fazer uma nova rolagem de dados e aceitar o novo resultado, seja ele um sucesso ou falha. Criaturas involuntárias têm direito a um teste de Vontade para negar o efeito.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -3175,7 +3175,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+10 PM:</b> muda a duração para um dia.</p>`,
+            descricao: `<p><br/><b>+10 PM: </b> muda a duração para um dia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -3225,7 +3225,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+10 PM:</b> além do normal, sua projeção é capaz de lançar magias que não precisem de componentes materiais e tenham duração diferente de sustentada. Sua forma fantasmagórica funciona como na magia Forma Etérea, sendo afetada por magias de abjuração e essência, mas as magias que ela lança podem afetar criaturas corpóreas.</p>`,
+            descricao: `<p><br/><b>+10 PM: </b> além do normal, sua projeção é capaz de lançar magias que não precisem de componentes materiais e tenham duração diferente de sustentada. Sua forma fantasmagórica funciona como na magia Forma Etérea, sendo afetada por magias de abjuração e essência, mas as magias que ela lança podem afetar criaturas corpóreas.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -3274,7 +3274,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> transforma o sonho do alvo em um pesadelo. A vítima deve fazer um teste de Vontade. Se falhar, não recupera PV ou PM pela noite, sofre 1d10 pontos de dano de trevas e acorda fatigada. A vítima recebe bônus ou penalidades em seu teste de resistência, dependendo do conhecimento que você tiver dela. Use os mesmos modificadores da magia Vidência.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> transforma o sonho do alvo em um pesadelo. A vítima deve fazer um teste de Vontade. Se falhar, não recupera PV ou PM pela noite, sofre 1d10 pontos de dano de trevas e acorda fatigada. A vítima recebe bônus ou penalidades em seu teste de resistência, dependendo do conhecimento que você tiver dela. Use os mesmos modificadores da magia Vidência.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -3296,7 +3296,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o número de alvos em +1. Todos os alvos compartilham um mesmo sonho (ou pesadelo) entre si e com você.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o número de alvos em +1. Todos os alvos compartilham um mesmo sonho (ou pesadelo) entre si e com você.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -3347,7 +3347,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> muda a execução para ação padrão, o alcance para toque e a duração para cena.',
+              '<br/><b>+1 PM: </b> muda a execução para ação padrão, o alcance para toque e a duração para cena.',
             e_aumenta: false,
             custo: 1,
             custo_material: 0,
@@ -3369,7 +3369,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+1 PM:</b> também fornece ao alvo camuflagem leve contra ataques à distância.',
+            descricao: '<br/><b>+1 PM: </b> também fornece ao alvo camuflagem leve contra ataques à distância.',
             e_aumenta: false,
             custo: 1,
             custo_material: 0,
@@ -3391,7 +3391,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+2 PM:</b> aumenta o bônus na Defesa em +1.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o bônus na Defesa em +1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -3415,7 +3415,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+2 PM:</b> muda a execução para ação padrão, o alcance para toque e a duração para cena. A magia cria uma conexão mística entre você e o alvo. Além do efeito normal, o alvo sofre metade do dano por ataques e efeitos; a outra metade do dano é transferida a você. Se o alvo sair de alcance curto de você, a magia é dissipada. Requer 2º círculo.',
+              '<br/><b>+2 PM: </b> muda a execução para ação padrão, o alcance para toque e a duração para cena. A magia cria uma conexão mística entre você e o alvo. Além do efeito normal, o alvo sofre metade do dano por ataques e efeitos; a outra metade do dano é transferida a você. Se o alvo sair de alcance curto de você, a magia é dissipada. Requer 2º círculo.',
             e_aumenta: false,
             custo: 2,
             custo_material: 0,
@@ -3437,7 +3437,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: '<br/><b>+3 PM:</b> muda a duração para um dia. Requer 2º círculo.',
+            descricao: '<br/><b>+3 PM: </b> muda a duração para um dia. Requer 2º círculo.',
             e_aumenta: false,
             custo: 3,
             custo_material: 0,
@@ -3486,7 +3486,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o bônus concedido em +1.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o bônus concedido em +1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -3510,7 +3510,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> muda a execução para reação, o alcance para curto e a duração para 1 rodada. Em vez do normal, o alvo recebe +5 no próximo teste de resistência que fizer (cumulativo com o efeito básico desta magia).',
+              '<br/><b>+2 PM: </b> muda a execução para reação, o alcance para curto e a duração para 1 rodada. Em vez do normal, o alvo recebe +5 no próximo teste de resistência que fizer (cumulativo com o efeito básico desta magia).',
             e_aumenta: false, // Não aumenta, apenas modifica e adiciona efeitos
             custo: 2,
             custo_material: 0,
@@ -3533,7 +3533,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+2 PM:</b> muda o alvo para área de esfera com 3m de raio. Todos os aliados dentro do círculo recebem o bônus da magia. Requer 2º círculo.',
+              '<br/><b>+2 PM: </b> muda o alvo para área de esfera com 3m de raio. Todos os aliados dentro do círculo recebem o bônus da magia. Requer 2º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o alvo
             custo: 2,
             custo_material: 0,
@@ -3555,7 +3555,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: '<br/><b>+5 PM:</b> torna o alvo imune a efeitos mentais e de medo. Requer 3º círculo.',
+            descricao: '<br/><b>+5 PM: </b> torna o alvo imune a efeitos mentais e de medo. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas adiciona imunidade
             custo: 5,
             custo_material: 0,
@@ -3605,7 +3605,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta a redução de dano em +5.',
+            descricao: '<br/><b>+2 PM: </b> aumenta a redução de dano em +5.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -3628,7 +3628,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> muda a duração para um dia. Requer 2º círculo.',
+            descricao: '<br/><b>+2 PM: </b> muda a duração para um dia. Requer 2º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica a duração
             custo: 2,
             custo_material: 0,
@@ -3651,7 +3651,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+5 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas. Requer 3º círculo.',
+              '<br/><b>+5 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica alcance e alvo
             custo: 5,
             custo_material: 0,
@@ -3674,7 +3674,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+5 PM:</b> muda o efeito para redução de dano contra todos os tipos listados na magia. Requer 3º círculo.',
+              '<br/><b>+5 PM: </b> muda o efeito para redução de dano contra todos os tipos listados na magia. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas expande o efeito
             custo: 5,
             custo_material: 0,
@@ -3696,7 +3696,8 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: '<br/><b>+9 PM:</b> muda o efeito para imunidade a um tipo listado na magia. Requer 4º círculo.',
+            descricao:
+              '<br/><b>+9 PM: </b> muda o efeito para imunidade a um tipo listado na magia. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas muda para imunidade
             custo: 9,
             custo_material: 0,
@@ -3747,7 +3748,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> além do normal, escolha um tipo de criatura entre animal, construto ou morto-vivo. Você não pode ser percebido por criaturas não inteligentes (Int –4 ou menor) do tipo escolhido.',
+              '<br/><b>+1 PM: </b> além do normal, escolha um tipo de criatura entre animal, construto ou morto-vivo. Você não pode ser percebido por criaturas não inteligentes (Int –4 ou menor) do tipo escolhido.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 1,
             custo_material: 0,
@@ -3770,7 +3771,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+9 PM:</b> também protege o alvo contra efeitos de área. Uma criatura que tente atacar uma área que inclua o alvo deve fazer o teste de Vontade; se falhar, não consegue e perde a ação. Ela só pode tentar novamente se o alvo sair da área.',
+              '<br/><b>+9 PM: </b> também protege o alvo contra efeitos de área. Uma criatura que tente atacar uma área que inclua o alvo deve fazer o teste de Vontade; se falhar, não consegue e perde a ação. Ela só pode tentar novamente se o alvo sair da área.',
             e_aumenta: false, // Não aumenta, apenas adiciona proteção contra efeitos de área
             custo: 9,
             custo_material: 0,
@@ -3820,7 +3821,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+5 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas.',
+            descricao: '<br/><b>+5 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas.',
             e_aumenta: false, // Não aumenta, apenas modifica alcance e alvo
             custo: 5,
             custo_material: 0,
@@ -3894,7 +3895,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> muda o alcance para curto e a duração para instantânea. Em vez do normal, a magia abre portas, baús e janelas trancadas, presas, barradas ou protegidas por Tranca Arcana (o efeito é dissipado) a sua escolha. Ela também afrouxa grilhões e solta correntes.',
+              '<br/><b>+1 PM: </b> muda o alcance para curto e a duração para instantânea. Em vez do normal, a magia abre portas, baús e janelas trancadas, presas, barradas ou protegidas por Tranca Arcana (o efeito é dissipado) a sua escolha. Ela também afrouxa grilhões e solta correntes.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -3916,7 +3917,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+5 PM:</b> aumenta a CD para abrir o alvo em +5.',
+            descricao: '<br/><b>+5 PM: </b> aumenta a CD para abrir o alvo em +5.',
             e_aumenta: true,
             aumenta: 0,
             custo: 5,
@@ -3940,7 +3941,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+5 PM:</b> muda o alvo para 1 objeto de qualquer tamanho, podendo afetar até mesmo os portões de um castelo. Requer 3º círculo.',
+              '<br/><b>+5 PM: </b> muda o alvo para 1 objeto de qualquer tamanho, podendo afetar até mesmo os portões de um castelo. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o alvo
             custo: 5,
             custo_material: 0,
@@ -3990,7 +3991,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> muda a execução para reação e a duração para instantânea. Em vez do normal, você recebe RD 30 contra o próximo dano que sofrer.',
+              '<br/><b>+1 PM: </b> muda a execução para reação e a duração para instantânea. Em vez do normal, você recebe RD 30 contra o próximo dano que sofrer.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -4012,7 +4013,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+3 PM:</b> muda os PV temporários ou a RD para 50. Requer 3º círculo.',
+            descricao: '<br/><b>+3 PM: </b> muda os PV temporários ou a RD para 50. Requer 3º círculo.',
             e_aumenta: false, // Aumenta os PV temporários ou a RD
             custo: 3,
             custo_material: 0,
@@ -4034,7 +4035,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+7 PM:</b> muda os PV temporários ou a RD para 70. Requer 4º círculo.',
+            descricao: '<br/><b>+7 PM: </b> muda os PV temporários ou a RD para 70. Requer 4º círculo.',
             e_aumenta: false, // Aumenta os PV temporários ou a RD
             custo: 7,
             custo_material: 0,
@@ -4057,7 +4058,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+7 PM:</b> muda o alcance para curto, o alvo para outra criatura ou objeto solto Enorme ou menor e a duração para sustentada. Em vez do normal, cria uma esfera imóvel e tremeluzente ao redor do alvo. Nenhuma criatura, objeto ou efeito de dano pode passar pela esfera, embora criaturas possam respirar normalmente. Criaturas na área podem fazer um teste de Reflexos para evitar serem aprisionadas e sempre que você se concentrar. Requer 4º círculo.',
+              '<br/><b>+7 PM: </b> muda o alcance para curto, o alvo para outra criatura ou objeto solto Enorme ou menor e a duração para sustentada. Em vez do normal, cria uma esfera imóvel e tremeluzente ao redor do alvo. Nenhuma criatura, objeto ou efeito de dano pode passar pela esfera, embora criaturas possam respirar normalmente. Criaturas na área podem fazer um teste de Reflexos para evitar serem aprisionadas e sempre que você se concentrar. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 7,
             custo_material: 0,
@@ -4085,7 +4086,7 @@ export class MagiaData {
           {
             id: 5,
             descricao:
-              '<br/><b>+9 PM:</b> como o aprimoramento acima, mas tudo dentro da esfera fica praticamente sem peso. Uma vez por rodada, você pode gastar uma ação livre para flutuar a esfera e seu conteúdo 9m em uma direção. Requer 4º círculo.',
+              '<br/><b>+9 PM: </b> como o aprimoramento acima, mas tudo dentro da esfera fica praticamente sem peso. Uma vez por rodada, você pode gastar uma ação livre para flutuar a esfera e seu conteúdo 9m em uma direção. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 9,
             custo_material: 0,
@@ -4175,7 +4176,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alcance para toque e o alvo para 1 criatura.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alcance para toque e o alvo para 1 criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -4197,7 +4198,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, o alvo fica com sentidos apurados; ele recebe +10 em todos os testes de Percepção.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, o alvo fica com sentidos apurados; ele recebe +10 em todos os testes de Percepção.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -4219,7 +4220,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, o alvo escuta falsidades; ele recebe +10 em todos os testes de Intuição.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, o alvo escuta falsidades; ele recebe +10 em todos os testes de Intuição.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -4241,7 +4242,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+4 PM:</b> além do normal, o alvo enxerga através de paredes e barreiras com 30cm de espessura ou menos (as paredes e barreiras parecem translúcidas).</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> além do normal, o alvo enxerga através de paredes e barreiras com 30cm de espessura ou menos (as paredes e barreiras parecem translúcidas).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -4290,7 +4291,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> recebe visão no escuro. </p>`,
+            descricao: `<p><br/><b>+1 PM: </b> recebe visão no escuro. </p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4312,7 +4313,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda a duração para um dia. </p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a duração para um dia. </p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4334,7 +4335,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> também pode enxergar objetos e criaturas invisíveis. Eles aparecem como formas translúcidas. </p>`,
+            descricao: `<p><br/><b>+2 PM: </b> também pode enxergar objetos e criaturas invisíveis. Eles aparecem como formas translúcidas. </p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4386,7 +4387,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+5 PM:</b> muda o efeito para que você não seja afetado.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o efeito para que você não seja afetado.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -4458,7 +4459,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, a CD para rastrear os alvos em terreno natural aumenta em +10.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, a CD para rastrear os alvos em terreno natural aumenta em +10.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4480,7 +4481,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus de deslocamento em +3m.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus de deslocamento em +3m.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -4530,7 +4531,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de meteoros que atingem a área, o que aumenta o dano em +2d6 de impacto e +2d6 de fogo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de meteoros que atingem a área, o que aumenta o dano em +2d6 de impacto e +2d6 de fogo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -4587,7 +4588,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+5 PM:</b> o elemental muda para Enorme e recebe dois tipos de parceiro indicados no seu elemento.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> o elemental muda para Enorme e recebe dois tipos de parceiro indicados no seu elemento.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -4610,7 +4611,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> você convoca um elemental de cada tipo. Quando lança a magia, você pode escolher se cada elemental vai auxiliar você ou um aliado no alcance. Requer 5º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> você convoca um elemental de cada tipo. Quando lança a magia, você pode escolher se cada elemental vai auxiliar você ou um aliado no alcance. Requer 5º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -4667,7 +4668,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+5 PM:</b> o monstro ganha deslocamento de escalada ou natação igual ao eu deslocamento terrestre.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> o monstro ganha deslocamento de escalada ou natação igual ao eu deslocamento terrestre.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4690,7 +4691,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o deslocamento do monstro em +3m.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o deslocamento do monstro em +3m.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -4714,7 +4715,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+1 PM:</b> muda o tipo de dano do ataque do monstro para ácido, fogo, frio ou eletricidade.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o tipo de dano do ataque do monstro para ácido, fogo, frio ou eletricidade.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4737,7 +4738,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta os PV do monstro em +10 para cada categoria de tamanho a partir de Pequeno (+10 PV para Pequeno, +20 PV para Médio etc.).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta os PV do monstro em +10 para cada categoria de tamanho a partir de Pequeno (+10 PV para Pequeno, +20 PV para Médio etc.).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -4761,7 +4762,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o tamanho do monstro para Médio. Ele tem For 4, Des 3, 45 PV, deslocamento 12m e seu ataque causa 2d6+6 pontos de dano.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o tamanho do monstro para Médio. Ele tem For 4, Des 3, 45 PV, deslocamento 12m e seu ataque causa 2d6+6 pontos de dano.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4784,7 +4785,7 @@ export class MagiaData {
           },
           {
             id: 6,
-            descricao: `<p><br/><b>+2 PM:</b> o monstro ganha resistência 5 contra dois tipos de dano (por exemplo, corte e frio).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> o monstro ganha resistência 5 contra dois tipos de dano (por exemplo, corte e frio).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4807,7 +4808,7 @@ export class MagiaData {
           },
           {
             id: 7,
-            descricao: `<p><br/><b>+4 PM:</b> o monstro ganha uma nova ordem: Arma de Sopro. Para dar essa ordem você gasta 1 PM, e faz o monstro causar o dobro de seu dano de ataque em um cone de 6m a partir de si (Reflexos reduz à metade).</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> o monstro ganha uma nova ordem: Arma de Sopro. Para dar essa ordem você gasta 1 PM, e faz o monstro causar o dobro de seu dano de ataque em um cone de 6m a partir de si (Reflexos reduz à metade).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4830,7 +4831,7 @@ export class MagiaData {
           },
           {
             id: 8,
-            descricao: `<p><br/><b>+5 PM:</b> aumenta o tamanho do monstro para Grande. Ele tem For 7, Des 2, 75 PV, deslocamento 12m e seu ataque causa 4d6+10 pontos de dano com 3m de alcance. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> aumenta o tamanho do monstro para Grande. Ele tem For 7, Des 2, 75 PV, deslocamento 12m e seu ataque causa 4d6+10 pontos de dano com 3m de alcance. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -4853,7 +4854,7 @@ export class MagiaData {
           },
           {
             id: 9,
-            descricao: `<p><br/><b>+9 PM:</b> o monstro ganha deslocamento de voo igual ao dobro do deslocamento.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> o monstro ganha deslocamento de voo igual ao dobro do deslocamento.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4876,7 +4877,7 @@ export class MagiaData {
           },
           {
             id: 10,
-            descricao: `<p><br/><b>+9 PM:</b> o monstro ganha imunidade contra dois tipos de dano.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> o monstro ganha imunidade contra dois tipos de dano.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -4899,7 +4900,7 @@ export class MagiaData {
           },
           {
             id: 11,
-            descricao: `<p><br/><b>+9 PM:</b> aumenta o tamanho do monstro para Enorme. Ele tem For 11, Des 1, 110 PV, deslocamento 15m e seu ataque causa 4d8+15 pontos de dano com 4,5m de alcance. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> aumenta o tamanho do monstro para Enorme. Ele tem For 11, Des 1, 110 PV, deslocamento 15m e seu ataque causa 4d8+15 pontos de dano com 4,5m de alcance. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -4922,7 +4923,7 @@ export class MagiaData {
           },
           {
             id: 12,
-            descricao: `<p><br/><b>+14 PM:</b> aumenta o tamanho do monstro para Colossal. Ele tem For 15, Des 0, 180 PV, deslocamento 15m e seu ataque causa 4d12+20 pontos de dano com 9m de alcance. Requer 5º círculo.</p>`,
+            descricao: `<p><br/><b>+14 PM: </b> aumenta o tamanho do monstro para Colossal. Ele tem For 15, Des 0, 180 PV, deslocamento 15m e seu ataque causa 4d12+20 pontos de dano com 9m de alcance. Requer 5º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -4973,7 +4974,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b>além do normal, até 1 hora após ter lançado a magia, você pode gastar uma ação de movimento para enviar o objeto de volta para o local em que ele estava antes.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b>além do normal, até 1 hora após ter lançado a magia, você pode gastar uma ação de movimento para enviar o objeto de volta para o local em que ele estava antes.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -4995,7 +4996,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b>muda o alvo para um baú Médio, a duração para permanente e adiciona sacrifício de 1 PM. Em vez do normal, você esconde o baú no Éter Entre Mundos, com até 20 espaços de equipamento. A magia faz com que qualquer objeto caiba no baú, independentementedo seu tamanho. Uma vez escondido, você pode convocar o baú para um espaço livre adjacente, ou de volta para o Éter, com uma ação padrão. Componente material: baú construído com matéria-prima da melhor qualidade (T$ 1.000). Você deve ter em mãos uma miniatura do baú, no valor de T$ 100, para invocar o baú verdadeiro.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b>muda o alvo para um baú Médio, a duração para permanente e adiciona sacrifício de 1 PM. Em vez do normal, você esconde o baú no Éter Entre Mundos, com até 20 espaços de equipamento. A magia faz com que qualquer objeto caiba no baú, independentementedo seu tamanho. Uma vez escondido, você pode convocar o baú para um espaço livre adjacente, ou de volta para o Éter, com uma ação padrão. Componente material: baú construído com matéria-prima da melhor qualidade (T$ 1.000). Você deve ter em mãos uma miniatura do baú, no valor de T$ 100, para invocar o baú verdadeiro.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -5017,7 +5018,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b>aumenta o número de alvos em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b>aumenta o número de alvos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -5040,7 +5041,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b>muda o alvo para 1 objeto de até 10 espaços. Um objeto muito grande ou pesado para aparecer em suas mãos surge em um espaço adjacente a sua escolha.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b>muda o alvo para 1 objeto de até 10 espaços. Um objeto muito grande ou pesado para aparecer em suas mãos surge em um espaço adjacente a sua escolha.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -5095,7 +5096,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta a quantidade do elemento em um passo (uma categoria de tamanho para água ou terra, +1 quadrado de 1,5m para ar e fogo).</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta a quantidade do elemento em um passo (uma categoria de tamanho para água ou terra, +1 quadrado de 1,5m para ar e fogo).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -5119,7 +5120,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> muda o efeito para alvo 1 criatura ou objeto e a resistência para Reflexos reduz à metade. Se escolher água ou terra, você arremessa o cubo ou objeto criado no alvo, causando 2d4 pontos de dano de impacto. Para cada categoria de tamanho acima de Minúsculo, o dano aumenta em um passo. O cubo se desfaz em seguida.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o efeito para alvo 1 criatura ou objeto e a resistência para Reflexos reduz à metade. Se escolher água ou terra, você arremessa o cubo ou objeto criado no alvo, causando 2d4 pontos de dano de impacto. Para cada categoria de tamanho acima de Minúsculo, o dano aumenta em um passo. O cubo se desfaz em seguida.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -5142,7 +5143,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+1 PM:</b> se escolheu fogo, aumenta o dano inicial de cada chama em +1d6.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> se escolheu fogo, aumenta o dano inicial de cada chama em +1d6.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -5194,7 +5195,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, uma criatura que falhe no teste de Reflexos fica agarrada (o enxame escala e cobre o corpo dela). A criatura pode gastar uma ação padrão e fazer um teste de Acrobacia ou Atletismo para escapar. Se você mover o enxame, a criatura fica livre.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, uma criatura que falhe no teste de Reflexos fica agarrada (o enxame escala e cobre o corpo dela). A criatura pode gastar uma ação padrão e fazer um teste de Acrobacia ou Atletismo para escapar. Se você mover o enxame, a criatura fica livre.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5217,7 +5218,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +1d12.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +1d12.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -5241,7 +5242,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o dano para trevas.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o dano para trevas.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5264,7 +5265,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+3 PM:</b> o enxame vira Enorme (quadrado de 6m de lado).</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> o enxame vira Enorme (quadrado de 6m de lado).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5287,7 +5288,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+3 PM:</b> o enxame ganha deslocamento de voo 18m e passa a ocupar um cubo ao invés de um quadrado.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> o enxame ganha deslocamento de voo 18m e passa a ocupar um cubo ao invés de um quadrado.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5310,7 +5311,7 @@ export class MagiaData {
           },
           {
             id: 6,
-            descricao: `<p><br/><b>+4 PM:</b> o enxame inclui parasitas que explodem e criam novos enxames. No início de cada um de seus turnos, role 1d6. Em um resultado 5 ou 6, um novo enxame surge adjacente a um já existente à sua escolha. Você pode mover todos os enxames com uma única ação de movimento, mas eles não podem ocupar o mesmo espaço. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> o enxame inclui parasitas que explodem e criam novos enxames. No início de cada um de seus turnos, role 1d6. Em um resultado 5 ou 6, um novo enxame surge adjacente a um já existente à sua escolha. Você pode mover todos os enxames com uma única ação de movimento, mas eles não podem ocupar o mesmo espaço. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5431,7 +5432,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +1d6+5.`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +1d6+5.`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -5455,7 +5456,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> muda o bônus adicional em Misticismo para +20. Requer 5º círculo.`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o bônus adicional em Misticismo para +20. Requer 5º círculo.`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -5506,7 +5507,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, criaturas do tipo animal em alcance curto da montaria devem fazer um teste de Vontade. Se passarem, ficam abaladas pela cena; se falharem, ficam apavoradas por 1d4 rodadas, depois abaladas pela cena.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, criaturas do tipo animal em alcance curto da montaria devem fazer um teste de Vontade. Se passarem, ficam abaladas pela cena; se falharem, ficam apavoradas por 1d4 rodadas, depois abaladas pela cena.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5529,7 +5530,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> muda a duração para permanente e adiciona penalidade de –3 PM.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a duração para permanente e adiciona penalidade de –3 PM.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5552,7 +5553,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+3 PM:</b> aumenta o tamanho da montaria em uma categoria. Isso também aumenta o número de criaturas que ela pode carregar — duas para uma criatura Enorme, seis para Colossal. Uma única criatura controla a montaria; as outras apenas são deslocadas.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> aumenta o tamanho da montaria em uma categoria. Isso também aumenta o número de criaturas que ela pode carregar — duas para uma criatura Enorme, seis para Colossal. Uma única criatura controla a montaria; as outras apenas são deslocadas.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -5604,7 +5605,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> a magia também funciona sob a água, criando uma nuvem de tinta.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> a magia também funciona sob a água, criando uma nuvem de tinta.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -5627,7 +5628,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> você pode escolher criaturas no alcance ao lançar a magia; elas enxergam através do efeito. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> você pode escolher criaturas no alcance ao lançar a magia; elas enxergam através do efeito. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5650,7 +5651,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> a nuvem tem um cheiro horrível. No início de seus turnos, qualquer criatura dentro dela, ou qualquer criatura com faro em alcance curto da nuvem, deve fazer um teste de Fortitude. Se falhar, fica enjoada por uma rodada.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> a nuvem tem um cheiro horrível. No início de seus turnos, qualquer criatura dentro dela, ou qualquer criatura com faro em alcance curto da nuvem, deve fazer um teste de Fortitude. Se falhar, fica enjoada por uma rodada.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5673,7 +5674,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> a nuvem tem um tom esverdeado e se torna cáustica. No início de seus turnos, criaturas dentro dela sofrem 2d4 pontos de dano de ácido.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> a nuvem tem um tom esverdeado e se torna cáustica. No início de seus turnos, criaturas dentro dela sofrem 2d4 pontos de dano de ácido.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5696,7 +5697,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+3 PM:</b> aumenta o dano de ácido em +2d4.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> aumenta o dano de ácido em +2d4.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -5720,7 +5721,7 @@ export class MagiaData {
           },
           {
             id: 6,
-            descricao: `<p><br/><b>+5 PM:</b> além do normal, a nuvem fica espessa, quase sólida. Qualquer criatura dentro dela tem seu deslocamento reduzido para 3m (independentemente de seu deslocamento normal) e sofre –2 em testes de ataque e rolagens de dano.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> além do normal, a nuvem fica espessa, quase sólida. Qualquer criatura dentro dela tem seu deslocamento reduzido para 3m (independentemente de seu deslocamento normal) e sofre –2 em testes de ataque e rolagens de dano.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5770,7 +5771,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alcance para médio.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alcance para médio.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5792,7 +5793,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alvo para você e uma criatura voluntária. Você pode escolher este aprimoramento mais vezes para aumentar o número de alvos adicionais em +1, mas deve estar tocando todos os alvos.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alvo para você e uma criatura voluntária. Você pode escolher este aprimoramento mais vezes para aumentar o número de alvos adicionais em +1, mas deve estar tocando todos os alvos.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -5815,7 +5816,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda a execução para reação. Em vez do normal, você recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, salta para um espaço adjacente (1,5m).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a execução para reação. Em vez do normal, você recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, salta para um espaço adjacente (1,5m).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5837,7 +5838,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> muda a execução para reação. Em vez do normal, você recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, salta para um espaço adjacente (1,5m).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a execução para reação. Em vez do normal, você recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, salta para um espaço adjacente (1,5m).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -5887,7 +5888,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> adiciona alvo (1 criatura). Você cria uma semiplano labiríntico e expulsa o alvo para ele. A cada rodada, a vítima tem direito a um teste de Investigação ou Sobrevivência, com bônus cumulativo de +1 para cada teste já realizado, para escapar do labirinto. Quando o alvo escapa, a magia termina e o alvo reaparece no plano material no mesmo local onde estava quando a magia foi lançada. Magias como Salto Dimensional e Teletransporte não ajudam a escapar do labirinto, mas Viagem Planar, sim.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> adiciona alvo (1 criatura). Você cria uma semiplano labiríntico e expulsa o alvo para ele. A cada rodada, a vítima tem direito a um teste de Investigação ou Sobrevivência, com bônus cumulativo de +1 para cada teste já realizado, para escapar do labirinto. Quando o alvo escapa, a magia termina e o alvo reaparece no plano material no mesmo local onde estava quando a magia foi lançada. Magias como Salto Dimensional e Teletransporte não ajudam a escapar do labirinto, mas Viagem Planar, sim.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -5910,7 +5911,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> muda a duração para permanente e adiciona componente material (maquete do semiplano feita de materiais preciosos no valor de T$ 5.000). Você pode lançar a magia diversas vezes para aumentar as dimensões do semiplano em +30m de lado a cada vez.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda a duração para permanente e adiciona componente material (maquete do semiplano feita de materiais preciosos no valor de T$ 5.000). Você pode lançar a magia diversas vezes para aumentar as dimensões do semiplano em +30m de lado a cada vez.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -5964,7 +5965,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+4 PM:</b> muda a duração para um dia ou até ser descarregada. O espírito realiza uma tarefa a sua escolha que exija até um dia. O custo do pagamento aumenta para T$ 500. O resto segue normal.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda a duração para um dia ou até ser descarregada. O espírito realiza uma tarefa a sua escolha que exija até um dia. O custo do pagamento aumenta para T$ 500. O resto segue normal.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -5987,7 +5988,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+9 PM:</b> muda a duração para 1 semana ou até ser descarregada. O espírito realiza uma tarefa que exija até uma semana. O custo do pagamento aumenta para T$ 1.000. O resto segue normal.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> muda a duração para 1 semana ou até ser descarregada. O espírito realiza uma tarefa que exija até uma semana. O custo do pagamento aumenta para T$ 1.000. O resto segue normal.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -6038,7 +6039,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de servos conjurados em 1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de servos conjurados em 1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -6062,7 +6063,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> você pode comandar os servos para realizar uma única tarefa no seu lugar. Em termos de jogo, eles passam automaticamente em um teste de perícia com CD máxima igual ao seu nível, +2 para cada servo conjurado. O tempo necessário para realizar a tarefa é o tempo do uso da perícia em questão. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> você pode comandar os servos para realizar uma única tarefa no seu lugar. Em termos de jogo, eles passam automaticamente em um teste de perícia com CD máxima igual ao seu nível, +2 para cada servo conjurado. O tempo necessário para realizar a tarefa é o tempo do uso da perícia em questão. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -6112,7 +6113,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alcance para pessoal, o alvo para você, a duração para cena e a resistência para nenhuma. Em vez do normal, seus ataques corpo a corpo passam a acertar inimigos distantes. Seu alcance natural aumenta em 3m; uma criatura Média pode atacar adversários a até 4,5m, por exemplo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alcance para pessoal, o alvo para você, a duração para cena e a resistência para nenhuma. Em vez do normal, seus ataques corpo a corpo passam a acertar inimigos distantes. Seu alcance natural aumenta em 3m; uma criatura Média pode atacar adversários a até 4,5m, por exemplo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -6134,7 +6135,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +1d6.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +1d6.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -6157,7 +6158,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+4 PM:</b> aumenta o empurrão em +3m.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> aumenta o empurrão em +3m.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -6180,7 +6181,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+5 PM:</b> muda o tipo do dano para essência.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o tipo do dano para essência.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -6232,7 +6233,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> muda a execução para ação padrão, o alcance para pessoal, o alvo para você, a duração para cena e a resistência para nenhuma. Em vez do normal, qualquer criatura ou objeto invisível em alcance curto se torna visível. Isso não dissipa o efeito mágico; se sair do seu alcance, a criatura ou objeto voltam a ficar invisíveis.',
+              '<br/><b>+1 PM: </b> muda a execução para ação padrão, o alcance para pessoal, o alvo para você, a duração para cena e a resistência para nenhuma. Em vez do normal, qualquer criatura ou objeto invisível em alcance curto se torna visível. Isso não dissipa o efeito mágico; se sair do seu alcance, a criatura ou objeto voltam a ficar invisíveis.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -6255,7 +6256,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+3 PM:</b> muda a penalidade nas perícias para –10 (se passar na resistência) e –20 (se falhar). Requer 4º círculo.',
+              '<br/><b>+3 PM: </b> muda a penalidade nas perícias para –10 (se passar na resistência) e –20 (se falhar). Requer 4º círculo.',
             e_aumenta: false, // Aumenta a penalidade nas perícias
             custo: 3,
             custo_material: 0,
@@ -6278,7 +6279,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+7 PM:</b> muda a duração para permanente e adiciona componente material (balança de prata no valor de T$ 5.000).',
+              '<br/><b>+7 PM: </b> muda a duração para permanente e adiciona componente material (balança de prata no valor de T$ 5.000).',
             e_aumenta: false, // Não aumenta, apenas modifica a duração e adiciona componente material
             custo: 7,
             custo_material: 5000, // custo em T$ de material
@@ -6329,7 +6330,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+12 PM:</b> muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todas as magias na área são automaticamente dissipadas e todos os itens mágicos na área, exceto aqueles que você estiver carregando, viram itens mundanos por uma cena (com direito a um teste de Vontade para evitar esse efeito). Requer 5º círculo.',
+              '<br/><b>+12 PM: </b> muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todas as magias na área são automaticamente dissipadas e todos os itens mágicos na área, exceto aqueles que você estiver carregando, viram itens mundanos por uma cena (com direito a um teste de Vontade para evitar esse efeito). Requer 5º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 12,
             custo_material: 0,
@@ -6378,7 +6379,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, criaturas que falhem na resistência também ficam imóveis.`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, criaturas que falhem na resistência também ficam imóveis.`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -6400,7 +6401,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, no início de seus turnos a magia afeta novamente qualquer criatura na área, exigindo um novo teste de Reflexos. Requer 2º círculo.`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, no início de seus turnos a magia afeta novamente qualquer criatura na área, exigindo um novo teste de Reflexos. Requer 2º círculo.`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -6422,7 +6423,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta a área em +1 cubo de 1,5m.`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta a área em +1 cubo de 1,5m.`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -6474,7 +6475,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> além do normal, os limites do domo são envoltos por uma fumaça escura e espessa, que impede criaturas do lado de fora de enxergar ou ouvir o que está dentro. Criaturas do lado de dentro enxergam e ouvem normalmente o que está do lado de fora. A fumaça também bloqueia magias de adivinhação.',
+              '<br/><b>+1 PM: </b> além do normal, os limites do domo são envoltos por uma fumaça escura e espessa, que impede criaturas do lado de fora de enxergar ou ouvir o que está dentro. Criaturas do lado de dentro enxergam e ouvem normalmente o que está do lado de fora. A fumaça também bloqueia magias de adivinhação.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 1,
             custo_material: 0,
@@ -6497,7 +6498,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+3 PM:</b> em vez do normal, cria uma cabana que comporta até 10 criaturas Médias. Descansar nesse espaço concede recuperação confortável (recupera PV e PM igual ao dobro do nível). Para todos os efeitos é uma cabana normal, com paredes de madeira, telhado, uma porta, duas janelas e alguma mobília (camas, uma mesa com bancos e uma lareira). A porta e as janelas têm 15 PV, RD 5 e são protegidas por um efeito idêntico à magia Tranca Arcana. As paredes têm 200 PV e RD 5.',
+              '<br/><b>+3 PM: </b> em vez do normal, cria uma cabana que comporta até 10 criaturas Médias. Descansar nesse espaço concede recuperação confortável (recupera PV e PM igual ao dobro do nível). Para todos os efeitos é uma cabana normal, com paredes de madeira, telhado, uma porta, duas janelas e alguma mobília (camas, uma mesa com bancos e uma lareira). A porta e as janelas têm 15 PV, RD 5 e são protegidas por um efeito idêntico à magia Tranca Arcana. As paredes têm 200 PV e RD 5.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -6520,7 +6521,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+3 PM:</b> em vez do normal, cria um espaço extradimensional, similar a uma caverna vazia e escura, que comporta até 10 criaturas Médias. A entrada para o espaço precisa estar desenhada em um objeto fixo como uma grande pedra ou árvore. Qualquer criatura que atravesse a entrada consegue entrar no espaço. Nenhum efeito a partir do mundo real afeta o espaço e vice-versa, mas aqueles que estiverem dentro podem observar o mundo real como se uma janela de 1m estivesse centrada na entrada. Qualquer coisa que esteja no espaço extradimensional surge no mundo real na área vazia mais próxima da entrada quando a duração da acaba. Requer 3º círculo.',
+              '<br/><b>+3 PM: </b> em vez do normal, cria um espaço extradimensional, similar a uma caverna vazia e escura, que comporta até 10 criaturas Médias. A entrada para o espaço precisa estar desenhada em um objeto fixo como uma grande pedra ou árvore. Qualquer criatura que atravesse a entrada consegue entrar no espaço. Nenhum efeito a partir do mundo real afeta o espaço e vice-versa, mas aqueles que estiverem dentro podem observar o mundo real como se uma janela de 1m estivesse centrada na entrada. Qualquer coisa que esteja no espaço extradimensional surge no mundo real na área vazia mais próxima da entrada quando a duração da acaba. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -6543,7 +6544,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+9 PM:</b> em vez do normal, cria uma mansão extradimensional que comporta até 100 criaturas Médias, com quartos luxuosos, comida e bebida e dez servos fantasmagóricos (como na Servos Invisíveis). Descansar na mansão concede recuperação luxuosa (recupera PV e PM igual ao triplo do nível). A mansão tem uma única entrada, uma porta feita de luz. Você pode deixá-la visível ou invisível como uma ação livre e apenas criaturas escolhidas por você podem passar. Requer 4º círculo.',
+              '<br/><b>+9 PM: </b> em vez do normal, cria uma mansão extradimensional que comporta até 100 criaturas Médias, com quartos luxuosos, comida e bebida e dez servos fantasmagóricos (como na Servos Invisíveis). Descansar na mansão concede recuperação luxuosa (recupera PV e PM igual ao triplo do nível). A mansão tem uma única entrada, uma porta feita de luz. Você pode deixá-la visível ou invisível como uma ação livre e apenas criaturas escolhidas por você podem passar. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 9,
             custo_material: 0,
@@ -6597,7 +6598,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de alvos em +5.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de alvos em +5.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -6620,7 +6621,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> em vez do normal, a magia teletransporta os alvos para seu santuário — um local familiar e previamente preparado. A magia pode ser usada sem limite de distância ou necessidade de testes, mas apenas dentro do mesmo plano. Preparar um local como seu santuário exige um ritual de um dia e o gasto de T$ 1.000. Você só pode ter um santuário por vez.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> em vez do normal, a magia teletransporta os alvos para seu santuário — um local familiar e previamente preparado. A magia pode ser usada sem limite de distância ou necessidade de testes, mas apenas dentro do mesmo plano. Preparar um local como seu santuário exige um ritual de um dia e o gasto de T$ 1.000. Você só pode ter um santuário por vez.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -6642,7 +6643,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+9 PM:</b> muda a execução para ação completa, a duração para cena e adiciona sacrifício de 1 PM. Em vez do normal, você cria um círculo de 1,5m de diâmetro no chão, que transporta qualquer criatura que pisar nele. O destino é escolhido quando a magia é lançada e pode ser qualquer lugar, em qualquer mundo, sem a necessidade de testes, desde que seja conhecido por você. O círculo é tênue e praticamente invisível. Você pode marcá-lo de alguma forma (por exemplo, lançando-o sobre uma plataforma elevada). Se não fizer isso, alguém pode pisar nele por acidente. Junte isso a um destino hostil e você terá uma armadilha bastante eficaz! Requer 5º círculo.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> muda a execução para ação completa, a duração para cena e adiciona sacrifício de 1 PM. Em vez do normal, você cria um círculo de 1,5m de diâmetro no chão, que transporta qualquer criatura que pisar nele. O destino é escolhido quando a magia é lançada e pode ser qualquer lugar, em qualquer mundo, sem a necessidade de testes, desde que seja conhecido por você. O círculo é tênue e praticamente invisível. Você pode marcá-lo de alguma forma (por exemplo, lançando-o sobre uma plataforma elevada). Se não fizer isso, alguém pode pisar nele por acidente. Junte isso a um destino hostil e você terá uma armadilha bastante eficaz! Requer 5º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -6691,7 +6692,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para toque, o alvo para até cinco criaturas e a duração para instantânea. Os alvos entram em uma planta (de tamanho Médio ou maior) e saem em outra planta do mesmo tamanho a até 100km de distância, especificada em direção e distância aproximadas (como “50km ao norte”).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para toque, o alvo para até cinco criaturas e a duração para instantânea. Os alvos entram em uma planta (de tamanho Médio ou maior) e saem em outra planta do mesmo tamanho a até 100km de distância, especificada em direção e distância aproximadas (como “50km ao norte”).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -6741,7 +6742,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alvo para até cinco criaturas voluntárias que você esteja tocando.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alvo para até cinco criaturas voluntárias que você esteja tocando.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -6790,7 +6791,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alvo para 1 cadáver e a duração para 1 semana. O cadáver não se decompõe nem pode ser transformado em morto-vivo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alvo para 1 cadáver e a duração para 1 semana. O cadáver não se decompõe nem pode ser transformado em morto-vivo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -6812,7 +6813,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -6867,7 +6868,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alvo para 1 criatura.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alvo para 1 criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -6889,7 +6890,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta a quantidade de alvos em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta a quantidade de alvos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -6939,7 +6940,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+4 PM:</b> muda o círculo da magia concedida para 3º e a penalidade de PM para –6.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda o círculo da magia concedida para 3º e a penalidade de PM para –6.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -6988,7 +6989,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> em vez do normal, as condições adquiridas são debilitado e esmorecido.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> em vez do normal, as condições adquiridas são debilitado e esmorecido.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -7010,7 +7011,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> em vez do normal, afeta qualquer tipo de criatura.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> em vez do normal, afeta qualquer tipo de criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -7032,7 +7033,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+3 PM:</b> além do normal, criaturas que falhem na resistência ficam aos prantos (pasmos) por 1 rodada (apenas uma vez por cena). Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> além do normal, criaturas que falhem na resistência ficam aos prantos (pasmos) por 1 rodada (apenas uma vez por cena). Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -7081,7 +7082,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+4 PM:</b> muda o alvo para 1 escultura mundana inanimada. Além do normal, o alvo tem as mesmas características de um construto.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda o alvo para 1 escultura mundana inanimada. Além do normal, o alvo tem as mesmas características de um construto.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -7103,7 +7104,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+4 PM:</b> muda a duração para permanente e adiciona penalidade de –3 PM.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda a duração para permanente e adiciona penalidade de –3 PM.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -7154,7 +7155,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+2 PM:</b> além do normal, o alvo pode caminhar sobre a água ou outros líquidos com seu deslocamento normal. Entretanto, isso não protege contra qualquer efeito que o líquido possa causar (o alvo pode andar sobre lava, mas ainda vai sofrer dano).',
+              '<br/><b>+2 PM: </b> além do normal, o alvo pode caminhar sobre a água ou outros líquidos com seu deslocamento normal. Entretanto, isso não protege contra qualquer efeito que o líquido possa causar (o alvo pode andar sobre lava, mas ainda vai sofrer dano).',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 2,
             custo_material: 0,
@@ -7176,7 +7177,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> além do normal, o alvo pode escolher 20 em todos os testes de Atletismo.',
+            descricao: '<br/><b>+2 PM: </b> além do normal, o alvo pode escolher 20 em todos os testes de Atletismo.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 2,
             custo_material: 0,
@@ -7199,7 +7200,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+2 PM:</b> além do normal, o alvo pode escolher 20 em todos os testes de Acrobacia e pode fazer todas as manobras desta perícia mesmo sem treinamento.',
+              '<br/><b>+2 PM: </b> além do normal, o alvo pode escolher 20 em todos os testes de Acrobacia e pode fazer todas as manobras desta perícia mesmo sem treinamento.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 2,
             custo_material: 0,
@@ -7221,7 +7222,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: '<br/><b>+5 PM:</b> muda o alcance para curto e o alvo para até 5 criaturas.',
+            descricao: '<br/><b>+5 PM: </b> muda o alcance para curto e o alvo para até 5 criaturas.',
             e_aumenta: false, // Não aumenta, apenas modifica o alcance e o alvo
             custo: 5,
             custo_material: 0,
@@ -7243,7 +7244,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: '<br/><b>+5 PM:</b> pode dissipar Aprisionamento.',
+            descricao: '<br/><b>+5 PM: </b> pode dissipar Aprisionamento.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 5,
             custo_material: 0,
@@ -7293,7 +7294,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em +2d6.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em +2d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -7317,7 +7318,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> muda o alvo para “você” e o alcance para “pessoal”. Ao invés do normal, escolha uma magia de 1º círculo que você conhece e pode lançar, com tempo de execução de uma ação padrão ou menor. Você escreve a runa em seu corpo e especifica uma condição de ativação como, por exemplo, “quando eu for alvo de um ataque” ou “quando for alvo de uma”. Quando a condição for cumprida, você pode ativar a runa e lançar a magia escolhida como uma reação. Você só pode escrever uma runa em seu corpo ao mesmo tempo.',
+              '<br/><b>+1 PM: </b> muda o alvo para “você” e o alcance para “pessoal”. Ao invés do normal, escolha uma magia de 1º círculo que você conhece e pode lançar, com tempo de execução de uma ação padrão ou menor. Você escreve a runa em seu corpo e especifica uma condição de ativação como, por exemplo, “quando eu for alvo de um ataque” ou “quando for alvo de uma”. Quando a condição for cumprida, você pode ativar a runa e lançar a magia escolhida como uma reação. Você só pode escrever uma runa em seu corpo ao mesmo tempo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -7340,7 +7341,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+3 PM:</b> como o aprimoramento anterior, mas você pode escolher magias de 2º círculo. Requer 3º círculo.',
+              '<br/><b>+3 PM: </b> como o aprimoramento anterior, mas você pode escolher magias de 2º círculo. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -7390,7 +7391,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+4 PM:</b> muda o efeito para afetar magias de até 3º círculo. Requer 4º círculo.',
+            descricao: '<br/><b>+4 PM: </b> muda o efeito para afetar magias de até 3º círculo. Requer 4º círculo.',
             e_aumenta: false, // Aumenta o nível das magias afetadas
             custo: 4,
             custo_material: 0,
@@ -7412,7 +7413,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+9 PM:</b> muda o efeito para afetar magias de até 4º círculo. Requer 5º círculo.',
+            descricao: '<br/><b>+9 PM: </b> muda o efeito para afetar magias de até 4º círculo. Requer 5º círculo.',
             e_aumenta: false, // Aumenta o nível das magias afetadas
             custo: 9,
             custo_material: 0,
@@ -7463,7 +7464,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> em vez de flutuar no ponto em que foi conjurado, o disco flutua atrás de você, mantendo-se sempre adjacente.',
+              '<br/><b>+1 PM: </b> em vez de flutuar no ponto em que foi conjurado, o disco flutua atrás de você, mantendo-se sempre adjacente.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -7485,7 +7486,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+4 PM:</b> muda a duração para um dia.',
+            descricao: '<br/><b>+4 PM: </b> muda a duração para um dia.',
             e_aumenta: false, // Não aumenta, apenas modifica a duração
             custo: 4,
             custo_material: 0,
@@ -7587,7 +7588,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+4 PM:</b> muda o alvo para área de cubo de 9m. Qualquer criatura ou objeto na área recebe o efeito da magia enquanto estiver dentro dela.',
+              '<br/><b>+4 PM: </b> muda o alvo para área de cubo de 9m. Qualquer criatura ou objeto na área recebe o efeito da magia enquanto estiver dentro dela.',
             e_aumenta: false, // Não aumenta, apenas modifica o alvo
             custo: 4,
             custo_material: 0,
@@ -7609,7 +7610,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+4 PM:</b> muda a duração para 1 semana.',
+            descricao: '<br/><b>+4 PM: </b> muda a duração para 1 semana.',
             e_aumenta: false, // Não aumenta, apenas modifica a duração
             custo: 4,
             custo_material: 0,
@@ -7687,7 +7688,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+2 PM:</b> a cúpula impede criaturas de se aproximarem a menos de 4,5m de você (ou seja, deve haver dois quadrados entre você e as criaturas).',
+              '<br/><b>+2 PM: </b> a cúpula impede criaturas de se aproximarem a menos de 4,5m de você (ou seja, deve haver dois quadrados entre você e as criaturas).',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -7710,7 +7711,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+5 PM:</b> além do normal, criaturas afetadas também precisam fazer o teste de resistência se fizerem um ataque ou efeito à distância você. Se falharem, o efeito é desviado pela cúpula. Requer 5º círculo.',
+              '<br/><b>+5 PM: </b> além do normal, criaturas afetadas também precisam fazer o teste de resistência se fizerem um ataque ou efeito à distância você. Se falharem, o efeito é desviado pela cúpula. Requer 5º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -7760,7 +7761,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+5 PM:</b> muda o alcance para curto e o alvo para 1 criatura.',
+            descricao: '<br/><b>+5 PM: </b> muda o alcance para curto e o alvo para 1 criatura.',
             e_aumenta: false, // Não aumenta, apenas modifica o alcance e o alvo
             custo: 5,
             custo_material: 0,
@@ -7810,7 +7811,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+4 PM:</b> muda o bônus para +10. Requer 4º círculo.',
+            descricao: '<br/><b>+4 PM: </b> muda o bônus para +10. Requer 4º círculo.',
             e_aumenta: false, // Aumenta o bônus em testes de resistência
             custo: 4,
             custo_material: 0,
@@ -7833,7 +7834,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+4 PM:</b> em vez do normal, o alvo fica imune a uma escola de magia a sua escolha. Requer 4º Círculo.',
+              '<br/><b>+4 PM: </b> em vez do normal, o alvo fica imune a uma escola de magia a sua escolha. Requer 4º Círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -7856,7 +7857,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+9 PM:</b> em vez do normal, o alvo fica imune a duas escolas de magia a sua escolha. Requer 5º Círculo.',
+              '<br/><b>+9 PM: </b> em vez do normal, o alvo fica imune a duas escolas de magia a sua escolha. Requer 5º Círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 9,
             custo_material: 0,
@@ -7906,7 +7907,8 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+3 PM:</b> o objeto oferece o mesmo bônus em testes de resistência. Requer 3º círculo.',
+            descricao:
+              '<br/><b>+3 PM: </b> o objeto oferece o mesmo bônus em testes de resistência. Requer 3º círculo.',
             e_aumenta: false, // Aumenta o bônus em testes de resistência
             custo: 3,
             custo_material: 0,
@@ -7928,7 +7930,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+4 PM:</b> aumenta o bônus em +1.',
+            descricao: '<br/><b>+4 PM: </b> aumenta o bônus em +1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 4,
@@ -7951,7 +7953,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+7 PM:</b> o objeto também oferece redução de dano 5. Requer 4º círculo.',
+            descricao: '<br/><b>+7 PM: </b> o objeto também oferece redução de dano 5. Requer 4º círculo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 7,
@@ -8001,7 +8003,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> em vez do normal, você sugere uma ação para o alvo e ele obedece. A sugestão deve ser feita de modo que pareça aceitável, a critério do mestre. Pedir ao alvo que pule de um precipício, por exemplo, dissipa a magia. Já sugerir a um guarda que descanse um pouco, de modo que você e seus aliados passem por ele, é aceitável. Quando o alvo executa a ação, a magia termina. Você pode determinar uma condição específica para a sugestão: por exemplo, que um rico mercador doe suas moedas para o primeiro mendigo que encontrar.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> em vez do normal, você sugere uma ação para o alvo e ele obedece. A sugestão deve ser feita de modo que pareça aceitável, a critério do mestre. Pedir ao alvo que pule de um precipício, por exemplo, dissipa a magia. Já sugerir a um guarda que descanse um pouco, de modo que você e seus aliados passem por ele, é aceitável. Quando o alvo executa a ação, a magia termina. Você pode determinar uma condição específica para a sugestão: por exemplo, que um rico mercador doe suas moedas para o primeiro mendigo que encontrar.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -8023,7 +8025,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alvo para 1 espírito ou monstro. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alvo para 1 espírito ou monstro. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -8045,7 +8047,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> afeta todos os alvos dentro do alcance.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> afeta todos os alvos dentro do alcance.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -8094,7 +8096,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o bônus para +6.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o bônus para +6.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -8165,7 +8167,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> como o normal, mas alvos que passem na resistência não sabem que foram vítimas de uma magia.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> como o normal, mas alvos que passem na resistência não sabem que foram vítimas de uma magia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -8187,7 +8189,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alvo para animais ou humanoides escolhidos.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alvo para animais ou humanoides escolhidos.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -8209,7 +8211,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> muda a duração para sustentada.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a duração para sustentada.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -8231,7 +8233,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+2 PM:</b> também afeta espíritos e monstros na área. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> também afeta espíritos e monstros na área. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -8253,7 +8255,7 @@ export class MagiaData {
           },
           {
             id: 6,
-            descricao: `<p><br/><b>+2 PM:</b> também afeta construtos, espíritos, monstros e mortos-vivos na área. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> também afeta construtos, espíritos, monstros e mortos-vivos na área. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -8303,7 +8305,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<br/><b>+1 PM:</b> muda o alvo para 1 espírito.`,
+            descricao: `<br/><b>+1 PM: </b> muda o alvo para 1 espírito.`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -8325,7 +8327,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<br/><b>+2 PM:</b> aumenta o número de alvos em +1.`,
+            descricao: `<br/><b>+2 PM: </b> aumenta o número de alvos em +1.`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -8348,7 +8350,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<br/><b>+3 PM:</b> muda o alvo para 1 criatura. Requer 4º círculo.`,
+            descricao: `<br/><b>+3 PM: </b> muda o alvo para 1 criatura. Requer 4º círculo.`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -8398,7 +8400,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o número de alvos em +1.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o número de alvos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -8450,7 +8452,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> muda a duração para um dia. Se não estiver em combate, a criatura só pode fazer o teste de Vontade a cada hora. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a duração para um dia. Se não estiver em combate, a criatura só pode fazer o teste de Vontade a cada hora. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -8473,7 +8475,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> sempre que o alvo fizer o teste de Vontade e falhar, a marca causa 3d6 pontos de dano psíquico. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> sempre que o alvo fizer o teste de Vontade e falhar, a marca causa 3d6 pontos de dano psíquico. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -8553,7 +8555,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b>muda o alcance para toque, a duração para permanente e adiciona penalidade de –1 PM. Em vez do normal, você inscreve uma marca (como uma tatuagem) na pele do alvo e escolhe um tipo de ação que ativará a marca. Normalmente, será cometer um crime (roubar, matar...) ou outra coisa contrária às Obrigações & Restrições de sua divindade. Sempre que a marca é ativada, o alvo recebe uma penalidade cumulativa de –2 em todos os testes. Muitas vezes, portar essa marca é um estigma por si só, já que esta magia normalmente é lançada em criminosos ou traidores. Uma magia que dissipe outras suprime a marca e suas penalidades por um dia; elas só podem ser totalmente removidas pelo conjurador original ou pela magia Purificação.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b>muda o alcance para toque, a duração para permanente e adiciona penalidade de –1 PM. Em vez do normal, você inscreve uma marca (como uma tatuagem) na pele do alvo e escolhe um tipo de ação que ativará a marca. Normalmente, será cometer um crime (roubar, matar...) ou outra coisa contrária às Obrigações & Restrições de sua divindade. Sempre que a marca é ativada, o alvo recebe uma penalidade cumulativa de –2 em todos os testes. Muitas vezes, portar essa marca é um estigma por si só, já que esta magia normalmente é lançada em criminosos ou traidores. Uma magia que dissipe outras suprime a marca e suas penalidades por um dia; elas só podem ser totalmente removidas pelo conjurador original ou pela magia Purificação.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -8576,7 +8578,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+4 PM:</b> aumenta a duração para 1 ano ou até ser descarregada.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> aumenta a duração para 1 ano ou até ser descarregada.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -8627,7 +8629,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta a área iluminada em +3m de raio.',
+            descricao: '<br/><b>+1 PM: </b> aumenta a área iluminada em +3m de raio.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -8646,7 +8648,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> muda a duração para um dia.',
+            descricao: '<br/><b>+2 PM: </b> muda a duração para um dia.',
             e_aumenta: false, // Apenas altera a duração
             custo: 2,
             custo_material: 0,
@@ -8665,7 +8667,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+2 PM:</b> muda a duração para permanente e adiciona componente material (pó de rubi no valor de T$ 50). Não pode ser usado em conjunto com outros aprimoramentos. Requer 2º círculo.',
+              '<br/><b>+2 PM: </b> muda a duração para permanente e adiciona componente material (pó de rubi no valor de T$ 50). Não pode ser usado em conjunto com outros aprimoramentos. Requer 2º círculo.',
             e_aumenta: false, // Apenas altera a duração e adiciona material
             custo: 2,
             custo_material: 50, // custo em T$ de material
@@ -8711,7 +8713,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> além do normal, mortos-vivos na área sofrem –2 em testes e Defesa.',
+            descricao: '<br/><b>+1 PM: </b> além do normal, mortos-vivos na área sofrem –2 em testes e Defesa.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 1,
             custo_material: 0,
@@ -8734,7 +8736,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> aumenta as penalidades para mortos-vivos em –1. (penalidade máxima limitada pelo círculo máximo de magia que você pode lançar)',
+              '<br/><b>+2 PM: </b> aumenta as penalidades para mortos-vivos em –1. (penalidade máxima limitada pelo círculo máximo de magia que você pode lançar)',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -8758,7 +8760,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+9 PM:</b> muda a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 4º círculo.',
+              '<br/><b>+9 PM: </b> muda a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 9,
             custo_material: 1000, // custo em T$ de material
@@ -8808,7 +8810,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em +1d6.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -8832,7 +8834,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> aumenta o número de alvos em +1 (total de alvos limitado pelo círculo máximo de magia que você pode lançar).',
+              '<br/><b>+1 PM: </b> aumenta o número de alvos em +1 (total de alvos limitado pelo círculo máximo de magia que você pode lançar).',
             e_aumenta: false, // Não aumenta, apenas modifica o número de alvos
             custo: 1,
             custo_material: 0,
@@ -8883,7 +8885,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+2 PM:</b> muda as setas para lanças de energia que surgem e caem do céu. Cada lança causa 1d8+1 pontos de dano de essência. Requer 2º círculo.',
+              '<br/><b>+2 PM: </b> muda as setas para lanças de energia que surgem e caem do céu. Cada lança causa 1d8+1 pontos de dano de essência. Requer 2º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -8905,7 +8907,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> muda o número de setas/lanças para três.',
+            descricao: '<br/><b>+2 PM: </b> muda o número de setas/lanças para três.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -8928,7 +8930,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+4 PM:</b> muda o número de setas/lanças para cinco. Requer 2º círculo.',
+            descricao: '<br/><b>+4 PM: </b> muda o número de setas/lanças para cinco. Requer 2º círculo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 4,
@@ -8951,7 +8953,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: '<br/><b>+9 PM:</b> muda o número de setas/lanças para dez. Requer 4º círculo.',
+            descricao: '<br/><b>+9 PM: </b> muda o número de setas/lanças para dez. Requer 4º círculo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 9,
@@ -9024,7 +9026,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+1 PM:</b> aumenta a cura em +1d8+1.',
+            descricao: '<br/><b>+1 PM: </b> aumenta a cura em +1d8+1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -9047,7 +9049,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+2 PM:</b> também remove uma condição de fadiga do alvo.',
+            descricao: '<br/><b>+2 PM: </b> também remove uma condição de fadiga do alvo.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 2,
             custo_material: 0,
@@ -9069,7 +9071,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: '<br/><b>+2 PM:</b> muda o alcance para curto.',
+            descricao: '<br/><b>+2 PM: </b> muda o alcance para curto.',
             e_aumenta: false, // Não aumenta, apenas modifica o alcance
             custo: 2,
             custo_material: 0,
@@ -9091,7 +9093,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: '<br/><b>+5 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas.',
+            descricao: '<br/><b>+5 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas.',
             e_aumenta: false, // Não aumenta, apenas modifica o alcance e o alvo
             custo: 5,
             custo_material: 0,
@@ -9141,7 +9143,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em +1d6.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -9165,7 +9167,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> Além do normal, o solo continua borbulhando em ácido venenoso até o final da cena, tornando-se terreno difícil. Qualquer criatura que entre na área ou comece o turno dentro dela sofre 2d6 pontos de dano de ácido (sem direito a teste de resistência).',
+              '<br/><b>+2 PM: </b> Além do normal, o solo continua borbulhando em ácido venenoso até o final da cena, tornando-se terreno difícil. Qualquer criatura que entre na área ou comece o turno dentro dela sofre 2d6 pontos de dano de ácido (sem direito a teste de resistência).',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -9215,7 +9217,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em +1d6.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -9239,7 +9241,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> muda a duração para sustentada. Ao invés do normal, você emite uma aura de frio constante em alcance curto. Uma criatura que entre na área ou inicie seu turno dentro dela sofre 2d6 pontos de dano de frio e fica enredada por uma rodada. Passar no teste de resistência reduz o dano pela metade, evita a condição imóvel e faz com que a criatura não possa mais ficar imóvel por esta magia nesta cena. Requer 2º círculo.',
+              '<br/><b>+2 PM: </b> muda a duração para sustentada. Ao invés do normal, você emite uma aura de frio constante em alcance curto. Uma criatura que entre na área ou inicie seu turno dentro dela sofre 2d6 pontos de dano de frio e fica enredada por uma rodada. Passar no teste de resistência reduz o dano pela metade, evita a condição imóvel e faz com que a criatura não possa mais ficar imóvel por esta magia nesta cena. Requer 2º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica a duração
             custo: 2,
             custo_material: 0,
@@ -9289,7 +9291,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em +1d6.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -9313,7 +9315,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> muda a resistência para Reflexos parcial. Se passar, a criatura reduz o dano à metade; se falhar, fica vulnerável.',
+              '<br/><b>+1 PM: </b> muda a resistência para Reflexos parcial. Se passar, a criatura reduz o dano à metade; se falhar, fica vulnerável.',
             e_aumenta: false, // Não aumenta, apenas modifica a resistência
             custo: 1,
             custo_material: 0,
@@ -9363,7 +9365,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +1d8+2.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +1d8+2.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -9386,7 +9388,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> muda o alvo para objeto mundano Médio. Requer 2º círculo.',
+            descricao: '<br/><b>+2 PM: </b> muda o alvo para objeto mundano Médio. Requer 2º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o alvo
             custo: 2,
             custo_material: 0,
@@ -9408,7 +9410,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+5 PM:</b> muda o alvo para objeto mundano Grande. Requer 3º círculo.',
+            descricao: '<br/><b>+5 PM: </b> muda o alvo para objeto mundano Grande. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o alvo
             custo: 5,
             custo_material: 0,
@@ -9430,7 +9432,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: '<br/><b>+9 PM:</b> muda o alvo para objeto mundano Enorme. Requer 4º círculo.',
+            descricao: '<br/><b>+9 PM: </b> muda o alvo para objeto mundano Enorme. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o alvo
             custo: 9,
             custo_material: 0,
@@ -9452,7 +9454,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: '<br/><b>+14 PM:</b> muda o alvo para objeto mundano Colossal. Requer 5º círculo.',
+            descricao: '<br/><b>+14 PM: </b> muda o alvo para objeto mundano Colossal. Requer 5º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o alvo
             custo: 14,
             custo_material: 0,
@@ -9475,7 +9477,7 @@ export class MagiaData {
           {
             id: 6,
             descricao:
-              '<br/><b>+5 PM:</b> muda o alcance para pessoal e a área para esfera com 6m de raio. Todas as criaturas e objetos mundanos na área são afetados.',
+              '<br/><b>+5 PM: </b> muda o alcance para pessoal e a área para esfera com 6m de raio. Todas as criaturas e objetos mundanos na área são afetados.',
             e_aumenta: false, // Não aumenta, apenas modifica o alcance e a área
             custo: 5,
             custo_material: 0,
@@ -9524,7 +9526,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em +1d6.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -9548,7 +9550,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> muda a resistência para Reflexos parcial. Se passar, a criatura reduz o dano à metade se falhar, fica em chamas (veja Condições, na página 394).',
+              '<br/><b>+1 PM: </b> muda a resistência para Reflexos parcial. Se passar, a criatura reduz o dano à metade se falhar, fica em chamas (veja Condições, na página 394).',
             e_aumenta: false, // Não aumenta, apenas modifica a resistência
             custo: 1,
             custo_material: 0,
@@ -9597,7 +9599,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em +1d8+1.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em +1d8+1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -9621,7 +9623,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> muda a resistência para Fortitude parcial. Se passar, a criatura reduz o dano à metade; se falhar, fica lenta até o final da cena.',
+              '<br/><b>+1 PM: </b> muda a resistência para Fortitude parcial. Se passar, a criatura reduz o dano à metade; se falhar, fica lenta até o final da cena.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -9670,7 +9672,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -9693,7 +9695,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta as penalidades em –1 (penalidade máxima limitada pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta as penalidades em –1 (penalidade máxima limitada pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -9716,7 +9718,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+3 PM:</b> muda o alcance para médio. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o alcance para médio. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -9796,7 +9798,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+5 PM:</b> você ganha acesso às habilidades de raça e classe da criatura.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> você ganha acesso às habilidades de raça e classe da criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -9818,7 +9820,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> enquanto a magia durar e você estiver dentro do alcance do seu corpo original, pode “saltar” de uma criatura possuída para outra. O novo alvo tem direito a um teste de Vontade. Se falhar, você assume o controle do corpo dele e o alvo anterior recobra a consciência.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> enquanto a magia durar e você estiver dentro do alcance do seu corpo original, pode “saltar” de uma criatura possuída para outra. O novo alvo tem direito a um teste de Vontade. Se falhar, você assume o controle do corpo dele e o alvo anterior recobra a consciência.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -9840,7 +9842,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> muda a duração para permanente, mas destrói seu corpo original no processo. Uma criatura possuída pode fazer um teste de Vontade no começo do dia para retomar seu corpo. Se passar, recobra a consciência (e a sua própria consciência fica inerte). O teste se repete no início de cada dia. Se o corpo de uma criatura possuída morrer e houver outra criatura em alcance curto, você pode tentar possuí-la. Enquanto houver novos corpos para possuir, você é imortal!</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda a duração para permanente, mas destrói seu corpo original no processo. Uma criatura possuída pode fazer um teste de Vontade no começo do dia para retomar seu corpo. Se passar, recobra a consciência (e a sua própria consciência fica inerte). O teste se repete no início de cada dia. Se o corpo de uma criatura possuída morrer e houver outra criatura em alcance curto, você pode tentar possuí-la. Enquanto houver novos corpos para possuir, você é imortal!</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -9890,7 +9892,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em +1d8+1.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em +1d8+1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -9914,7 +9916,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> muda a resistência para nenhum. Como parte da execução da magia, você faz um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia.',
+              '<br/><b>+2 PM: </b> muda a resistência para nenhum. Como parte da execução da magia, você faz um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -9937,7 +9939,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+2 PM:</b> muda o alcance para pessoal e o alvo para Área: esfera com 6m de raio. Você dispara raios pelas pontas dos dedos que afetam todas as criaturas na área.',
+              '<br/><b>+2 PM: </b> muda o alcance para pessoal e o alvo para Área: esfera com 6m de raio. Você dispara raios pelas pontas dos dedos que afetam todas as criaturas na área.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -9987,7 +9989,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +2d6.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +2d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -10011,7 +10013,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> muda a área para efeito de esfera flamejante com tamanho Médio e a duração para cena. Em vez do normal, cria uma esfera flamejante com 1,5m de diâmetro que causa 3d6 pontos de dano a qualquer criatura no mesmo espaço. Você pode gastar uma ação de movimento para fazer a esfera voar 9m em qualquer direção. Ela é imune a dano, mas pode ser apagada com água. Uma criatura só pode sofrer dano da esfera uma vez por rodada.',
+              '<br/><b>+2 PM: </b> muda a área para efeito de esfera flamejante com tamanho Médio e a duração para cena. Em vez do normal, cria uma esfera flamejante com 1,5m de diâmetro que causa 3d6 pontos de dano a qualquer criatura no mesmo espaço. Você pode gastar uma ação de movimento para fazer a esfera voar 9m em qualquer direção. Ela é imune a dano, mas pode ser apagada com água. Uma criatura só pode sofrer dano da esfera uma vez por rodada.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -10034,7 +10036,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+3 PM:</b> muda a duração para um dia ou até ser descarregada. Em vez do normal, você cria uma pequena pedra flamejante, que pode detonar como uma reação, descarregando a magia. A pedra pode ser usada como uma arma de arremesso com alcance curto. Uma vez detonada, causa o dano da magia numa área de esfera com 6m de raio.',
+              '<br/><b>+3 PM: </b> muda a duração para um dia ou até ser descarregada. Em vez do normal, você cria uma pequena pedra flamejante, que pode detonar como uma reação, descarregando a magia. A pedra pode ser usada como uma arma de arremesso com alcance curto. Uma vez detonada, causa o dano da magia numa área de esfera com 6m de raio.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -10083,7 +10085,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas dentro do alcance. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas dentro do alcance. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -10133,7 +10135,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> alvos que falhem na resistência ficam exaustos por 1d4+1 rodadas, em vez de apenas 1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> alvos que falhem na resistência ficam exaustos por 1d4+1 rodadas, em vez de apenas 1.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -10156,7 +10158,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alvo para criatura.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alvo para criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -10179,7 +10181,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alvo para criatura.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alvo para criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -10229,7 +10231,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de alvos em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de alvos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -10252,7 +10254,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> muda o alvo para 1 criatura.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o alvo para 1 criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -10274,7 +10276,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+12 PM:</b> muda o alvo para criaturas escolhidas. Requer 5º círculo.</p>`,
+            descricao: `<p><br/><b>+12 PM: </b> muda o alvo para criaturas escolhidas. Requer 5º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -10325,7 +10327,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> muda a duração para sustentada e a resistência para Reflexos reduz à metade. Em vez do normal, você deve escolher o seguinte efeito. Labaredas: a cada rodada, você pode gastar uma ação de movimento para projetar uma labareda, acertando um alvo em alcance curto a partir da chama. O alvo sofre 4d6 pontos de dano de fogo (Reflexos reduz à metade).',
+              '<br/><b>+1 PM: </b> muda a duração para sustentada e a resistência para Reflexos reduz à metade. Em vez do normal, você deve escolher o seguinte efeito. Labaredas: a cada rodada, você pode gastar uma ação de movimento para projetar uma labareda, acertando um alvo em alcance curto a partir da chama. O alvo sofre 4d6 pontos de dano de fogo (Reflexos reduz à metade).',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -10347,7 +10349,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +1d6 (exceto do efeito chamejar).',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +1d6 (exceto do efeito chamejar).',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -10371,7 +10373,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+3 PM:</b> muda o alvo para 1 criatura composta principalmente por fogo, lava ou magma (como um elemental do fogo) e a resistência para Fortitude parcial. Em vez do normal, se a criatura falhar no teste de resistência, é reduzida a 0 PV. Se passar, sofre 5d6 pontos de dano.',
+              '<br/><b>+3 PM: </b> muda o alvo para 1 criatura composta principalmente por fogo, lava ou magma (como um elemental do fogo) e a resistência para Fortitude parcial. Em vez do normal, se a criatura falhar no teste de resistência, é reduzida a 0 PV. Se passar, sofre 5d6 pontos de dano.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -10422,7 +10424,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> além do normal, se o alvo coberto pelo muco ácido estiver usando armadura ou escudo, o item é corroído. Isso reduz o bônus na Defesa do item em 1 ponto permanentemente. O item pode ser consertado, restaurando seu bônus (veja Ofício, na página 121).',
+              '<br/><b>+1 PM: </b> além do normal, se o alvo coberto pelo muco ácido estiver usando armadura ou escudo, o item é corroído. Isso reduz o bônus na Defesa do item em 1 ponto permanentemente. O item pode ser consertado, restaurando seu bônus (veja Ofício, na página 121).',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 1,
             custo_material: 0,
@@ -10444,7 +10446,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> aumenta a redução na Defesa em +1.',
+            descricao: '<br/><b>+2 PM: </b> aumenta a redução na Defesa em +1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -10467,7 +10469,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano inicial e o dano por rodada em +1d6.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano inicial e o dano por rodada em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -10517,7 +10519,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alvo para 1 criatura.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alvo para 1 criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -10539,7 +10541,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o número de alvos em +1.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o número de alvos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -10562,7 +10564,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alcance para médio e o alvo para criaturas escolhidas. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alcance para médio e o alvo para criaturas escolhidas. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -10612,7 +10614,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> também recupera todos os PV perdidos por veneno.',
+            descricao: '<br/><b>+2 PM: </b> também recupera todos os PV perdidos por veneno.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 2,
             custo_material: 0,
@@ -10634,7 +10636,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> em vez de uma, remove todas as condições listadas.',
+            descricao: '<br/><b>+2 PM: </b> em vez de uma, remove todas as condições listadas.',
             e_aumenta: false, // Aumenta o número de condições removidas
             custo: 2,
             custo_material: 0,
@@ -10657,7 +10659,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+3 PM:</b> também permite que o alvo solte qualquer item amaldiçoado que esteja segurando (mas não remove a maldição do item em si).',
+              '<br/><b>+3 PM: </b> também permite que o alvo solte qualquer item amaldiçoado que esteja segurando (mas não remove a maldição do item em si).',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 3,
             custo_material: 0,
@@ -10680,7 +10682,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+7 PM:</b> também dissipa magias e efeitos prejudiciais de encantamento, necromancia e transmutação afetando o alvo. Requer 3º círculo.',
+              '<br/><b>+7 PM: </b> também dissipa magias e efeitos prejudiciais de encantamento, necromancia e transmutação afetando o alvo. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 7,
             custo_material: 0,
@@ -10730,7 +10732,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o bônus nas resistências em +1.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o bônus nas resistências em +1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -10754,7 +10756,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+4 PM:</b> muda o alcance para curto, a área para alvo 1 criatura e a duração para cena. O alvo fica imune a efeitos de trevas.',
+              '<br/><b>+4 PM: </b> muda o alcance para curto, a área para alvo 1 criatura e a duração para cena. O alvo fica imune a efeitos de trevas.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -10776,7 +10778,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+4 PM:</b> muda o círculo máximo das magias dissipadas para 4º. Requer 4º círculo.',
+            descricao: '<br/><b>+4 PM: </b> muda o círculo máximo das magias dissipadas para 4º. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -10798,7 +10800,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: '<br/><b>+9 PM:</b> muda o círculo máximo das magias dissipadas para 5º. Requer 5º círculo.',
+            descricao: '<br/><b>+9 PM: </b> muda o círculo máximo das magias dissipadas para 5º. Requer 5º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 9,
             custo_material: 0,
@@ -10848,7 +10850,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+3 PM:</b> aumenta o dano de frio em +2d6 e o dano de corte em +2d6.',
+            descricao: '<br/><b>+3 PM: </b> aumenta o dano de frio em +2d6 e o dano de corte em +2d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 3,
@@ -10872,7 +10874,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+4 PM:</b> muda a área para cilindro com 6m de raio e 6m de altura e a duração para sustentada. Em vez do normal, cria uma tempestade de granizo que causa 3d6 pontos de dano de impacto e 3d6 pontos de dano de frio em todas as criaturas na área (sem teste de resistência). A tempestade fornece camuflagem leve às criaturas dentro dela e deixa o piso escorregadio. Piso escorregadio conta como terreno difícil e obriga criaturas na área a fazer testes de Acrobacia para equilíbrio (veja o Capítulo 2). Requer 4º círculo.',
+              '<br/><b>+4 PM: </b> muda a área para cilindro com 6m de raio e 6m de altura e a duração para sustentada. Em vez do normal, cria uma tempestade de granizo que causa 3d6 pontos de dano de impacto e 3d6 pontos de dano de frio em todas as criaturas na área (sem teste de resistência). A tempestade fornece camuflagem leve às criaturas dentro dela e deixa o piso escorregadio. Piso escorregadio conta como terreno difícil e obriga criaturas na área a fazer testes de Acrobacia para equilíbrio (veja o Capítulo 2). Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -10945,7 +10947,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano ou cura em +1d8 (ou +1d12 em mortos-vivos).',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano ou cura em +1d8 (ou +1d12 em mortos-vivos).',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -10969,7 +10971,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+3 PM:</b> em vez do normal, criaturas vivas a sua escolha na área curam 4d8 pontos de vida, e o restante sofre o dano normalmente.',
+              '<br/><b>+3 PM: </b> em vez do normal, criaturas vivas a sua escolha na área curam 4d8 pontos de vida, e o restante sofre o dano normalmente.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -10991,7 +10993,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: '<br/><b>+3 PM:</b> criaturas que falhem na resistência ficam cegas por 1d4 rodadas.',
+            descricao: '<br/><b>+3 PM: </b> criaturas que falhem na resistência ficam cegas por 1d4 rodadas.',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 3,
             custo_material: 0,
@@ -11042,7 +11044,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> além do normal, uma vez por rodada você pode gastar uma ação padrão para fazer um raio cair sobre um alvo na área, causando 3d8 pontos de dano de eletricidade (Reflexos reduz à metade).',
+              '<br/><b>+1 PM: </b> além do normal, uma vez por rodada você pode gastar uma ação padrão para fazer um raio cair sobre um alvo na área, causando 3d8 pontos de dano de eletricidade (Reflexos reduz à metade).',
             e_aumenta: false, // Não aumenta, apenas adiciona um efeito
             custo: 1,
             custo_material: 0,
@@ -11064,7 +11066,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano de raios (veja acima) em +1d8.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano de raios (veja acima) em +1d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -11088,7 +11090,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+3 PM:</b> se escolheu causar chuva, ela se torna mais grossa, revelando a silhueta de criaturas invisíveis na área. Criaturas Médias ou menores ficam lentas e criaturas voadoras precisam passar num teste de Atletismo por rodada ou caem ao solo (mas podem fazer testes de Acrobacia para reduzir o dano de queda, como o normal).',
+              '<br/><b>+3 PM: </b> se escolheu causar chuva, ela se torna mais grossa, revelando a silhueta de criaturas invisíveis na área. Criaturas Médias ou menores ficam lentas e criaturas voadoras precisam passar num teste de Atletismo por rodada ou caem ao solo (mas podem fazer testes de Acrobacia para reduzir o dano de queda, como o normal).',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -11110,7 +11112,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: '<br/><b>+3 PM:</b> se escolheu causar granizo, muda o dano para 2d6 por rodada.',
+            descricao: '<br/><b>+3 PM: </b> se escolheu causar granizo, muda o dano para 2d6 por rodada.',
             e_aumenta: false,
             custo: 3,
             custo_material: 0,
@@ -11133,7 +11135,7 @@ export class MagiaData {
           {
             id: 5,
             descricao:
-              '<br/><b>+3 PM:</b> se escolheu causar neve, criaturas na área sofrem 2d6 pontos de dano de frio no início de seus turnos.',
+              '<br/><b>+3 PM: </b> se escolheu causar neve, criaturas na área sofrem 2d6 pontos de dano de frio no início de seus turnos.',
             e_aumenta: false,
             custo: 3,
             custo_material: 0,
@@ -11155,7 +11157,7 @@ export class MagiaData {
           },
           {
             id: 6,
-            descricao: '<br/><b>+3 PM:</b> muda a área para cilindro com 90m de raio e 90m de altura.',
+            descricao: '<br/><b>+3 PM: </b> muda a área para cilindro com 90m de raio e 90m de altura.',
             e_aumenta: false, // Aumenta a área
             custo: 3,
             custo_material: 0,
@@ -11205,7 +11207,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano de fogo em +1d6.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano de fogo em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -11228,7 +11230,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano de luz em +1d6.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano de luz em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -11279,7 +11281,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano de frio em +2d6.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano de frio em +2d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -11303,7 +11305,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+3 PM:</b> aumenta o tamanho máximo das criaturas afetadas em uma categoria. Requer 3º círculo.',
+              '<br/><b>+3 PM: </b> aumenta o tamanho máximo das criaturas afetadas em uma categoria. Requer 3º círculo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 3,
@@ -11354,7 +11356,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +2d6.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +2d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -11378,7 +11380,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+3 PM:</b> muda a área para alvo (criaturas escolhidas). Em vez do normal, você dispara vários relâmpagos, um para cada alvo escolhido, causando 6d6 pontos de dano de eletricidade. Requer 3º círculo.',
+              '<br/><b>+3 PM: </b> muda a área para alvo (criaturas escolhidas). Em vez do normal, você dispara vários relâmpagos, um para cada alvo escolhido, causando 6d6 pontos de dano de eletricidade. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -11427,7 +11429,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> muda a duração para sustentada. A imagem do alvo fica mais distorcida, aumentando a chance de falha da camuflagem leve para 50%.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a duração para sustentada. A imagem do alvo fica mais distorcida, aumentando a chance de falha da camuflagem leve para 50%.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -11449,7 +11451,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+7 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+7 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -11499,7 +11501,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda a duração para sustentada. A cada rodada você pode gastar uma ação livre para mover a imagem ou alterar levemente o som, como aumentar o volume ou fazer com que pareça se afastar ou se aproximar, ainda dentro dos limites do efeito. Você pode, por exemplo, criar a ilusão de um fantasma que anda pela sala, controlando seus movimentos. Quando você para de sustentar a magia, a imagem ou som persistem por mais uma rodada antes de a magia se dissipar.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a duração para sustentada. A cada rodada você pode gastar uma ação livre para mover a imagem ou alterar levemente o som, como aumentar o volume ou fazer com que pareça se afastar ou se aproximar, ainda dentro dos limites do efeito. Você pode, por exemplo, criar a ilusão de um fantasma que anda pela sala, controlando seus movimentos. Quando você para de sustentar a magia, a imagem ou som persistem por mais uma rodada antes de a magia se dissipar.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11522,7 +11524,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o efeito da ilusão em +1 cubo de 1,5m.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o efeito da ilusão em +1 cubo de 1,5m.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -11546,7 +11548,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+1 PM:</b> também pode criar ilusões de imagem e sons combinados.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> também pode criar ilusões de imagem e sons combinados.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11569,7 +11571,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+1 PM:</b> também pode criar sons complexos com volume máximo equivalente ao que cinco pessoas podem produzir para cada cubo de 1,5m no efeito. Com uma ação livre, você pode alterar o volume do som ou fazê-lo se aproximar ou se afastar dentro do alcance.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> também pode criar sons complexos com volume máximo equivalente ao que cinco pessoas podem produzir para cada cubo de 1,5m no efeito. Com uma ação livre, você pode alterar o volume do som ou fazê-lo se aproximar ou se afastar dentro do alcance.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11592,7 +11594,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+2 PM:</b> também pode criar odores e sensações térmicas, que são percebidos a uma distância igual ao dobro do tamanho máximo do efeito. Por exemplo, uma miragem de uma fogueira com 4 cubos de 1,5m poderia emanar calor e cheiro de queimado a até 12m.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> também pode criar odores e sensações térmicas, que são percebidos a uma distância igual ao dobro do tamanho máximo do efeito. Por exemplo, uma miragem de uma fogueira com 4 cubos de 1,5m poderia emanar calor e cheiro de queimado a até 12m.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11615,7 +11617,7 @@ export class MagiaData {
           },
           {
             id: 6,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para longo e o efeito para esfera com 30m de raio. Em vez do normal, você cria um som muito alto, equivalente a uma multidão. Criaturas na área lançam magias como se estivessem em uma condição ruim e a CD de testes de Percepção para ouvir aumenta em +10. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para longo e o efeito para esfera com 30m de raio. Em vez do normal, você cria um som muito alto, equivalente a uma multidão. Criaturas na área lançam magias como se estivessem em uma condição ruim e a CD de testes de Percepção para ouvir aumenta em +10. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11638,7 +11640,7 @@ export class MagiaData {
           },
           {
             id: 7,
-            descricao: `<p><br/><b>+2 PM:</b> também criar sensações táteis, como texturas; criaturas que não saibam que é uma ilusão não conseguem atravessá-la sem passar em um teste de Vontade (objetos ainda a atravessam). A ilusão ainda é incapaz de causar ou sofrer dano. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> também criar sensações táteis, como texturas; criaturas que não saibam que é uma ilusão não conseguem atravessá-la sem passar em um teste de Vontade (objetos ainda a atravessam). A ilusão ainda é incapaz de causar ou sofrer dano. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11661,7 +11663,7 @@ export class MagiaData {
           },
           {
             id: 8,
-            descricao: `<p><br/><b>+5 PM:</b> muda a duração para sustentada. Além do normal, você pode gastar uma ação livre para modificar livremente a ilusão (mas não pode acrescentar novos aprimoramentos após lançá-la). Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda a duração para sustentada. Além do normal, você pode gastar uma ação livre para modificar livremente a ilusão (mas não pode acrescentar novos aprimoramentos após lançá-la). Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11733,7 +11735,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alcance para curto e o alvo para 1 objeto. Você pode, por exemplo, transformar pedaços de ferro em moedas de ouro. Você recebe +10 em testes de Enganação para falsificação.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alcance para curto e o alvo para 1 objeto. Você pode, por exemplo, transformar pedaços de ferro em moedas de ouro. Você recebe +10 em testes de Enganação para falsificação.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11755,7 +11757,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para curto e o alvo para 1 criatura. Uma criatura involuntária pode anular o efeito com um teste de Vontade.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para curto e o alvo para 1 criatura. Uma criatura involuntária pode anular o efeito com um teste de Vontade.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11777,7 +11779,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> a ilusão inclui odores e sensações. Isso muda o bônus em testes de Enganação para disfarce para +20.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> a ilusão inclui odores e sensações. Isso muda o bônus em testes de Enganação para disfarce para +20.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11799,7 +11801,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+3 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas. Cada criatura pode ter uma aparência diferente. Criaturas involuntárias podem anular o efeito com um teste de Vontade. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas. Cada criatura pode ter uma aparência diferente. Criaturas involuntárias podem anular o efeito com um teste de Vontade. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -11849,7 +11851,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> cria uma cópia adicional.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> cria uma cópia adicional.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -11899,7 +11901,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de alvos em +1. Todas as criaturas e objetos devem ser afetadas da mesma forma.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de alvos em +1. Todas as criaturas e objetos devem ser afetadas da mesma forma.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -11980,7 +11982,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> aumenta o dano em +2d6.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> aumenta o dano em +2d6.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -12003,7 +12005,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+4 PM:</b> muda a área para um cubo de 90m. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda a área para um cubo de 90m. Requer 4º círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -12053,7 +12055,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de cópias em +1 (e o bônus na Defesa em +2).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de cópias em +1 (e o bônus na Defesa em +2).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -12076,7 +12078,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, toda vez que uma cópia é destruída, emite um clarão de luz. A criatura que destruiu a cópia fica ofuscada por uma rodada. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, toda vez que uma cópia é destruída, emite um clarão de luz. A criatura que destruiu a cópia fica ofuscada por uma rodada. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -12128,7 +12130,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda a execução para ação padrão, o alcance para toque e o alvo para 1 criatura ou 1 objeto Grande ou menor.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a execução para ação padrão, o alcance para toque e o alvo para 1 criatura ou 1 objeto Grande ou menor.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -12150,7 +12152,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> muda a duração para cena. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a duração para cena. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -12172,7 +12174,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+3 PM:</b> muda a duração para sustentada. Em vez do normal, o alvo gera uma esfera de invisibilidade. Não pode serusado em conjunto com outros aprimoramentos. O alvo e todas as criaturas a até 3m dele se tornam invisíveis, como no efeito normal da magia (ainda ficam visíveis caso façam uma ação hostial). A esfera se move juntamente com o alvo; qualquer coisa que saia da esfera fica visível. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a duração para sustentada. Em vez do normal, o alvo gera uma esfera de invisibilidade. Não pode serusado em conjunto com outros aprimoramentos. O alvo e todas as criaturas a até 3m dele se tornam invisíveis, como no efeito normal da magia (ainda ficam visíveis caso façam uma ação hostial). A esfera se move juntamente com o alvo; qualquer coisa que saia da esfera fica visível. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -12194,7 +12196,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+7 PM:</b> muda a execução para ação padrão, o alcance para toque e o alvo para 1 criatura. A magia não é dissipada caso o alvo faça uma ação hostil. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+7 PM: </b> muda a execução para ação padrão, o alcance para toque e o alvo para 1 criatura. A magia não é dissipada caso o alvo faça uma ação hostil. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -12243,7 +12245,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+4 PM:</b> além do normal, pode alterar a aparência de criaturas escolhidas na área, como se usando Disfarce Ilusório.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> além do normal, pode alterar a aparência de criaturas escolhidas na área, como se usando Disfarce Ilusório.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -12265,7 +12267,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+9 PM:</b> muda a duração para permanente e adiciona componente material (pó de diamante no valor de T$ 1.000). Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> muda a duração para permanente e adiciona componente material (pó de diamante no valor de T$ 1.000). Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -12340,7 +12342,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda a área para alvo de 1 objeto. Em vez do normal, o alvo emana uma área de silêncio com 3m de raio. Se lançar a magia num objeto de uma criatura involuntária, ela tem direito a um teste de Vontade para anulá-la.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a área para alvo de 1 objeto. Em vez do normal, o alvo emana uma área de silêncio com 3m de raio. Se lançar a magia num objeto de uma criatura involuntária, ela tem direito a um teste de Vontade para anulá-la.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -12362,7 +12364,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda a duração para cena. Em vez do normal, nenhum som pode deixar a área, mas criaturas dentro da área podem falar, ouvir e lançar magias com palavras mágicas normalmente.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a duração para cena. Em vez do normal, nenhum som pode deixar a área, mas criaturas dentro da área podem falar, ouvir e lançar magias com palavras mágicas normalmente.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -12411,7 +12413,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+10 PM:</b> muda o alvo para criaturas escolhidas na área.</p>`,
+            descricao: `<p><br/><b>+10 PM: </b> muda o alvo para criaturas escolhidas na área.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -12461,7 +12463,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de mortos-vivos conjurados em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de mortos-vivos conjurados em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -12485,7 +12487,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> em vez de esqueletos, conjura carniçais. Requer 3º círculo.</p>
+            descricao: `<p><br/><b>+3 PM: </b> em vez de esqueletos, conjura carniçais. Requer 3º círculo.</p>
             <p>Carniçal: como esqueletos, mas têm For 3, Des 3, Defesa 27 e causam 1d8+3 pontos de dano de trevas mais perda de 1d8 PV por veneno. Além disso, criaturas atingidas por um carniçal devem passar num teste de Fortitude ou ficam paralisadas por 1 rodada. Uma criatura que passe no teste de resistência fica imune à paralisia dos carniçais por um dia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
@@ -12509,7 +12511,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+7 PM:</b> em vez de esqueletos, conjura sombras. Requer 4º círculo.</p>
+            descricao: `<p><br/><b>+7 PM: </b> em vez de esqueletos, conjura sombras. Requer 4º círculo.</p>
             <p>Sombra: como esqueletos, mas têm Des 4, Defesa 35, a habilidade incorpóreo e causam 2d10 pontos de dano de trevas. Além disso, criaturas vivas atingidas por uma sombra devem passar num teste de Fortitude ou perdem 1d4 PM. Sombras perdem a habilidade incorpóreo quando expostas à luz do sol.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
@@ -12657,7 +12659,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +1d8+1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +1d8+1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -12681,7 +12683,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de alvos em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de alvos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -12732,7 +12734,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta a área da escuridão em +1,5m de raio.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta a área da escuridão em +1,5m de raio.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -12755,7 +12757,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> muda o efeito para fornecer camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o efeito para fornecer camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -12777,7 +12779,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alvo para 1 criatura e a resistência para Fortitude parcial. Você lança a magia nos olhos do alvo, que fica cego pela cena. Se passar na resistência, fica cego por 1 rodada. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alvo para 1 criatura e a resistência para Fortitude parcial. Você lança a magia nos olhos do alvo, que fica cego pela cena. Se passar na resistência, fica cego por 1 rodada. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -12799,7 +12801,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+3 PM:</b> muda a duração para um dia.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a duração para um dia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -12821,7 +12823,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alcance para pessoal e o alvo para você. Em vez do normal, você é coberto por sombras, recebendo +10 em testes de Furtividade e camuflagem leve. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alcance para pessoal e o alvo para você. Em vez do normal, você é coberto por sombras, recebendo +10 em testes de Furtividade e camuflagem leve. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -12845,7 +12847,7 @@ export class MagiaData {
       },
       {
         id: 148,
-        nome: 'Animar Objetos',
+        nome: 'Ferver Sangue',
         descricao: `O sangue do alvo aquece até entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 4d8 pontos de dano de fogo e fica enjoado por uma rodada (Fortitude reduz o dano à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Reflexos reduz à metade). Essa magia não afeta criaturas sem sangue, como construtos ou mortos-vivos.`,
         escola: EscolasMagia.TRANSMUTACAO,
         tipo: TipoMagia.ARCANA,
@@ -12870,7 +12872,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +1d8 </p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +1d8 </p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -12893,8 +12895,8 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+9 PM:</b> muda alvo para criaturas escolhidas. Requer 5º círculo.</p>`,
-            e_aumenta: true,
+            descricao: `<p><br/><b>+9 PM: </b> muda alvo para criaturas escolhidas. Requer 5º círculo.</p>`,
+            e_aumenta: false,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -12943,7 +12945,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, se falhar na resistência, o alvo fica fraco pela cena.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, se falhar na resistência, o alvo fica fraco pela cena.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -12965,7 +12967,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em 1d8+1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em 1d8+1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -12988,7 +12990,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda a resistência para nenhum. Como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e o efeito da magia.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a resistência para nenhum. Como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e o efeito da magia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -13010,7 +13012,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -13059,7 +13061,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+5 PM:</b> a magia não termina se o alvo chegar a 0 PV (o que significa que dano causado por essa magia pode matá-lo).</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> a magia não termina se o alvo chegar a 0 PV (o que significa que dano causado por essa magia pode matá-lo).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -13130,7 +13132,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +1d6.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +1d6.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -13153,7 +13155,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o tipo do dano para trevas.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o tipo do dano para trevas.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -13205,7 +13207,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> aumenta o comprimento em +15m e a altura em +3m.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> aumenta o comprimento em +15m e a altura em +3m.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -13229,7 +13231,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> o muro é feito de uma massa de esqueletos animados. Sempre que uma criatura iniciar seu turno adjacente ou escalando a muralha, deve fazer um teste de Reflexos. Se falhar fica agarrada, sofrendo os efeitos normais de estar agarrada pela magia.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> o muro é feito de uma massa de esqueletos animados. Sempre que uma criatura iniciar seu turno adjacente ou escalando a muralha, deve fazer um teste de Reflexos. Se falhar fica agarrada, sofrendo os efeitos normais de estar agarrada pela magia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -13279,7 +13281,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta as penalidades em –1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta as penalidades em –1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -13329,7 +13331,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em 1d8+4.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em 1d8+4.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -13378,7 +13380,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, mortos-vivos na área recebem +2 na Defesa e +2 em todos os testes.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, mortos-vivos na área recebem +2 na Defesa e +2 em todos os testes.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -13400,7 +13402,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta os bônus para mortos-vivos em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta os bônus para mortos-vivos em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -13423,7 +13425,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+9 PM:</b> muda a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> muda a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -13509,7 +13511,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> aumenta o número de efeitos que você pode escolher em +1. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> aumenta o número de efeitos que você pode escolher em +1. Requer 3º círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -13532,7 +13534,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+7 PM:</b> muda a duração para permanente e resistência para Fortitude parcial. Se passar, a criatura ainda sofre os efeitos da maldição, mas por 1 rodada. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+7 PM: </b> muda a duração para permanente e resistência para Fortitude parcial. Se passar, a criatura ainda sofre os efeitos da maldição, mas por 1 rodada. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -13582,7 +13584,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+5 PM:</b> o objeto que abriga a alma detém os mesmos PM totais que o alvo. Se estiver empunhando o objeto, você pode usar esses PM para lançar magias no lugar dos seus. O objeto recupera PM por dia como se o personagem estivesse em descanso normal.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> o objeto que abriga a alma detém os mesmos PM totais que o alvo. Se estiver empunhando o objeto, você pode usar esses PM para lançar magias no lugar dos seus. O objeto recupera PM por dia como se o personagem estivesse em descanso normal.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -13604,7 +13606,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+10 PM:</b> como uma reação ao lançar esta magia, você possui o corpo sem alma do alvo, como na magia Possessão (mesmo que não conheça a magia).</p>`,
+            descricao: `<p><br/><b>+10 PM: </b> como uma reação ao lançar esta magia, você possui o corpo sem alma do alvo, como na magia Possessão (mesmo que não conheça a magia).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -13654,7 +13656,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria um carniçal. Ele pode funcionar como um parceiro veterano, escolhido entre ajudante, atirador, combatente, fortão ou guardião. O resto segue normal.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria um carniçal. Ele pode funcionar como um parceiro veterano, escolhido entre ajudante, atirador, combatente, fortão ou guardião. O resto segue normal.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -13676,7 +13678,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria uma sombra. Ela pode funcionar como um parceiro veterano, escolhido entre assassino, combatente ou perseguidor. O restante da magia segue normal.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria uma sombra. Ela pode funcionar como um parceiro veterano, escolhido entre assassino, combatente ou perseguidor. O restante da magia segue normal.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -13698,7 +13700,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+7 PM:</b> muda o componente material para ferramentas de embalsamar (T$ 1.000). Em vez de um zumbi ou esqueleto, cria uma múmia. Ela pode funcionar como um parceiro mestre, escolhido entre ajudante, destruidor, guardião ou médico. O restante da magia segue normal. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+7 PM: </b> muda o componente material para ferramentas de embalsamar (T$ 1.000). Em vez de um zumbi ou esqueleto, cria uma múmia. Ela pode funcionar como um parceiro mestre, escolhido entre ajudante, destruidor, guardião ou médico. O restante da magia segue normal. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -13747,7 +13749,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o raio da área em +3m.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o raio da área em +3m.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -13770,7 +13772,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano dos tentáculos em +2d6.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano dos tentáculos em +2d6.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -13820,7 +13822,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para curto. Em vez de tocar no alvo, você dispara um raio púrpura da ponta de seu dedo indicador.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para curto. Em vez de tocar no alvo, você dispara um raio púrpura da ponta de seu dedo indicador.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -13842,7 +13844,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+10 PM:</b> muda o alcance para curto e o alvo para inimigos no alcance. Em vez de tocar no alvo, você dispara raios púrpuras da ponta de seus dedos.</p>`,
+            descricao: `<p><br/><b>+10 PM: </b> muda o alcance para curto e o alvo para inimigos no alcance. Em vez de tocar no alvo, você dispara raios púrpuras da ponta de seus dedos.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -13891,7 +13893,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda a resistências para nenhum como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia, e recupera pontos de vida iguais à metade do dano da magia.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a resistências para nenhum como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia, e recupera pontos de vida iguais à metade do dano da magia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -13913,7 +13915,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +2d6.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +2d6.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -13936,7 +13938,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para pessoal, o alvo para você e a duração para cena. Em vez do normal, a cada rodada você pode gastar uma ação padrão para tocar 1 criatura e causar 3d6 pontos de dano. Você recupera pontos de vida iguais à metade do dano causado. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para pessoal, o alvo para você e a duração para cena. Em vez do normal, a cada rodada você pode gastar uma ação padrão para tocar 1 criatura e causar 3d6 pontos de dano. Você recupera pontos de vida iguais à metade do dano causado. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -13985,7 +13987,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta os PV temporários recebidos em +1d10. Caso a magia cause dano, em vez disso aumenta o dano causado em +1d10.`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta os PV temporários recebidos em +1d10. Caso a magia cause dano, em vez disso aumenta o dano causado em +1d10.`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -14008,7 +14010,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alvo para área: esfera com 6m de raio centrada em você e a resistência para Fortitude reduz à metade. Em vez do normal, você suga energia das criaturas vivas na área, causando 1d10 pontos de dano de trevas e recebendo PV temporários iguais ao dano total causado. Os PV temporários desaparecem ao final da cena. Requer 2º círculo.`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alvo para área: esfera com 6m de raio centrada em você e a resistência para Fortitude reduz à metade. Em vez do normal, você suga energia das criaturas vivas na área, causando 1d10 pontos de dano de trevas e recebendo PV temporários iguais ao dano total causado. Os PV temporários desaparecem ao final da cena. Requer 2º círculo.`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -14058,7 +14060,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, o elemental fornece redução 10 contra o dano correspondente a seu tipo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, o elemental fornece redução 10 contra o dano correspondente a seu tipo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -14081,7 +14083,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> em vez do normal, o elemental recebe a habilidade de dois familiares, um comum e um elemental.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> em vez do normal, o elemental recebe a habilidade de dois familiares, um comum e um elemental.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -14137,7 +14139,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> aumenta o dano em +1 dado do mesmo tipo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> aumenta o dano em +1 dado do mesmo tipo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -14160,7 +14162,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> além do normal, criaturas na área ficam alquebradas enquanto permanecerem na área.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> além do normal, criaturas na área ficam alquebradas enquanto permanecerem na área.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -14182,7 +14184,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> muda a área para círculo de 1km de raio.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda a área para círculo de 1km de raio.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -14231,7 +14233,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o dano em +1d8./p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o dano em +1d8./p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -14254,7 +14256,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> a nuvem também retumba com trovões. Além do normal, uma criatura que falhar no teste de Fortitude fica atordoada por 1 rodada. Se passar no teste, não pode mais ser atordoada por essa magia até o final da cena.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> a nuvem também retumba com trovões. Além do normal, uma criatura que falhar no teste de Fortitude fica atordoada por 1 rodada. Se passar no teste, não pode mais ser atordoada por essa magia até o final da cena.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -14304,7 +14306,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o número de alvos em dois e o custo adicional em +1 PM.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o número de alvos em dois e o custo adicional em +1 PM.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -14355,7 +14357,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+5 PM:</b> aumenta o dano de cada esfera em +2d6.',
+            descricao: '<br/><b>+5 PM: </b> aumenta o dano de cada esfera em +2d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 5,
@@ -14379,7 +14381,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+5 PM:</b> muda o tipo de dano de todas as esferas para essência (mas elas ainda causam os outros efeitos como se seu tipo de dano não mudasse).',
+              '<br/><b>+5 PM: </b> muda o tipo de dano de todas as esferas para essência (mas elas ainda causam os outros efeitos como se seu tipo de dano não mudasse).',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -14429,7 +14431,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta a regeneração de PV em 1d8+1.',
+            descricao: '<br/><b>+2 PM: </b> aumenta a regeneração de PV em 1d8+1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -14480,7 +14482,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +2d6 (+2d8 contra mortos-vivos).',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +2d6 (+2d8 contra mortos-vivos).',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -14503,7 +14505,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> aumenta a área em +6m de raio.',
+            descricao: '<br/><b>+2 PM: </b> aumenta a área em +6m de raio.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -14527,7 +14529,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+5 PM:</b> a luz purificadora do Deus-Sol dissipa todas as magias de necromancia ativas na área. Requer 5º círculo.',
+              '<br/><b>+5 PM: </b> a luz purificadora do Deus-Sol dissipa todas as magias de necromancia ativas na área. Requer 5º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -14577,7 +14579,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em 10.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em 10.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -14600,7 +14602,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+5 PM:</b> afeta apenas criaturas à sua escolha.',
+            descricao: '<br/><b>+5 PM: </b> afeta apenas criaturas à sua escolha.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -14677,7 +14679,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano de ácido em +1d8 e o dano de veneno em +1d8.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano de ácido em +1d8 e o dano de veneno em +1d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -14728,7 +14730,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano de eletricidade em +1d6 e o dano de impacto em +1d6.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano de eletricidade em +1d6 e o dano de impacto em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -14751,7 +14753,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+4 PM:</b> muda o alvo para “criaturas escolhidas”. Requer 4º Círculo.',
+            descricao: '<br/><b>+4 PM: </b> muda o alvo para “criaturas escolhidas”. Requer 4º Círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -14801,7 +14803,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+3 PM:</b> aumenta o dano em +2d8 (ou +2d12 contra mortos-vivos).',
+            descricao: '<br/><b>+3 PM: </b> aumenta o dano em +2d8 (ou +2d12 contra mortos-vivos).',
             e_aumenta: true,
             aumenta: 0,
             custo: 3,
@@ -14825,7 +14827,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+6 PM:</b> muda a área para uma linha de 120m ou quatro linhas de 30m em direções opostas, formando um “X”.',
+              '<br/><b>+6 PM: </b> muda a área para uma linha de 120m ou quatro linhas de 30m em direções opostas, formando um “X”.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 6,
             custo_material: 0,
@@ -14875,7 +14877,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+3 PM:</b> aumenta o dano inicial em +2d6 e o dano do efeito em chamas em +1d6.',
+            descricao: '<br/><b>+3 PM: </b> aumenta o dano inicial em +2d6 e o dano do efeito em chamas em +1d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 3,
@@ -14899,7 +14901,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+4 PM:</b> muda a duração para cena ou até ser descarregada. Em vez do efeito normal, a magia cria quatro dardos de lava que flutuam ao lado do conjurador. Uma vez por rodada, como uma ação livre, você pode disparar um dos dardos em uma criatura, causando o efeito normal da magia. Requer 4º círculo.',
+              '<br/><b>+4 PM: </b> muda a duração para cena ou até ser descarregada. Em vez do efeito normal, a magia cria quatro dardos de lava que flutuam ao lado do conjurador. Uma vez por rodada, como uma ação livre, você pode disparar um dos dardos em uma criatura, causando o efeito normal da magia. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -14976,7 +14978,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o dano em +1d12.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o dano em +1d12.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -15028,7 +15030,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano por atravessar a muralha em +2d6.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano por atravessar a muralha em +2d6.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -15053,7 +15055,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> aumenta o comprimento em +15m e altura em +3m, até 60m de comprimento e 9m de altura.',
+              '<br/><b>+2 PM: </b> aumenta o comprimento em +15m e altura em +3m, até 60m de comprimento e 9m de altura.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -15078,7 +15080,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+4 PM:</b> muda a duração para sustentada e adiciona uma nova escolha, Essência. A muralha é invisível e indestrutível — imune a qualquer forma de dano e não afetada por nenhuma magia. Ela não pode ser atravessada nem mesmo por criaturas incorpóreas. No entanto, magias que teletransportam criaturas, como Salto Dimensional, podem atravessá-la. Magias e efeitos de dano, como Bola de Fogo e o sopro de um dragão, não vencem a muralha, mas magias lançadas diretamente sobre uma criatura ou área, como Sono, podem ser lançadas contra alvos que estejam no outro lado como se tivessem linha de efeito. Requer 4º círculo.',
+              '<br/><b>+4 PM: </b> muda a duração para sustentada e adiciona uma nova escolha, Essência. A muralha é invisível e indestrutível — imune a qualquer forma de dano e não afetada por nenhuma magia. Ela não pode ser atravessada nem mesmo por criaturas incorpóreas. No entanto, magias que teletransportam criaturas, como Salto Dimensional, podem atravessá-la. Magias e efeitos de dano, como Bola de Fogo e o sopro de um dragão, não vencem a muralha, mas magias lançadas diretamente sobre uma criatura ou área, como Sono, podem ser lançadas contra alvos que estejam no outro lado como se tivessem linha de efeito. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -15129,7 +15131,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +2d8.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +2d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -15153,7 +15155,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> muda o alcance para pessoal, a área para “Efeito: espada de plasma”, a duração para sustentada e a resistência para “Reflexos reduz à metade”. Ao invés do normal, você condensa a rajada na forma de uma espada de plasma que emite luz (alcance curto) e calor intensos. Você pode usar uma ação padrão para atingir um alvo adjacente com a espada, que causa 10d8 pontos de dano de fogo e ignora a resistência a dano de objetos. Sua mão que “empunha” a espada é considerada ocupada.',
+              '<br/><b>+2 PM: </b> muda o alcance para pessoal, a área para “Efeito: espada de plasma”, a duração para sustentada e a resistência para “Reflexos reduz à metade”. Ao invés do normal, você condensa a rajada na forma de uma espada de plasma que emite luz (alcance curto) e calor intensos. Você pode usar uma ação padrão para atingir um alvo adjacente com a espada, que causa 10d8 pontos de dano de fogo e ignora a resistência a dano de objetos. Sua mão que “empunha” a espada é considerada ocupada.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -15204,7 +15206,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+3 PM:</b> aumenta o dano em +2d8.',
+            descricao: '<br/><b>+3 PM: </b> aumenta o dano em +2d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 3,
@@ -15228,7 +15230,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+5 PM:</b> muda o alvo para área de esfera com 6m de raio. Em vez de um raio, você dispara uma bola de gelo que explode, causando o efeito da magia em todas as criaturas na área.',
+              '<br/><b>+5 PM: </b> muda o alvo para área de esfera com 6m de raio. Em vez de um raio, você dispara uma bola de gelo que explode, causando o efeito da magia em todas as criaturas na área.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -15279,7 +15281,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano das rajadas em +1d6 e o dano da rajada mista em +2d12.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano das rajadas em +1d6 e o dano da rajada mista em +2d12.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -15331,7 +15333,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta a cura em +20 PV.',
+            descricao: '<br/><b>+1 PM: </b> aumenta a cura em +20 PV.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -15354,7 +15356,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> muda o alcance para curto e o alvo para até 5 criaturas.',
+            descricao: '<br/><b>+2 PM: </b> muda o alcance para curto e o alvo para até 5 criaturas.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -15377,7 +15379,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+5 PM:</b> muda o alvo para uma criatura que tenha morrido há até uma rodada. Esta magia pode curá-la.',
+              '<br/><b>+5 PM: </b> muda o alvo para uma criatura que tenha morrido há até uma rodada. Esta magia pode curá-la.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -15427,7 +15429,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta a cura em +1d8+2.',
+            descricao: '<br/><b>+2 PM: </b> aumenta a cura em +1d8+2.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -15451,7 +15453,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+4 PM:</b> além do normal, se um aliado estiver com PV negativos, seus PV são levados a 0 e então a cura é aplicada.',
+              '<br/><b>+4 PM: </b> além do normal, se um aliado estiver com PV negativos, seus PV são levados a 0 e então a cura é aplicada.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -15473,7 +15475,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+4 PM:</b> remove todas as condições listadas, em vez de apenas uma.',
+            descricao: '<br/><b>+4 PM: </b> remove todas as condições listadas, em vez de apenas uma.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -15523,7 +15525,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +2d8.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +2d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -15547,7 +15549,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> muda o alvo para você, a duração para sustentada e o efeito para uma vez por rodada, como uma ação de movimento, você pode disparar uma lâmina de ar contra um alvo em alcance médio, causando 6d8 pontos de dano de corte (Fortitude reduz à metade).',
+              '<br/><b>+2 PM: </b> muda o alvo para você, a duração para sustentada e o efeito para uma vez por rodada, como uma ação de movimento, você pode disparar uma lâmina de ar contra um alvo em alcance médio, causando 6d8 pontos de dano de corte (Fortitude reduz à metade).',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -15625,7 +15627,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia.',
+              '<br/><b>+1 PM: </b> como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -15647,7 +15649,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +2d8.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +2d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -15752,7 +15754,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +2d8.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +2d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -15803,7 +15805,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o limite de tamanho de criaturas e objetos afetados em um passo.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o limite de tamanho de criaturas e objetos afetados em um passo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 3,
@@ -15855,7 +15857,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> muda o alcance para pessoal, o alvo para você e a duração para um dia. Você e seu equipamento se transformam em uma árvore de tamanho Grande. Nessa forma, você não pode falar ou fazer ações físicas, mas consegue perceber seus arredores normalmente. Se for atacado nessa forma, a magia é dissipada. Um teste de Sobrevivência (CD 30) revela que você não é uma árvore verdadeira.',
+              '<br/><b>+1 PM: </b> muda o alcance para pessoal, o alvo para você e a duração para um dia. Você e seu equipamento se transformam em uma árvore de tamanho Grande. Nessa forma, você não pode falar ou fazer ações físicas, mas consegue perceber seus arredores normalmente. Se for atacado nessa forma, a magia é dissipada. Um teste de Sobrevivência (CD 30) revela que você não é uma árvore verdadeira.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -15878,7 +15880,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+3 PM:</b> muda o alvo para área de quadrado com 9m de lado e a duração para cena. Em vez do normal, qualquer vegetação na área fica rígida e afiada. A área é considerada terreno difícil e criaturas que andem nela sofrem 1d6 pontos de dano de corte para cada 1,5m que avancem.',
+              '<br/><b>+3 PM: </b> muda o alvo para área de quadrado com 9m de lado e a duração para cena. Em vez do normal, qualquer vegetação na área fica rígida e afiada. A área é considerada terreno difícil e criaturas que andem nela sofrem 1d6 pontos de dano de corte para cada 1,5m que avancem.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -15900,8 +15902,8 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+7 PM:</b> muda o tamanho do alvo para Enorme ou menor. Requer 3º círculo.',
-            e_aumenta: true,
+            descricao: '<br/><b>+7 PM: </b> muda o tamanho do alvo para Enorme ou menor. Requer 3º círculo.',
+            e_aumenta: false,
             aumenta: 0,
             custo: 7,
             custo_material: 0,
@@ -15923,8 +15925,8 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: '<br/><b>+12 PM:</b> muda o tamanho do alvo para Colossal ou menor. Requer 4º círculo.',
-            e_aumenta: true,
+            descricao: '<br/><b>+12 PM: </b> muda o tamanho do alvo para Colossal ou menor. Requer 4º círculo.',
+            e_aumenta: false,
             aumenta: 0,
             custo: 12,
             custo_material: 0,
@@ -16075,7 +16077,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> muda a duração para instantânea. Em vez do normal, as plantas na área diminuem, como se tivessem sido podadas. Terreno difícil muda para terreno normal e não fornece camuflagem. Esse efeito dissipa o uso normal de Controlar Plantas.',
+              '<br/><b>+1 PM: </b> muda a duração para instantânea. Em vez do normal, as plantas na área diminuem, como se tivessem sido podadas. Terreno difícil muda para terreno normal e não fornece camuflagem. Esse efeito dissipa o uso normal de Controlar Plantas.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -16097,7 +16099,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+1 PM:</b> além do normal, criaturas que falhem na resistência também ficam imóveis.',
+            descricao: '<br/><b>+1 PM: </b> além do normal, criaturas que falhem na resistência também ficam imóveis.',
             e_aumenta: false, // Aumenta o efeito (imobilizar)
             custo: 1,
             custo_material: 0,
@@ -16120,7 +16122,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+2 PM:</b> muda o alcance para pessoal, a área para alvo (você) e a resistência para nenhuma. Em vez do normal, você consegue se comunicar com plantas, que começam com atitude prestativa em relação a você. Além disso, você pode fazer testes de Diplomacia com plantas. Em geral, plantas têm uma percepção limitada de seus arredores e normalmente fornecem respostas simplórias.',
+              '<br/><b>+2 PM: </b> muda o alcance para pessoal, a área para alvo (você) e a resistência para nenhuma. Em vez do normal, você consegue se comunicar com plantas, que começam com atitude prestativa em relação a você. Além disso, você pode fazer testes de Diplomacia com plantas. Em geral, plantas têm uma percepção limitada de seus arredores e normalmente fornecem respostas simplórias.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -16170,7 +16172,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> aumenta o número de cubos de 1,5m em +2.',
+            descricao: '<br/><b>+1 PM: </b> aumenta o número de cubos de 1,5m em +2.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -16194,7 +16196,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> muda o alcance para pessoal, o alvo para você e a duração para um dia. Você e seu equipamento fundem-se a uma superfície ou objeto adjacente feito de pedra, terra, argila ou areia que possa acomodá-lo. Você pode voltar ao espaço adjacente como uma ação livre, dissipando a magia. Enquanto mesclado, você não pode falar ou fazer ações físicas, mas consegue perceber seus arredores normalmente. Pequenos danos não o afetam, mas se o objeto (ou o trecho onde você está imerso) for destruído, a magia é dissipada, você volta a um espaço livre adjacente e sofre 10d6 pontos de dano de impacto.',
+              '<br/><b>+1 PM: </b> muda o alcance para pessoal, o alvo para você e a duração para um dia. Você e seu equipamento fundem-se a uma superfície ou objeto adjacente feito de pedra, terra, argila ou areia que possa acomodá-lo. Você pode voltar ao espaço adjacente como uma ação livre, dissipando a magia. Enquanto mesclado, você não pode falar ou fazer ações físicas, mas consegue perceber seus arredores normalmente. Pequenos danos não o afetam, mas se o objeto (ou o trecho onde você está imerso) for destruído, a magia é dissipada, você volta a um espaço livre adjacente e sofre 10d6 pontos de dano de impacto.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -16245,7 +16247,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+2 PM:</b> permite realizar efeitos mais poderosos, como criar um item mundano de até T$ 30.000, duplicar os efeitos de qualquer magia de até 4º círculo (caso a magia precise de um componente material para ser lançada, ainda é necessário providenciar o componente) ou aumentar um atributo de uma criatura em +1. Cada atributo só pode ser aumentado uma vez com Desejo.',
+              '<br/><b>+2 PM: </b> permite realizar efeitos mais poderosos, como criar um item mundano de até T$ 30.000, duplicar os efeitos de qualquer magia de até 4º círculo (caso a magia precise de um componente material para ser lançada, ainda é necessário providenciar o componente) ou aumentar um atributo de uma criatura em +1. Cada atributo só pode ser aumentado uma vez com Desejo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -16295,7 +16297,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+4 PM:</b> aumenta o dano total em +2d12 e o dano mínimo em +1d12.',
+            descricao: '<br/><b>+4 PM: </b> aumenta o dano total em +2d12 e o dano mínimo em +1d12.',
             e_aumenta: true,
             aumenta: 0,
             custo: 4,
@@ -16346,7 +16348,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+3 PM:</b> muda o alcance para curto e o alvo para criaturas escolhidas.',
+            descricao: '<br/><b>+3 PM: </b> muda o alcance para curto e o alvo para criaturas escolhidas.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -16369,7 +16371,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+3 PM:</b> em vez do normal, o alvo recebe +2 nos três atributos físicos. Requer 3º círculo.',
+              '<br/><b>+3 PM: </b> em vez do normal, o alvo recebe +2 nos três atributos físicos. Requer 3º círculo.',
             e_aumenta: false, // Aumenta os atributos físicos
             custo: 3,
             custo_material: 0,
@@ -16392,7 +16394,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+7 PM:</b> em vez do normal, o alvo recebe +4 no atributo escolhido. Requer 4º círculo.',
+              '<br/><b>+7 PM: </b> em vez do normal, o alvo recebe +4 no atributo escolhido. Requer 4º círculo.',
             e_aumenta: false, // Aumenta o bônus no atributo escolhido
             custo: 7,
             custo_material: 0,
@@ -16415,7 +16417,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+12 PM:</b> em vez do normal, o alvo recebe +4 nos três atributos físicos. Requer 5º círculo.',
+              '<br/><b>+12 PM: </b> em vez do normal, o alvo recebe +4 nos três atributos físicos. Requer 5º círculo.',
             e_aumenta: false, // Aumenta os atributos físicos
             custo: 12,
             custo_material: 0,
@@ -16466,7 +16468,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+5 PM:</b> muda o alcance para toque e o alvo para até 5 criaturas voluntárias que estejam de mãos dadas. Depois que a magia é lançada, as criaturas podem soltar as mãos. Requer 5º círculo.',
+              '<br/><b>+5 PM: </b> muda o alcance para toque e o alvo para até 5 criaturas voluntárias que estejam de mãos dadas. Depois que a magia é lançada, as criaturas podem soltar as mãos. Requer 5º círculo.',
             e_aumenta: false, // Aumenta o número de alvos
             custo: 5,
             custo_material: 0,
@@ -16517,7 +16519,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> a forma escolhida recebe uma habilidade de sentidos entre faro, visão na penumbra e visão no escuro.',
+              '<br/><b>+1 PM: </b> a forma escolhida recebe uma habilidade de sentidos entre faro, visão na penumbra e visão no escuro.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -16539,7 +16541,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+3 PM:</b> a forma escolhida recebe percepção às cegas. Requer 3º círculo.',
+            descricao: '<br/><b>+3 PM: </b> a forma escolhida recebe percepção às cegas. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -16562,7 +16564,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+3 PM:</b> muda o alcance para toque, o alvo para 1 criatura e adiciona resistência (Vontade anula).',
+              '<br/><b>+3 PM: </b> muda o alcance para toque, o alvo para 1 criatura e adiciona resistência (Vontade anula).',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -16585,7 +16587,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+3 PM:</b> muda o alcance para médio, o alvo para 1 criatura e a resistência para Vontade anula. Em vez do normal, transforma o alvo em uma criatura ou objeto inofensivo (ovelha, sapo, galinha, pudim de ameixa etc.). A criatura não pode atacar, falar e lançar magias; seu deslocamento vira 3m e sua Defesa vira 10. Suas outras características não mudam. No início de seus turnos, o alvo pode fazer um teste de Vontade; se passar, retorna à sua forma normal e a magia termina. Requer 3º círculo.',
+              '<br/><b>+3 PM: </b> muda o alcance para médio, o alvo para 1 criatura e a resistência para Vontade anula. Em vez do normal, transforma o alvo em uma criatura ou objeto inofensivo (ovelha, sapo, galinha, pudim de ameixa etc.). A criatura não pode atacar, falar e lançar magias; seu deslocamento vira 3m e sua Defesa vira 10. Suas outras características não mudam. No início de seus turnos, o alvo pode fazer um teste de Vontade; se passar, retorna à sua forma normal e a magia termina. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -16608,7 +16610,7 @@ export class MagiaData {
           {
             id: 5,
             descricao:
-              '<br/><b>+5 PM:</b> se mudar para formas não humanoides, pode escolher uma Forma Selvagem Aprimorada. Requer 3º círculo.',
+              '<br/><b>+5 PM: </b> se mudar para formas não humanoides, pode escolher uma Forma Selvagem Aprimorada. Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -16631,7 +16633,7 @@ export class MagiaData {
           {
             id: 6,
             descricao:
-              '<br/><b>+9 PM:</b> se mudar para formas não humanoides, pode escolher uma Forma Selvagem Superior. Requer 4º círculo.',
+              '<br/><b>+9 PM: </b> se mudar para formas não humanoides, pode escolher uma Forma Selvagem Superior. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 9,
             custo_material: 0,
@@ -16654,7 +16656,7 @@ export class MagiaData {
           {
             id: 7,
             descricao:
-              '<br/><b>+12 PM:</b> além do normal, no início de seus turnos o alvo pode mudar de forma novamente, como uma ação livre, fazendo novas escolhas. Requer 5º círculo.',
+              '<br/><b>+12 PM: </b> além do normal, no início de seus turnos o alvo pode mudar de forma novamente, como uma ação livre, fazendo novas escolhas. Requer 5º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 12,
             custo_material: 0,
@@ -16704,7 +16706,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano inicial e o dano do deslocamento em +1d8.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano inicial e o dano do deslocamento em +1d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -16728,7 +16730,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+5 PM:</b> além do normal, o pântano exala gases com efeitos alucinógenos. Criaturas que falham no teste de Fortitude ficam confusas por uma rodada.',
+              '<br/><b>+5 PM: </b> além do normal, o pântano exala gases com efeitos alucinógenos. Criaturas que falham no teste de Fortitude ficam confusas por uma rodada.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -16777,7 +16779,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> muda o alcance para toque e o alvo para 1 criatura.',
+            descricao: '<br/><b>+1 PM: </b> muda o alcance para toque e o alvo para 1 criatura.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -16799,7 +16801,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+4 PM:</b> muda a duração para um dia.',
+            descricao: '<br/><b>+4 PM: </b> muda a duração para um dia.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -16822,7 +16824,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+4 PM:</b> sua pele ganha aspecto e dureza de aço. Você recebe redução de dano 10. Requer 4º círculo.',
+              '<br/><b>+4 PM: </b> sua pele ganha aspecto e dureza de aço. Você recebe redução de dano 10. Requer 4º círculo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 4,
@@ -16846,7 +16848,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+4 PM:</b> muda o alcance para toque, o alvo para 1 criatura, a duração para 1d4 rodadas e adiciona Resistência: Fortitude anula. Em vez do efeito normal, a magia transforma o alvo e seu equipamento em uma estátua inerte e sem consciência. A estátua possui os mesmos PV da criatura e redução de dano 8; se for quebrada, a criatura morrerá. Requer 4º círculo.',
+              '<br/><b>+4 PM: </b> muda o alcance para toque, o alvo para 1 criatura, a duração para 1d4 rodadas e adiciona Resistência: Fortitude anula. Em vez do efeito normal, a magia transforma o alvo e seu equipamento em uma estátua inerte e sem consciência. A estátua possui os mesmos PV da criatura e redução de dano 8; se for quebrada, a criatura morrerá. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -16868,7 +16870,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: '<br/><b>+9 PM:</b> como acima, mas com duração permanente. Requer 5º círculo.',
+            descricao: '<br/><b>+9 PM: </b> como acima, mas com duração permanente. Requer 5º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 9,
             custo_material: 0,
@@ -16918,7 +16920,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o bônus de Força em +1.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o bônus de Força em +1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -16941,7 +16943,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+5 PM:</b> aumenta a RD em +5.',
+            descricao: '<br/><b>+5 PM: </b> aumenta a RD em +5.',
             e_aumenta: true,
             aumenta: 0,
             custo: 5,
@@ -16965,7 +16967,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+2 PM:</b> muda o alcance para toque e o alvo para 1 criatura. A magia falha se você e o alvo não forem devotos da mesma divindade.',
+              '<br/><b>+2 PM: </b> muda o alcance para toque e o alvo para 1 criatura. A magia falha se você e o alvo não forem devotos da mesma divindade.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -17016,7 +17018,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+1 PM:</b> além do normal, o alvo recebe um bônus adicional de +20 em testes de Atletismo para saltar (para um bônus total de +30).',
+              '<br/><b>+1 PM: </b> além do normal, o alvo recebe um bônus adicional de +20 em testes de Atletismo para saltar (para um bônus total de +30).',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -17040,7 +17042,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> além do normal, o alvo pode escalar paredes e tetos sem precisar fazer testes de Atletismo. Para isso, precisa estar com as mãos livres, mas pode usar uma única mão se ficar parado no lugar. O alvo não fica desprevenido enquanto escala.',
+              '<br/><b>+1 PM: </b> além do normal, o alvo pode escalar paredes e tetos sem precisar fazer testes de Atletismo. Para isso, precisa estar com as mãos livres, mas pode usar uma única mão se ficar parado no lugar. O alvo não fica desprevenido enquanto escala.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -17063,7 +17065,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+1 PM:</b> muda a execução para ação de movimento, o alcance para pessoal, o alvo para você e a duração para instantânea. Você salta muito alto e pousa em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua arma causa um dado extra de dano do mesmo tipo durante este ataque.',
+              '<br/><b>+1 PM: </b> muda a execução para ação de movimento, o alcance para pessoal, o alvo para você e a duração para instantânea. Você salta muito alto e pousa em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua arma causa um dado extra de dano do mesmo tipo durante este ataque.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -17091,7 +17093,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+3 PM:</b> além do normal, ao fazer testes de perícias baseadas em Força, Destreza ou Constituição, o alvo pode rolar dois dados e escolher o melhor. Não afeta testes de ataque ou resistência. Requer 2º círculo.',
+              '<br/><b>+3 PM: </b> além do normal, ao fazer testes de perícias baseadas em Força, Destreza ou Constituição, o alvo pode rolar dois dados e escolher o melhor. Não afeta testes de ataque ou resistência. Requer 2º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -17164,7 +17166,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> muda o alvo para até 10 criaturas ou objetos adequados.',
+            descricao: '<br/><b>+2 PM: </b> muda o alvo para até 10 criaturas ou objetos adequados.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -17187,7 +17189,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+2 PM:</b> aumenta a categoria de tamanho do alvo em uma.',
+            descricao: '<br/><b>+2 PM: </b> aumenta a categoria de tamanho do alvo em uma.',
             e_aumenta: true,
             custo: 2,
             custo_material: 0,
@@ -17238,7 +17240,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+3 PM:</b> aumenta o tamanho máximo da criatura em uma categoria (para Grande, Enorme e Colossal) ou dobra a quantidade de espaços do objeto.',
+              '<br/><b>+3 PM: </b> aumenta o tamanho máximo da criatura em uma categoria (para Grande, Enorme e Colossal) ou dobra a quantidade de espaços do objeto.',
             e_aumenta: true,
             aumenta: 0,
             custo: 3,
@@ -17290,7 +17292,7 @@ export class MagiaData {
           {
             id: 1,
             descricao:
-              '<br/><b>+2 PM:</b> aumenta os bônus na Defesa, testes de ataque e rolagens de dano corpo a corpo em +1, e os PV temporários em +10.',
+              '<br/><b>+2 PM: </b> aumenta os bônus na Defesa, testes de ataque e rolagens de dano corpo a corpo em +1, e os PV temporários em +10.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -17314,7 +17316,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> adiciona componente material (barra de adamante no valor de T$ 100). Sua forma de combate ganha um aspecto metálico e sem expressões. Além do normal, você recebe redução de dano 10 e imunidade a atordoamento e efeitos de cansaço, encantamento, metabolismo, trevas e veneno, e não precisa respirar.',
+              '<br/><b>+2 PM: </b> adiciona componente material (barra de adamante no valor de T$ 100). Sua forma de combate ganha um aspecto metálico e sem expressões. Além do normal, você recebe redução de dano 10 e imunidade a atordoamento e efeitos de cansaço, encantamento, metabolismo, trevas e veneno, e não precisa respirar.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 100, // Barra de adamante custa T$ 100
@@ -17364,7 +17366,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano do sopro em +1d6+1.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano do sopro em +1d6+1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -17387,7 +17389,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> aumenta o bônus na Defesa em +1.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o bônus na Defesa em +1.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -17411,7 +17413,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+6 PM:</b> além do normal, asas de couro brotam de suas costas. Você recebe deslocamento de voo 18m.',
+              '<br/><b>+6 PM: </b> além do normal, asas de couro brotam de suas costas. Você recebe deslocamento de voo 18m.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 6,
             custo_material: 0,
@@ -17434,7 +17436,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+3 PM:</b> você recebe uma arma natural de mordida (1d6, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se já possuir uma mordida, em vez disso seu dano aumenta em dois passos.',
+              '<br/><b>+3 PM: </b> você recebe uma arma natural de mordida (1d6, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se já possuir uma mordida, em vez disso seu dano aumenta em dois passos.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 3,
             custo_material: 0,
@@ -17456,7 +17458,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: '<br/><b>+3 PM:</b> o bônus em atributos se torna +4.',
+            descricao: '<br/><b>+3 PM: </b> o bônus em atributos se torna +4.',
             e_aumenta: false, // Aumenta o bônus em atributos
             custo: 3,
             custo_material: 0,
@@ -17530,7 +17532,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+1 PM:</b> muda o alcance para toque, o alvo para 1 construto e a duração para instantânea. Em vez do normal, cura 2d8 PV do alvo. Você pode gastar 2 PM adicionais para aumentar a cura em +1d8.',
+              '<br/><b>+1 PM: </b> muda o alcance para toque, o alvo para 1 construto e a duração para instantânea. Em vez do normal, cura 2d8 PV do alvo. Você pode gastar 2 PM adicionais para aumentar a cura em +1d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 1,
@@ -17553,7 +17555,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+2 PM:</b> aumenta o limite de tamanho do objeto em uma categoria.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o limite de tamanho do objeto em uma categoria.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -17577,7 +17579,7 @@ export class MagiaData {
           {
             id: 4,
             descricao:
-              '<br/><b>+3 PM:</b> aumenta o preço máximo do objeto criado em um fator de x10 (+3 PM por T$ 250 de preço, +6 PM por T$ 2.500 de preço e assim por diante).',
+              '<br/><b>+3 PM: </b> aumenta o preço máximo do objeto criado em um fator de x10 (+3 PM por T$ 250 de preço, +6 PM por T$ 2.500 de preço e assim por diante).',
             e_aumenta: true,
             aumenta: 0,
             custo: 3,
@@ -17601,7 +17603,7 @@ export class MagiaData {
           {
             id: 5,
             descricao:
-              '<br/><b>+5 PM:</b> muda o alvo para 1 objeto mundano e a duração para instantânea. Em vez do normal, você cura todos os PV do alvo, restaurando o objeto totalmente. Este aprimoramento está sujeito aos limites de tamanho e preço do objeto conforme a magia original e não funciona se o objeto tiver sido completamente destruído (queimado até virar cinzas ou desintegrado, por exemplo). Requer 3º círculo.',
+              '<br/><b>+5 PM: </b> muda o alvo para 1 objeto mundano e a duração para instantânea. Em vez do normal, você cura todos os PV do alvo, restaurando o objeto totalmente. Este aprimoramento está sujeito aos limites de tamanho e preço do objeto conforme a magia original e não funciona se o objeto tiver sido completamente destruído (queimado até virar cinzas ou desintegrado, por exemplo). Requer 3º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -17623,7 +17625,7 @@ export class MagiaData {
           },
           {
             id: 6,
-            descricao: '<br/><b>+9 PM:</b> como o aprimoramento anterior, mas passa a afetar itens mágicos.',
+            descricao: '<br/><b>+9 PM: </b> como o aprimoramento anterior, mas passa a afetar itens mágicos.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 9,
             custo_material: 0,
@@ -17673,7 +17675,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> aumenta o dano em +2d8.',
+            descricao: '<br/><b>+2 PM: </b> aumenta o dano em +2d8.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -17697,7 +17699,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+5 PM:</b> muda o deslocamento do teletransporte para 15m e você pode fazer curvas durante o movimento. Entretanto, você não pode passar duas vezes pelo mesmo espaço em cada ação de movimento.',
+              '<br/><b>+5 PM: </b> muda o deslocamento do teletransporte para 15m e você pode fazer curvas durante o movimento. Entretanto, você não pode passar duas vezes pelo mesmo espaço em cada ação de movimento.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 5,
             custo_material: 0,
@@ -17770,7 +17772,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+7 PM:</b> muda o alvo para criaturas escolhidas no alcance. Requer 4º círculo.',
+            descricao: '<br/><b>+7 PM: </b> muda o alvo para criaturas escolhidas no alcance. Requer 4º círculo.',
             e_aumenta: false, // Aumenta o número de alvos
             custo: 7,
             custo_material: 0,
@@ -17793,7 +17795,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+7 PM:</b> muda o alcance para pessoal e o alvo para você. Você acelera sua mente, além de seu corpo. A ação adicional pode ser usada para lançar magias e ativar engenhocas. Requer 4º círculo.',
+              '<br/><b>+7 PM: </b> muda o alcance para pessoal e o alvo para você. Você acelera sua mente, além de seu corpo. A ação adicional pode ser usada para lançar magias e ativar engenhocas. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 7,
             custo_material: 0,
@@ -17843,7 +17845,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+1 PM:</b> muda o alcance para toque e o alvo para 1 criatura.',
+            descricao: '<br/><b>+1 PM: </b> muda o alcance para toque e o alvo para 1 criatura.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 1,
             custo_material: 0,
@@ -17865,7 +17867,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+4 PM:</b> muda a duração para um dia. Requer 4º círculo.',
+            descricao: '<br/><b>+4 PM: </b> muda a duração para um dia. Requer 4º círculo.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 4,
             custo_material: 0,
@@ -17888,7 +17890,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+4 PM:</b> muda o alcance para curto e o alvo para até 10 criaturas. Requer 4º círculo.',
+              '<br/><b>+4 PM: </b> muda o alcance para curto e o alvo para até 10 criaturas. Requer 4º círculo.',
             e_aumenta: false, // Aumenta o número de alvos
             custo: 4,
             custo_material: 0,
@@ -17937,7 +17939,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> muda a execução para movimento.',
+            descricao: '<br/><b>+2 PM: </b> muda a execução para movimento.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -17959,7 +17961,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> muda o dano para 4d6. Requer 2° círculo.',
+            descricao: '<br/><b>+2 PM: </b> muda o dano para 4d6. Requer 2° círculo.',
             e_aumenta: false,
             custo: 2,
             custo_material: 0,
@@ -17981,7 +17983,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+5 PM:</b> muda o dano para 6d6. Requer 3° círculo.',
+            descricao: '<br/><b>+5 PM: </b> muda o dano para 6d6. Requer 3° círculo.',
             e_aumenta: false,
             custo: 5,
             custo_material: 0,
@@ -18031,7 +18033,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: '<br/><b>+2 PM:</b> além do normal, as criaturas afetadas ficam vulneráveis pela cena.',
+            descricao: '<br/><b>+2 PM: </b> além do normal, as criaturas afetadas ficam vulneráveis pela cena.',
             e_aumenta: false, // Não aumenta, apenas modifica o efeito
             custo: 2,
             custo_material: 0,
@@ -18053,7 +18055,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: '<br/><b>+2 PM:</b> também afeta espíritos e monstros na área. Requer 2º círculo.',
+            descricao: '<br/><b>+2 PM: </b> também afeta espíritos e monstros na área. Requer 2º círculo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -18077,7 +18079,7 @@ export class MagiaData {
           {
             id: 3,
             descricao:
-              '<br/><b>+5 PM:</b> também afeta construtos, espíritos, monstros e mortos-vivos na área. Requer 3º círculo.',
+              '<br/><b>+5 PM: </b> também afeta construtos, espíritos, monstros e mortos-vivos na área. Requer 3º círculo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 5,
@@ -18152,7 +18154,7 @@ export class MagiaData {
           {
             id: 2,
             descricao:
-              '<br/><b>+2 PM:</b> em vez do normal, se falhar na resistência o alvo fica exausto. Se passar, fica fatigado. Requer 2º círculo.',
+              '<br/><b>+2 PM: </b> em vez do normal, se falhar na resistência o alvo fica exausto. Se passar, fica fatigado. Requer 2º círculo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 2,
@@ -18175,7 +18177,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: '<br/><b>+5 PM:</b> como acima, mas muda o alvo para criaturas escolhidas. Requer 3º círculo.',
+            descricao: '<br/><b>+5 PM: </b> como acima, mas muda o alvo para criaturas escolhidas. Requer 3º círculo.',
             e_aumenta: true,
             aumenta: 0,
             custo: 5,
@@ -18225,7 +18227,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> você concede um pouco de vida a um cadáver, suficiente para que ele responda a suas perguntas. O conhecimento do corpo é limitado ao que ele tinha enquanto vivo e suas respostas são curtas e enigmáticas. Um corpo só pode ser alvo desta magia uma vez. Ela também não funciona em um corpo cuja cabeça tenha sido destruída.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> você concede um pouco de vida a um cadáver, suficiente para que ele responda a suas perguntas. O conhecimento do corpo é limitado ao que ele tinha enquanto vivo e suas respostas são curtas e enigmáticas. Um corpo só pode ser alvo desta magia uma vez. Ela também não funciona em um corpo cuja cabeça tenha sido destruída.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -18247,7 +18249,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> você pode falar com plantas (normais ou monstruosas) e rochas. Plantas e rochas têm percepção limitada de seus arredores e normalmente fornecem respostas simplórias.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> você pode falar com plantas (normais ou monstruosas) e rochas. Plantas e rochas têm percepção limitada de seus arredores e normalmente fornecem respostas simplórias.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -18297,7 +18299,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+4 PM:</b> muda o alcance para toque e o alvo para 1 criatura. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda o alcance para toque e o alvo para 1 criatura. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -18347,7 +18349,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda a execução para reação. Em vez do normal, quando sofre um ataque que causa dano de fogo, você cria um escudo mágico de gelo que fornece RD 10 contra esse ataque (cumulativo com o bônus do efeito básico desta magia e de armaduras).</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a execução para reação. Em vez do normal, quando sofre um ataque que causa dano de fogo, você cria um escudo mágico de gelo que fornece RD 10 contra esse ataque (cumulativo com o bônus do efeito básico desta magia e de armaduras).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -18369,7 +18371,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, a armadura também concede +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, a armadura também concede +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -18391,7 +18393,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda a duração para um dia.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a duração para um dia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -18440,7 +18442,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -18463,7 +18465,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> a arma, ou sua munição, é recoberta de espinhos. Ela causa +1d6 pontos de dano e o alvo do ataque fica sangrando.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> a arma, ou sua munição, é recoberta de espinhos. Ela causa +1d6 pontos de dano e o alvo do ataque fica sangrando.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -18534,7 +18536,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -18556,7 +18558,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +1d6 (total de dados limitado pelo círculo máximo de magia que você pode lançar). Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +1d6 (total de dados limitado pelo círculo máximo de magia que você pode lançar). Requer 3º círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -18579,7 +18581,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+3 PM:</b> muda a energia para essência. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a energia para essência. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -18601,7 +18603,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+1 PM:</b> muda a resistência para Reflexos (eletricidade, fogo) ou Fortitude (frio) parcial. Se falha, a criatura sofre uma condição de acordo com o elemento da magia: arrefecido (frio), eletrificado (eletricidade) ou em chamas (fogo). (DB # 219)</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a resistência para Reflexos (eletricidade, fogo) ou Fortitude (frio) parcial. Se falha, a criatura sofre uma condição de acordo com o elemento da magia: arrefecido (frio), eletrificado (eletricidade) ou em chamas (fogo). (DB # 219)</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -18675,7 +18677,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> a arma causa +1d4 de dano de eletricidade.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> a arma causa +1d4 de dano de eletricidade.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -18697,7 +18699,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus de ataque e dano em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus de ataque e dano em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -18770,7 +18772,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta a perda de vida para outras criaturas em +1d8 (número de dados de perda de vida máximos limitados pelo círculo máximo de magia que você pode lançar). Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta a perda de vida para outras criaturas em +1d8 (número de dados de perda de vida máximos limitados pelo círculo máximo de magia que você pode lançar). Requer 3º círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -18793,7 +18795,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> adiciona resistência (Fortitude parcial). Além do normal, outras criaturas que percam pontos de vida pela magia devem fazer um teste de Fortitude. Se falharem, não podem recuperar PV por 1 rodada. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> adiciona resistência (Fortitude parcial). Além do normal, outras criaturas que percam pontos de vida pela magia devem fazer um teste de Fortitude. Se falharem, não podem recuperar PV por 1 rodada. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -18842,7 +18844,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> alvos que falharem na resistência ficam vulneráveis pela cena.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> alvos que falharem na resistência ficam vulneráveis pela cena.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -18864,7 +18866,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alvo para 1 criatura.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alvo para 1 criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -18886,7 +18888,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> em vez do normal, a mão dá leves tapinhas que acalmam os alvos e anulam uma condição entre abalado, alquebrado, apavorado e frustrado. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> em vez do normal, a mão dá leves tapinhas que acalmam os alvos e anulam uma condição entre abalado, alquebrado, apavorado e frustrado. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -18908,7 +18910,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+3 PM:</b> alvos que falharem na resistência ficam desprevenidos por 1d4+1 rodadas, em vez de apenas 1.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> alvos que falharem na resistência ficam desprevenidos por 1d4+1 rodadas, em vez de apenas 1.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -18979,7 +18981,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> a chuva fica ainda mais espessa, causando uma penalidade de –5 em testes de Percepção e em ataques à distância.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> a chuva fica ainda mais espessa, causando uma penalidade de –5 em testes de Percepção e em ataques à distância.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -19028,7 +19030,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> seus poderes que afetam armadilhas também afetam a armadilha criada pela magia.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> seus poderes que afetam armadilhas também afetam a armadilha criada pela magia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19050,7 +19052,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> quando lança a magia, você pode escolher qualquer número de criaturas no alcance para não serem afetadas pela armadilha. Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> quando lança a magia, você pode escolher qualquer número de criaturas no alcance para não serem afetadas pela armadilha. Requer 2° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19072,7 +19074,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+3 PM:</b> muda a execução para padrão. A armadilha pode ser conjurada diretamente em uma área ocupada por uma criatura, o que a aciona imediatamente. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a execução para padrão. A armadilha pode ser conjurada diretamente em uma área ocupada por uma criatura, o que a aciona imediatamente. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -19165,7 +19167,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta a Defesa em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta a Defesa em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -19188,7 +19190,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, suas magias de evocação e transmutação custam –1 PM.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, suas magias de evocação e transmutação custam –1 PM.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19210,7 +19212,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> o alvo é recoberto por folhas e galhos. Você recebe +5 em testes de Furtividade e pode se esconder mesmo sem camuflagem ou cobertura disponível.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> o alvo é recoberto por folhas e galhos. Você recebe +5 em testes de Furtividade e pode se esconder mesmo sem camuflagem ou cobertura disponível.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19232,7 +19234,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, o alvo fornece o mesmo bônus em testes de resistência. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, o alvo fornece o mesmo bônus em testes de resistência. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -19254,7 +19256,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+3 PM:</b> além do normal, o alvo é recoberto esporos de cogumelo. Quando uma criatura faz um ataque corpo a corpo contra você, ela deve fazer um teste de Fortitude (CD da magia). Se falhar, fica paralisada por 1 rodada (apenas uma vez por cena) e lenta. Se passar, fica lenta por 1 rodada. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> além do normal, o alvo é recoberto esporos de cogumelo. Quando uma criatura faz um ataque corpo a corpo contra você, ela deve fazer um teste de Fortitude (CD da magia). Se falhar, fica paralisada por 1 rodada (apenas uma vez por cena) e lenta. Se passar, fica lenta por 1 rodada. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -19303,7 +19305,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda a duração para 1 dia.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a duração para 1 dia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -19325,7 +19327,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta a cura do aprimoramento abaixo para +10 PV.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta a cura do aprimoramento abaixo para +10 PV.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -19348,7 +19350,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+4 PM:</b> adiciona componente material (um coração de pedra no valor de T$ 100). Além do normal, quando seus pontos de vida são reduzidos a 0 ou menos, você cura 30 PV e a magia se encerra. Você só pode ser curado por este aprimoramento uma vez por dia.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> adiciona componente material (um coração de pedra no valor de T$ 100). Além do normal, quando seus pontos de vida são reduzidos a 0 ou menos, você cura 30 PV e a magia se encerra. Você só pode ser curado por este aprimoramento uma vez por dia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -19397,7 +19399,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o bônus no teste em +5.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o bônus no teste em +5.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -19420,7 +19422,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, sua próxima rolagem de dano contra a criatura nessa cena ignora 10 pontos da redução de dano dela. Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, sua próxima rolagem de dano contra a criatura nessa cena ignora 10 pontos da redução de dano dela. Requer 2° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19442,7 +19444,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, você recebe +2 em testes contra a criatura até o fim da cena. Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, você recebe +2 em testes contra a criatura até o fim da cena. Requer 2° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19491,7 +19493,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alvo para 1 criatura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alvo para 1 criatura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19513,7 +19515,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta a penalidade em testes para –15. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta a penalidade em testes para –15. Requer 2º círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -19536,7 +19538,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+3 PM:</b> além do normal, o alvo não pode ser detectado por magias de adivinhação. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> além do normal, o alvo não pode ser detectado por magias de adivinhação. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -19585,7 +19587,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> muda o alvo para 1 criatura ou objeto. Requer 4° círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o alvo para 1 criatura ou objeto. Requer 4° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -19634,7 +19636,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, se falhar no teste de Vontade o alvo também sofre –5 em testes de Diplomacia e Intimidação até o fim da cena.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, se falhar no teste de Vontade o alvo também sofre –5 em testes de Diplomacia e Intimidação até o fim da cena.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -19656,7 +19658,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alvo para 1 criatura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alvo para 1 criatura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19678,7 +19680,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> em vez de desprevenido, o alvo fica atordoado (apenas uma vez por cena).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> em vez de desprevenido, o alvo fica atordoado (apenas uma vez por cena).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -19700,7 +19702,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> afeta todos os alvos válidos à sua escolha dentro do alcance. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> afeta todos os alvos válidos à sua escolha dentro do alcance. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19749,7 +19751,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, você recebe +5 no seu teste de Misticismo para dissipar uma engenhoca para cada vez que a viu ser usada na cena.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, você recebe +5 no seu teste de Misticismo para dissipar uma engenhoca para cada vez que a viu ser usada na cena.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19771,7 +19773,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> além do normal, a magia ignora qualquer efeito ativo gerado por engenhocas (por exemplo, um Campo Antimagia).</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> além do normal, a magia ignora qualquer efeito ativo gerado por engenhocas (por exemplo, um Campo Antimagia).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19793,7 +19795,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+12 PM:</b> muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todos os efeitos de engenhocas na área são automaticamente dissipados e todas as engenhocas na área, exceto aquelas que você estiver carregando, enguiçam por uma cena (o usuário de engenhocas carregadas tem direito a um teste de Vontade para evitar isso; engenhocas soltas são itens mundanos e por isso não têm direito a testes, como normal). Requer 5º círculo.</p>`,
+            descricao: `<p><br/><b>+12 PM: </b> muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todos os efeitos de engenhocas na área são automaticamente dissipados e todas as engenhocas na área, exceto aquelas que você estiver carregando, enguiçam por uma cena (o usuário de engenhocas carregadas tem direito a um teste de Vontade para evitar isso; engenhocas soltas são itens mundanos e por isso não têm direito a testes, como normal). Requer 5º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -19842,7 +19844,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> a magia emulada pode ser de qualquer tipo, arcana ou divina.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> a magia emulada pode ser de qualquer tipo, arcana ou divina.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19891,7 +19893,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em um dado do mesmo tipo (total de dados limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em um dado do mesmo tipo (total de dados limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -19914,7 +19916,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda o número de espíritos para dois. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o número de espíritos para dois. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -19936,7 +19938,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> muda o número de espíritos para três. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o número de espíritos para três. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -20007,7 +20009,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para curto e o alvo para 1 criatura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para curto e o alvo para 1 criatura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -20029,7 +20031,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> muda a execução para padrão e a duração para cena. Em vez do normal, o bônus se aplica a todos os testes destas perícias pela duração. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda a execução para padrão e a duração para cena. Em vez do normal, o bônus se aplica a todos os testes destas perícias pela duração. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -20122,7 +20124,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus em testes de ataque em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus em testes de ataque em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -20145,7 +20147,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda a execução para reação e a duração para 1 rodada. Em vez do normal, o alvo recebe imunidade a medo e +5 em Vontade. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a execução para reação e a duração para 1 rodada. Em vez do normal, o alvo recebe imunidade a medo e +5 em Vontade. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -20167,7 +20169,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alvo para área de esfera com 3m de raio. Você e todos os aliados na área são afetados pela magia. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alvo para área de esfera com 3m de raio. Você e todos os aliados na área são afetados pela magia. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -20238,7 +20240,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alvo para 1 criatura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alvo para 1 criatura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -20260,7 +20262,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> em vez do normal, a magia afeta 1 alvo sob efeito de uma condição mental. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> em vez do normal, a magia afeta 1 alvo sob efeito de uma condição mental. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -20331,7 +20333,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alcance para toque, o alvo para um item recém-encontrado e a duração para instantânea. Em vez do normal, você recebe +5 em testes de perícia para identificar o item.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alcance para toque, o alvo para um item recém-encontrado e a duração para instantânea. Em vez do normal, você recebe +5 em testes de perícia para identificar o item.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -20353,7 +20355,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, você recebe +5 em testes de perícia para localizar o tesouro.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, você recebe +5 em testes de perícia para localizar o tesouro.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -20375,7 +20377,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> em vez do normal, quando você rola qualquer dado para definir um tesouro, pode rolar dois dados e escolher qual resultado usar.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> em vez do normal, quando você rola qualquer dado para definir um tesouro, pode rolar dois dados e escolher qual resultado usar.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -20424,7 +20426,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para curto e o alvo para 1 criatura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para curto e o alvo para 1 criatura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -20495,7 +20497,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de alvos em +1. Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de alvos em +1. Requer 2° círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -20518,7 +20520,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+4 PM:</b> aumenta o dano psíquico e de luz em +1d6 cada.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> aumenta o dano psíquico e de luz em +1d6 cada.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -20589,7 +20591,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alvo para uma criatura que tenha causado dano a você ou a seus aliados na última rodada e os dados de dano da magia para d10.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alvo para uma criatura que tenha causado dano a você ou a seus aliados na última rodada e os dados de dano da magia para d10.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -20611,7 +20613,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +1d8+1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +1d8+1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -20634,7 +20636,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de alvos em +1 (número de alvos adicionais limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de alvos em +1 (número de alvos adicionais limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.UNIVERSAL,
@@ -20772,7 +20774,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta em 1 o círculo de magia afetado (limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta em 1 o círculo de magia afetado (limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -20795,7 +20797,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para toque, a área para alvo (1 criatura) e a duração para 1 dia. Em vez do normal, suprime uma doença do alvo. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para toque, a área para alvo (1 criatura) e a duração para 1 dia. Em vez do normal, suprime uma doença do alvo. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -20888,7 +20890,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, a vítima perde imunidade a venenos até o fim da próxima rodada. Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, a vítima perde imunidade a venenos até o fim da próxima rodada. Requer 2° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -20910,7 +20912,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta a penalidade em –1 (penalidade máxima limitada pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta a penalidade em –1 (penalidade máxima limitada pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -20982,7 +20984,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda a RD para 20. Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a RD para 20. Requer 2° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -21004,7 +21006,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, para cada 10 pontos de dano que a magia reduzir em um turno, sua próxima rolagem de dano feita até a próxima rodada causa +1d6 pontos de dano de essência.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, para cada 10 pontos de dano que a magia reduzir em um turno, sua próxima rolagem de dano feita até a próxima rodada causa +1d6 pontos de dano de essência.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -21097,7 +21099,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para toque e o alvo para 1 criatura voluntária (por que alguém seria voluntário?). Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para toque e o alvo para 1 criatura voluntária (por que alguém seria voluntário?). Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -21119,7 +21121,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alcance para curto e o alvo para 1 criatura involuntária (Vontade evita). Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alcance para curto e o alvo para 1 criatura involuntária (Vontade evita). Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -21168,7 +21170,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alcance para curto e o alvo para 1 criatura. Requer 3° círculo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alcance para curto e o alvo para 1 criatura. Requer 3° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -21239,7 +21241,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, os ataques corpo a corpo do alvo causam +1d6 pontos de dano.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, os ataques corpo a corpo do alvo causam +1d6 pontos de dano.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -21261,7 +21263,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, o alvo recebe +2 na Defesa.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, o alvo recebe +2 na Defesa.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -21283,7 +21285,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus na Defesa em +1.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus na Defesa em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -21333,7 +21335,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano de fogo em +1d6 e o dano de trevas em +1d6.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano de fogo em +1d6 e o dano de trevas em +1d6.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -21382,7 +21384,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+4 PM:</b> muda a duração para cena. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+4 PM: </b> muda a duração para cena. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -21453,7 +21455,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda a redução de impacto para RD 5 e a fortificação para 50%. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a redução de impacto para RD 5 e a fortificação para 50%. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -21475,7 +21477,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para toque e o alvo para 1 criatura viva.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para toque e o alvo para 1 criatura viva.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -21524,7 +21526,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para curto e o alvo para 1 criatura.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para curto e o alvo para 1 criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -21617,7 +21619,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alcance para curto e o alvo para 1 criatura.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alcance para curto e o alvo para 1 criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -21689,7 +21691,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o bônus em testes de ataque e na margem de ameaça para +2.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o bônus em testes de ataque e na margem de ameaça para +2.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -21711,7 +21713,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -21733,7 +21735,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b>  além do normal, se você estiver empunhando uma arma ou um item esotérico com essa mão, ele recebe os benefícios do material especial mitral (mesmo que já possua outro material especial). Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b>  além do normal, se você estiver empunhando uma arma ou um item esotérico com essa mão, ele recebe os benefícios do material especial mitral (mesmo que já possua outro material especial). Requer 2° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -21831,7 +21833,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta a CD em +1 (bônus máximo limitado pelo círculo máximo de magias que você pode lançar). Requer 3° círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta a CD em +1 (bônus máximo limitado pelo círculo máximo de magias que você pode lançar). Requer 3° círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -21903,7 +21905,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> além do normal, você pode usar habilidades mágicas com alcance de toque no alvo como se elas tivessem alcance curto.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> além do normal, você pode usar habilidades mágicas com alcance de toque no alvo como se elas tivessem alcance curto.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -21925,7 +21927,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus na Defesa em +2 (bônus máximo limitado ao dobro do círculo máximo de magia que você pode lançar). Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus na Defesa em +2 (bônus máximo limitado ao dobro do círculo máximo de magia que você pode lançar). Requer 2º círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -21997,7 +21999,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o efeito para aura de 9m.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o efeito para aura de 9m.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -22019,7 +22021,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alcance para toque e o alvo para 1 criatura ou objeto. O alvo emana a aura.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alcance para toque e o alvo para 1 criatura ou objeto. O alvo emana a aura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -22041,7 +22043,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> você pode escolher quais criaturas são afetadas pela aura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> você pode escolher quais criaturas são afetadas pela aura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -22063,7 +22065,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+9 PM:</b> muda o alcance para curto, o alvo para área (esfera de 6m de raio), a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 5° círculo.</p>`,
+            descricao: `<p><br/><b>+9 PM: </b> muda o alcance para curto, o alvo para área (esfera de 6m de raio), a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 5° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -22134,7 +22136,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +2d8.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +2d8.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -22157,7 +22159,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para pessoal, a área para “Efeito: espada de plasma”, a duração para sustentada e a resistência para “Reflexos reduz à metade”. Ao invés do normal, você condensa a rajada na forma de uma espada de plasma que emite luz (alcance curto) e calor intensos. Você pode usar uma ação padrão para atingir um alvo adjacente com a espada, que causa 10d8 pontos de dano de fogo e ignora a resistência a dano de objetos. Sua mão que “empunha” a espada é considerada ocupada.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para pessoal, a área para “Efeito: espada de plasma”, a duração para sustentada e a resistência para “Reflexos reduz à metade”. Ao invés do normal, você condensa a rajada na forma de uma espada de plasma que emite luz (alcance curto) e calor intensos. Você pode usar uma ação padrão para atingir um alvo adjacente com a espada, que causa 10d8 pontos de dano de fogo e ignora a resistência a dano de objetos. Sua mão que “empunha” a espada é considerada ocupada.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -22180,7 +22182,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+1 PM:</b> muda a resistência para Reflexos (eletricidade, fogo) ou Fortitude (frio) parcial. Se falha, a criatura sofre uma condição de acordo com o elemento da magia: arrefecido (frio), eletrificado (eletricidade) ou em chamas (fogo). (DB 219)</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a resistência para Reflexos (eletricidade, fogo) ou Fortitude (frio) parcial. Se falha, a criatura sofre uma condição de acordo com o elemento da magia: arrefecido (frio), eletrificado (eletricidade) ou em chamas (fogo). (DB 219)</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -22230,7 +22232,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -22252,7 +22254,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> adiciona resistência (Vontade evita). Além do normal, criaturas que usem habilidades mágicas de detecção, como a magia Vidência, devem fazer um teste de Vontade. Se falharem, a habilidade não funciona e, pela duração da magia, novas tentativas de usar a mesma habilidade feitas pela mesma criatura falham automaticamente. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> adiciona resistência (Vontade evita). Além do normal, criaturas que usem habilidades mágicas de detecção, como a magia Vidência, devem fazer um teste de Vontade. Se falharem, a habilidade não funciona e, pela duração da magia, novas tentativas de usar a mesma habilidade feitas pela mesma criatura falham automaticamente. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -22323,7 +22325,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o dano em +1d6.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o dano em +1d6.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -22346,7 +22348,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> muda o tipo de dano para luz.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o tipo de dano para luz.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -22368,7 +22370,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alcance para pessoal e o alvo para área (cone de 9m). Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alcance para pessoal e o alvo para área (cone de 9m). Requer 2° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -22439,7 +22441,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta em +1 o total de usos antes de a magia ser descarregada.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta em +1 o total de usos antes de a magia ser descarregada.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -22462,7 +22464,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda a execução para reação, o alcance para curto e o alvo para 1 criatura. Além disso, você lança a magia usando apenas concentração. Em vez do normal, a magia confunde um dos jogadores presentes, que rola seu teste de Jogatina com dois dados e usa o pior resultado.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a execução para reação, o alcance para curto e o alvo para 1 criatura. Além disso, você lança a magia usando apenas concentração. Em vez do normal, a magia confunde um dos jogadores presentes, que rola seu teste de Jogatina com dois dados e usa o pior resultado.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -22484,7 +22486,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+3 PM:</b> além do normal, você pode escolher um 'número da sorte'. Se o número da sorte for rolado em qualquer um dos dados, o resultado conta como um 20 natural. Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> além do normal, você pode escolher um 'número da sorte'. Se o número da sorte for rolado em qualquer um dos dados, o resultado conta como um 20 natural. Requer 2° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -22506,7 +22508,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+1 PM:</b> muda a execução para reação e a duração para instantânea. Em vez do normal, quando faz seu primeiro teste de uma perícia em uma cena, você pode rolar dois dados e usar o melhor resultado.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a execução para reação e a duração para instantânea. Em vez do normal, quando faz seu primeiro teste de uma perícia em uma cena, você pode rolar dois dados e usar o melhor resultado.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -22555,7 +22557,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> aumenta o dano em +1d8+1.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> aumenta o dano em +1d8+1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -22578,7 +22580,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alcance para pessoal, o alvo para área: esfera com 6m de raio. Você exala uma névoa gélida que afeta todas as criaturas na área.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alcance para pessoal, o alvo para área: esfera com 6m de raio. Você exala uma névoa gélida que afeta todas as criaturas na área.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -22600,7 +22602,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+1 PM:</b> muda a resistência para Reflexos (eletricidade, fogo) ou Fortitude (frio) parcial. Se falha, a criatura sofre uma condição de acordo com o elemento da magia: arrefecido (frio), eletrificado (eletricidade) ou em chamas (fogo). (DB 219)</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda a resistência para Reflexos (eletricidade, fogo) ou Fortitude (frio) parcial. Se falha, a criatura sofre uma condição de acordo com o elemento da magia: arrefecido (frio), eletrificado (eletricidade) ou em chamas (fogo). (DB 219)</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -22649,7 +22651,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> a margem de ameaça de suas armas naturais aumenta em +1.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> a margem de ameaça de suas armas naturais aumenta em +1.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -22672,7 +22674,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> o dano de suas armas naturais aumenta em um passo. Requer 3° círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> o dano de suas armas naturais aumenta em um passo. Requer 3° círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -22744,7 +22746,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> a arma ignora camuflagem leve e penalidades por cobertura leve.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> a arma ignora camuflagem leve e penalidades por cobertura leve.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -22766,7 +22768,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> além do normal, a arma fornece +1 em testes de ataque e rolagens de dano feitos dentro do seu alcance original.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> além do normal, a arma fornece +1 em testes de ataque e rolagens de dano feitos dentro do seu alcance original.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.PRIMEIRO_CIRCULO,
@@ -22788,7 +22790,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o bônus do aprimoramento acima em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o bônus do aprimoramento acima em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -22811,7 +22813,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> a margem de ameaça da arma aumenta em +1. Requer 2° círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> a margem de ameaça da arma aumenta em +1. Requer 2° círculo.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -22834,7 +22836,7 @@ export class MagiaData {
           },
           {
             id: 5,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alvo para uma arma de arremesso e a duração para sustentada. Em vez do normal, a arma recebe o benefício do encanto dançarina. Requer 3° círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alvo para uma arma de arremesso e a duração para sustentada. Em vez do normal, a arma recebe o benefício do encanto dançarina. Requer 3° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -22883,7 +22885,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+3 PM:</b> muda o alvo para criaturas escolhidas. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o alvo para criaturas escolhidas. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -22905,7 +22907,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+3 PM:</b> muda a resistência para nenhuma. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda a resistência para nenhuma. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.UNIVERSAL,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -22954,7 +22956,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> em vez do usuário, a arma se volta para outra criatura em alcance curto que você possa perceber, a sua escolha.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> em vez do usuário, a arma se volta para outra criatura em alcance curto que você possa perceber, a sua escolha.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -22975,7 +22977,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alvo para 1 arma e a duração para 1 dia, até ser descarregada. Requer 3° círculo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alvo para 1 arma e a duração para 1 dia, até ser descarregada. Requer 3° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -22996,7 +22998,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> em vez do usuário, a arma se volta para outra criatura em alcance curto que você possa perceber, a sua escolha.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> em vez do usuário, a arma se volta para outra criatura em alcance curto que você possa perceber, a sua escolha.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -23018,7 +23020,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+2 PM:</b> adiciona componente material (uma dose de veneno). Além do normal, o ataque envenena o usuário com o veneno utilizado como componente (a CD desse veneno é a CD da própria magia).</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> adiciona componente material (uma dose de veneno). Além do normal, o ataque envenena o usuário com o veneno utilizado como componente (a CD desse veneno é a CD da própria magia).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -23066,7 +23068,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de alvos em +2. Você determina com quais criaturas cada alvo troca de lugar.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de alvos em +2. Você determina com quais criaturas cada alvo troca de lugar.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -23088,7 +23090,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> a troca não exige linha de efeito, mas os alvos ainda devem estar dentro do alcance. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> a troca não exige linha de efeito, mas os alvos ainda devem estar dentro do alcance. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -23109,7 +23111,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+5 PM:</b> muda o alvo para 2 criaturas do tipo lacaio e adiciona resistência (Vontade anula). Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda o alvo para 2 criaturas do tipo lacaio e adiciona resistência (Vontade anula). Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -23157,7 +23159,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -23177,7 +23179,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +2d8.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +2d8.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,
@@ -23198,7 +23200,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda a resistência para Reflexos (eletricidade, fogo) ou Fortitude (frio) parcial. Se falha, a criatura sofre uma condição de acordo com o elemento da magia: arrefecido (frio), eletrificado (eletricidade) ou em chamas (fogo). (DB 219)</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a resistência para Reflexos (eletricidade, fogo) ou Fortitude (frio) parcial. Se falha, a criatura sofre uma condição de acordo com o elemento da magia: arrefecido (frio), eletrificado (eletricidade) ou em chamas (fogo). (DB 219)</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -23270,7 +23272,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda o bônus para +10. Requer 2º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o bônus para +10. Requer 2º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -23337,7 +23339,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> você pode falar em sua forma incorpórea. Requer 3º círculo.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> você pode falar em sua forma incorpórea. Requer 3º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -23357,7 +23359,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> você pode lançar magias em sua forma incorpórea. Requer 4º círculo.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> você pode lançar magias em sua forma incorpórea. Requer 4º círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.ARCANA,
             circulo: CirculoMagia.QUARTO_CIRCULO,
@@ -23404,7 +23406,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+1 PM:</b> muda o alvo para 1 espírito ou morto-vivo.</p>`,
+            descricao: `<p><br/><b>+1 PM: </b> muda o alvo para 1 espírito ou morto-vivo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -23424,7 +23426,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o dano em +2d8.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o dano em +2d8.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.DIVINA,
@@ -23445,7 +23447,7 @@ export class MagiaData {
           },
           {
             id: 3,
-            descricao: `<p><br/><b>+2 PM:</b> muda o alvo para 1 criatura.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda o alvo para 1 criatura.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.SEGUNDO_CIRCULO,
@@ -23465,7 +23467,7 @@ export class MagiaData {
           },
           {
             id: 4,
-            descricao: `<p><br/><b>+3 PM:</b> muda o alvo para criaturas escolhidas. Requer 3° círculo.</p>`,
+            descricao: `<p><br/><b>+3 PM: </b> muda o alvo para criaturas escolhidas. Requer 3° círculo.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -23512,7 +23514,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+5 PM:</b> inimigos que terminarem seu turno dentro da aura ficam decaídos e sangrando até o fim do próximo turno deles (se continuarem dentro da área, continuam sob efeito das condições enquanto a magia durar).</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> inimigos que terminarem seu turno dentro da aura ficam decaídos e sangrando até o fim do próximo turno deles (se continuarem dentro da área, continuam sob efeito das condições enquanto a magia durar).</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.TERCEIRO_CIRCULO,
@@ -23559,7 +23561,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> muda a área para esfera com 6m de raio e o alvo para criaturas escolhidas.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> muda a área para esfera com 6m de raio e o alvo para criaturas escolhidas.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -23579,7 +23581,7 @@ export class MagiaData {
           },
           {
             id: 2,
-            descricao: `<p><br/><b>+5 PM:</b> muda a execução para um dia e adiciona custo adicional (sacrifício de 1 PM). O alvo da magia precisa ser mantido em alcance curto do conjurador durante toda a execução. Ao término, faz um teste de Vontade. Se falhar, perde a habilidade de lançar magias arcanas permanentemente. Se passar, resiste, mas ainda pode ser alvo da magia no dia seguinte. Nenhum poder mortal é capaz de reverter essa perda. Os clérigos de Wynna dizem que a deusa chora cada vez que este ritual é realizado.</p>`,
+            descricao: `<p><br/><b>+5 PM: </b> muda a execução para um dia e adiciona custo adicional (sacrifício de 1 PM). O alvo da magia precisa ser mantido em alcance curto do conjurador durante toda a execução. Ao término, faz um teste de Vontade. Se falhar, perde a habilidade de lançar magias arcanas permanentemente. Se passar, resiste, mas ainda pode ser alvo da magia no dia seguinte. Nenhum poder mortal é capaz de reverter essa perda. Os clérigos de Wynna dizem que a deusa chora cada vez que este ritual é realizado.</p>`,
             e_aumenta: false,
             tipo: TipoMagia.DIVINA,
             circulo: CirculoMagia.QUINTO_CIRCULO,
@@ -23626,7 +23628,7 @@ export class MagiaData {
         aprimoramentos: [
           {
             id: 1,
-            descricao: `<p><br/><b>+2 PM:</b> aumenta o número de alvos em +1. Todas as criaturas e objetos devem ser afetadas da mesma forma.</p>`,
+            descricao: `<p><br/><b>+2 PM: </b> aumenta o número de alvos em +1. Todas as criaturas e objetos devem ser afetadas da mesma forma.</p>`,
             e_aumenta: true,
             aumenta: 0,
             tipo: TipoMagia.ARCANA,

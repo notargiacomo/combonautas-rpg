@@ -57,13 +57,13 @@
       <mat-card-title class="mat-card-title">
         <div class="content">
           <div class="row">
-            <div class="col-sm-8">
+            <div class="col-sm-11">
               <div #titulo>
                 {{ item.nome.toUpperCase() }}
               </div>
             </div>
 
-            <div class="col-sm-4 text-end">
+            <div class="col-sm-1 text-end">
               <span class="material-symbols-outlined" (click)="copiarTexto(titulo)">
                 <mat-icon>content_copy</mat-icon>
               </span>
@@ -72,7 +72,7 @@
         </div>
       </mat-card-title>
       <mat-card-content class="">
-        <div class="row">
+        <div class="row mt-2">
           <div class="col-sm-12 mt-1 d-flex justify-content-end">
             {{ item.referencias + ', pag. ' + item.paginas }}
           </div>
