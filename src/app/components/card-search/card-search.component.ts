@@ -2,7 +2,18 @@ import { LiveAnnouncer } from '@angular/cdk/a11y';
 import { COMMA, ENTER } from '@angular/cdk/keycodes';
 import { BreakpointObserver, Breakpoints } from '@angular/cdk/layout';
 import { NgFor, NgIf, NgTemplateOutlet } from '@angular/common';
-import { Component, ContentChild, Input, TemplateRef, ViewChild, inject, input, signal } from '@angular/core';
+import {
+  Component,
+  ContentChild,
+  Input,
+  TemplateRef,
+  ViewChild,
+  inject,
+  input,
+  signal,
+  Output,
+  EventEmitter,
+} from '@angular/core';
 import { FormBuilder, FormGroup, FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatGridList, MatGridTile } from '@angular/material/grid-list';
@@ -47,6 +58,7 @@ export class CardSearchComponent {
   @Input() rowHeight: number = 600;
   @Input() gutterSizeGrid: string = '10px';
   @Input() suggestions: string[] = [];
+  @Output() eventoSelecao = new EventEmitter<any>();
 
   separatorKeysCodes: number[] = [ENTER, COMMA];
 
@@ -77,6 +89,7 @@ export class CardSearchComponent {
 
   seleciona(element: any) {
     this.element = element;
+    this.eventoSelecao.emit(element);
   }
 
   ngOnChanges() {

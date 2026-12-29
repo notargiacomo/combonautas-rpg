@@ -10,11 +10,22 @@ import { TipoAlquimico } from '@app/enum/tipo.alquimico.enum';
 import { Magia } from '@app/model/magia';
 import { MagiaService } from '@app/service/magia.service';
 import { MatCheckbox } from '@angular/material/checkbox';
+import { MatIcon } from '@angular/material/icon';
 
 @Component({
   selector: 'app-magias',
   standalone: true,
-  imports: [CardSearchComponent, MatCard, MatCardTitle, MatCardContent, MatTabGroup, MatTab, NgIf, MatCheckbox],
+  imports: [
+    CardSearchComponent,
+    MatCard,
+    MatCardTitle,
+    MatCardContent,
+    MatTabGroup,
+    MatTab,
+    NgIf,
+    MatCheckbox,
+    MatIcon,
+  ],
   templateUrl: './magias.component.html',
   styleUrl: './magias.component.scss',
 })
@@ -31,6 +42,10 @@ export class MagiasComponent extends CombonautasBase {
     });
 
     this.calculaPreco(objeto);
+  }
+
+  eventoDeSelecao(element: any) {
+    this.calculaTudo(element);
   }
 
   calculaPreco(objeto: Magia) {

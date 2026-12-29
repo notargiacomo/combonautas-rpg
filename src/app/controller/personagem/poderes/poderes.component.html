@@ -22,7 +22,21 @@
   <ng-template let-item>
     <mat-card class="card-game">
       <mat-card-title class="mat-card-title">
-        {{ item.nome.toUpperCase() }}
+        <div class="content">
+          <div class="row">
+            <div class="col-sm-8">
+              <div #titulo>
+                {{ item.nome.toUpperCase() }}
+              </div>
+            </div>
+
+            <div class="col-sm-4 text-end">
+              <span class="material-symbols-outlined" (click)="copiarTexto(titulo)">
+                <mat-icon>content_copy</mat-icon>
+              </span>
+            </div>
+          </div>
+        </div>
         @if (temPoderesRelacionados(item)) {
           <span class="material-symbols-outlined" (click)="abrirPoderesRelacionados(item)">flowchart</span>
         }
@@ -63,7 +77,14 @@
             </div>
           </div>
         </div>
-        <div class="row">
+        <div class="row mt-2">
+          <div class="col-sm-12 text-end">
+            <span class="material-symbols-outlined" (click)="copiarTexto(descricao)">
+              <mat-icon>content_copy</mat-icon>
+            </span>
+          </div>
+        </div>
+        <div #descricao class="row">
           <div class="col-sm-12 mt-2">
             <div style="text-align: justify; margin-bottom: 1em; line-height: 1.6">
               <div class="text-justify" [innerHTML]="item.descricao"></div>

@@ -15,26 +15,20 @@ import { CardSearchComponent } from '@app/components/card-search/card-search.com
 import { PoderFacadeService } from '@app/service/poder.facade.service';
 import { MatIcon } from '@angular/material/icon';
 import { Poder } from '@app/model/poder';
+import { CombonautasBase } from '@app/components/combonautas-base';
 
 @Component({
   selector: 'app-poderes',
   standalone: true,
-  imports: [
-    CardSearchComponent,
-    MatCard,
-    MatCardTitle,
-    MatCardContent,
-    NgIf,
-    NgFor,
-    // MatIcon,
-  ],
+  imports: [CardSearchComponent, MatCard, MatCardTitle, MatCardContent, NgIf, NgFor, MatIcon],
   templateUrl: './poderes.component.html',
   styleUrl: './poderes.component.scss',
 })
-export class PoderesComponent {
+export class PoderesComponent extends CombonautasBase {
   readonly dialog = inject(MatDialog);
 
   constructor(readonly poderesService: PoderFacadeService) {
+    super();
     this.poderesService.carregarPoderes();
   }
 

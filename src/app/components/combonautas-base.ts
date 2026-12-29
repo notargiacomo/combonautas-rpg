@@ -7,6 +7,15 @@ export abstract class CombonautasBase {
     this.dispararDownload(imagem);
   }
 
+  async copiarTexto(elemento: HTMLElement): Promise<void> {
+    try {
+      await navigator.clipboard.writeText(elemento.innerText);
+      console.log('Descrição copiada!');
+    } catch (erro) {
+      console.error('Erro ao copiar descrição:', erro);
+    }
+  }
+
   private async converterElementoEmImagem(elemento: HTMLDivElement): Promise<string> {
     const width = elemento.scrollWidth;
     const height = elemento.scrollHeight;

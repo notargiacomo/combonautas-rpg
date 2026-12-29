@@ -50,11 +50,26 @@
     'Médio',
     'Longo',
   ]"
-  gutterSizeGrid="10px">
+  gutterSizeGrid="10px"
+  (eventoSelecao)="eventoDeSelecao($event)">
   <ng-template let-item>
     <mat-card class="card-game">
       <mat-card-title class="mat-card-title">
-        {{ item.nome.toUpperCase() }}
+        <div class="content">
+          <div class="row">
+            <div class="col-sm-8">
+              <div #titulo>
+                {{ item.nome.toUpperCase() }}
+              </div>
+            </div>
+
+            <div class="col-sm-4 text-end">
+              <span class="material-symbols-outlined" (click)="copiarTexto(titulo)">
+                <mat-icon>content_copy</mat-icon>
+              </span>
+            </div>
+          </div>
+        </div>
       </mat-card-title>
       <mat-card-content class="">
         <div class="row">
@@ -101,24 +116,34 @@
                   </div>
                 </div>
               </div>
-              <div class="row">
-                <div class="col-sm-12">
-                  <hr class="" />
+              <div class="row mt-2">
+                <div class="col-sm-12 text-end">
+                  <span class="material-symbols-outlined" (click)="copiarTexto(descricao)">
+                    <mat-icon>content_copy</mat-icon>
+                  </span>
                 </div>
               </div>
-              <div class="row">
-                <div class="col-sm-12" [innerHTML]="item.descricao"></div>
-              </div>
-            </div>
-            <div class="content">
-              <div class="col-sm-12">
-                <hr />
-              </div>
-              @for (aprimoramento of item.aprimoramentos; track aprimoramento.id) {
-                <div class="row">
-                  <div class="col-sm-12 mt-2" [innerHTML]="aprimoramento.descricao"></div>
+              <div #descricao>
+                <div class="row mt-2">
+                  <div class="col-sm-12">
+                    <hr class="" />
+                  </div>
                 </div>
-              }
+                <div class="row mt-2">
+                  <div class="col-sm-12" [innerHTML]="item.descricao"></div>
+                </div>
+                <div class="row mt-2">
+                  <div class="col-sm-12">
+                    <hr />
+                  </div>
+                </div>
+
+                @for (aprimoramento of item.aprimoramentos; track aprimoramento.id) {
+                  <div class="row">
+                    <div class="col-sm-12 mt-2" [innerHTML]="aprimoramento.descricao"></div>
+                  </div>
+                }
+              </div>
             </div>
           </mat-tab>
           <mat-tab label="Poção">
