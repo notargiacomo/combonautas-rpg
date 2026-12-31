@@ -5,16 +5,20 @@ import { MatTab, MatTabGroup } from '@angular/material/tabs';
 import { CardSearchComponent } from '@app/components/card-search/card-search.component';
 import { Raca } from '@app/model/raca';
 import { RacaFacadeService } from '@app/service/raca.facade.service';
+import { MatIcon } from '@angular/material/icon';
+import { CombonautasBase } from '@app/components/combonautas-base';
 
 @Component({
   selector: 'app-racas',
   standalone: true,
-  imports: [CardSearchComponent, MatCard, MatCardTitle, MatCardContent, MatTab, MatTabGroup, NgFor],
+  imports: [CardSearchComponent, MatCard, MatCardTitle, MatCardContent, MatTab, MatTabGroup, NgFor, MatIcon],
   templateUrl: './racas.component.html',
   styleUrl: './racas.component.scss',
 })
-export class RacasComponent {
-  constructor(readonly racaService: RacaFacadeService) {}
+export class RacasComponent extends CombonautasBase {
+  constructor(readonly racaService: RacaFacadeService) {
+    super();
+  }
 
   carregarAbas(raca: Raca) {
     this.racaService.abrirHistoria(raca);

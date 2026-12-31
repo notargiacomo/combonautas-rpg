@@ -42,14 +42,23 @@
                 </div>
               </div>
               <div class="col-sm-12 mt-1 mb-4">
-                <div class="row col-sm-12 marca-distincao" [innerHTML]="item.marca_distincao"></div>
+                <span class="material-symbols-outlined" (click)="copiarTexto(marca)">
+                  <mat-icon>content_copy</mat-icon>
+                </span>
+                <div #marca class="row col-sm-12 marca-distincao" [innerHTML]="item.marca_distincao"></div>
               </div>
               <div class="col-sm-12">
                 <div
                   *ngFor="let poder of item.poderes"
                   style="text-align: justify; margin-bottom: 1em; line-height: 1.6">
-                  <b>{{ poder.nome }}</b>
-                  <div class="text-justify" [innerHTML]="poder.descricao"></div>
+                  <b #titulo>{{ poder.nome }}</b>
+                  <span class="material-symbols-outlined" (click)="copiarTexto(titulo)">
+                    <mat-icon>content_copy</mat-icon>
+                  </span>
+                  <div #descricao class="text-justify" [innerHTML]="poder.descricao"></div>
+                  <span class="material-symbols-outlined" (click)="copiarTexto(descricao)">
+                    <mat-icon>content_copy</mat-icon>
+                  </span>
                 </div>
               </div>
             </div>

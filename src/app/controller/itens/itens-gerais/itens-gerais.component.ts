@@ -6,11 +6,12 @@ import { CombonautasBase } from '@app/components/combonautas-base';
 import { ArmasMunicoesService } from '@app/service/armas.municoes.service';
 import { MatTabGroup, MatTab } from '@angular/material/tabs';
 import { ItensGeraisService } from '@app/service/itens.gerais.service';
+import { MatIcon } from '@angular/material/icon';
 
 @Component({
   selector: 'app-itens-gerais',
   standalone: true,
-  imports: [CardSearchComponent, MatCard, MatCardTitle, MatCardContent, NgFor, MatTabGroup, MatTab],
+  imports: [CardSearchComponent, MatCard, MatCardTitle, MatCardContent, NgFor, MatTabGroup, MatTab, MatIcon],
   templateUrl: './itens-gerais.component.html',
   styleUrl: './itens-gerais.component.scss',
 })

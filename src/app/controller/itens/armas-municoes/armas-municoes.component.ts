@@ -5,11 +5,12 @@ import { CardSearchComponent } from '@app/components/card-search/card-search.com
 import { CombonautasBase } from '@app/components/combonautas-base';
 import { ArmasMunicoesService } from '@app/service/armas.municoes.service';
 import { MatTabGroup, MatTab } from '@angular/material/tabs';
+import { MatIcon } from '@angular/material/icon';
 
 @Component({
   selector: 'app-armas-municoes',
   standalone: true,
-  imports: [CardSearchComponent, MatCard, MatCardTitle, MatCardContent, NgFor, MatTabGroup, MatTab, NgIf],
+  imports: [CardSearchComponent, MatCard, MatCardTitle, MatCardContent, NgFor, MatTabGroup, MatTab, NgIf, MatIcon],
   templateUrl: './armas-municoes.component.html',
   styleUrl: './armas-municoes.component.scss',
 })
